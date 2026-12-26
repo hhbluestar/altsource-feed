@@ -3,7 +3,7 @@
   "identifier": "com.hhbluestar.pipixiv.repo",
   "subtitle": "",
   "description": "",
-  "iconURL": "https://github.com/darriousliu.png",
+  "iconURL": "https://raw.githubusercontent.com/hhbluestar/altsource-feed/main/docs/icons/pipixiv.png",
   "website": "https://github.com/darriousliu/PiPixiv",
   "tintColor": "#0EA5E9",
   "featuredApps": [
@@ -16,7 +16,7 @@
       "developerName": "darriousliu",
       "subtitle": "Cross-platform Pixiv client (Compose Multiplatform)",
       "localizedDescription": "Cross-platform Pixiv client (Compose Multiplatform) | 全平台第三方 Pixiv 客户端，支持免代理直连、AI 翻译小说与动图导出",
-      "iconURL": "https://github.com/darriousliu.png",
+      "iconURL": "https://raw.githubusercontent.com/hhbluestar/altsource-feed/main/docs/icons/pipixiv.png",
       "tintColor": "#0EA5E9",
       "category": "social",
       "screenshots": [],

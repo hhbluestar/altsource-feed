@@ -3,7 +3,7 @@
   "identifier": "com.hhbluestar.hentaipark.repo",
   "subtitle": "",
   "description": "",
-  "iconURL": "https://github.com/twobirdsfly.png",
+  "iconURL": "https://raw.githubusercontent.com/hhbluestar/altsource-feed/main/docs/icons/hentaipark.png",
   "website": "https://github.com/twobirdsfly/Hentai-Park",
   "tintColor": "#0EA5E9",
   "featuredApps": [
@@ -16,7 +16,7 @@
       "developerName": "twobirdsfly",
       "subtitle": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护",
       "localizedDescription": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
-      "iconURL": "https://github.com/twobirdsfly.png",
+      "iconURL": "https://raw.githubusercontent.com/hhbluestar/altsource-feed/main/docs/icons/hentaipark.png",
       "tintColor": "#0EA5E9",
       "category": "entertainment",
       "screenshots": [],

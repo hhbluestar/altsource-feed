@@ -3,7 +3,7 @@
   "identifier": "com.hhbluestar.catloc.repo",
   "subtitle": "",
   "description": "",
-  "iconURL": "https://github.com/iiranlin.png",
+  "iconURL": "https://raw.githubusercontent.com/hhbluestar/altsource-feed/main/docs/icons/catloc.png",
   "website": "https://github.com/iiranlin/CatLoc",
   "tintColor": "#0EA5E9",
   "featuredApps": [
@@ -16,7 +16,7 @@
       "developerName": "iiranlin",
       "subtitle": "iphone 虚拟定位+外设硬件定位+内置隧道版本，testflight 商店直接安装试用",
       "localizedDescription": "iphone 虚拟定位+外设硬件定位+内置隧道版本，testflight 商店直接安装试用",
-      "iconURL": "https://github.com/iiranlin.png",
+      "iconURL": "https://raw.githubusercontent.com/hhbluestar/altsource-feed/main/docs/icons/catloc.png",
       "tintColor": "#0EA5E9",
       "category": "utilities",
       "screenshots": [],

@@ -3,7 +3,7 @@
   "identifier": "com.hhbluestar.anich.repo",
   "subtitle": "",
   "description": "",
-  "iconURL": "https://github.com/Sle2p.png",
+  "iconURL": "https://raw.githubusercontent.com/hhbluestar/altsource-feed/main/docs/icons/anich.png",
   "website": "https://github.com/Sle2p/AniCh",
   "tintColor": "#0EA5E9",
   "featuredApps": [
@@ -16,7 +16,7 @@
       "developerName": "Sle2p",
       "subtitle": "一个支持超分辨率的在线动漫弹幕APP。多平台，多番剧源，多弹幕，高清无广告。追番看番必备软件。",
       "localizedDescription": "一个支持超分辨率的在线动漫弹幕APP。多平台，多番剧源，多弹幕，高清无广告。追番看番必备软件。",
-      "iconURL": "https://github.com/Sle2p.png",
+      "iconURL": "https://raw.githubusercontent.com/hhbluestar/altsource-feed/main/docs/icons/anich.png",
       "tintColor": "#0EA5E9",
       "category": "entertainment",
       "screenshots": [],

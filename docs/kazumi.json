@@ -3,7 +3,7 @@
   "identifier": "com.hhbluestar.kazumi.repo",
   "subtitle": "",
   "description": "",
-  "iconURL": "https://github.com/Predidit.png",
+  "iconURL": "https://raw.githubusercontent.com/hhbluestar/altsource-feed/main/docs/icons/kazumi.png",
   "website": "https://github.com/Predidit/Kazumi",
   "tintColor": "#0EA5E9",
   "featuredApps": [
@@ -16,7 +16,7 @@
       "developerName": "Predidit",
       "subtitle": "基于自定义规则的番剧采集APP，支持流媒体在线观看，支持弹幕，支持实时超分辨率。",
       "localizedDescription": "基于自定义规则的番剧采集APP，支持流媒体在线观看，支持弹幕，支持实时超分辨率。",
-      "iconURL": "https://github.com/Predidit.png",
+      "iconURL": "https://raw.githubusercontent.com/hhbluestar/altsource-feed/main/docs/icons/kazumi.png",
       "tintColor": "#0EA5E9",
       "category": "entertainment",
       "screenshots": [],

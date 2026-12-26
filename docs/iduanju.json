@@ -3,7 +3,7 @@
   "identifier": "com.hhbluestar.iduanju.repo",
   "subtitle": "",
   "description": "",
-  "iconURL": "https://github.com/my-name-is-alan.png",
+  "iconURL": "https://raw.githubusercontent.com/hhbluestar/altsource-feed/main/docs/icons/iduanju.png",
   "website": "https://github.com/my-name-is-alan/iDuanJu",
   "tintColor": "#0EA5E9",
   "featuredApps": [
@@ -16,7 +16,7 @@
       "developerName": "my-name-is-alan",
       "subtitle": "i短剧：免费开源的 iOS 多源短剧/视频/漫画/Telegram 聚合播放器（SwiftUI + QuickJS …",
       "localizedDescription": "i短剧：免费开源的 iOS 多源短剧/视频/漫画/Telegram 聚合播放器（SwiftUI + QuickJS 插件沙箱）。GPL-3.0，禁止付费分发。",
-      "iconURL": "https://github.com/my-name-is-alan.png",
+      "iconURL": "https://raw.githubusercontent.com/hhbluestar/altsource-feed/main/docs/icons/iduanju.png",
       "tintColor": "#0EA5E9",
       "category": "entertainment",
       "screenshots": [],

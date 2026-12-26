@@ -3,7 +3,7 @@
   "identifier": "com.hhbluestar.cupox.repo",
   "subtitle": "",
   "description": "",
-  "iconURL": "https://github.com/kbykb.png",
+  "iconURL": "https://raw.githubusercontent.com/hhbluestar/altsource-feed/main/docs/icons/cupox.png",
   "website": "https://github.com/kbykb/CupO-X",
   "tintColor": "#0EA5E9",
   "featuredApps": [
@@ -16,7 +16,7 @@
       "developerName": "kbykb",
       "subtitle": "为 macOS · Windows · iOS · Android · Android TV 打造的全平台极简影院端…",
       "localizedDescription": "为 macOS · Windows · iOS · Android · Android TV 打造的全平台极简影院端 · Cross-platform minimalist cinema client",
-      "iconURL": "https://github.com/kbykb.png",
+      "iconURL": "https://raw.githubusercontent.com/hhbluestar/altsource-feed/main/docs/icons/cupox.png",
       "tintColor": "#0EA5E9",
       "category": "entertainment",
       "screenshots": [],

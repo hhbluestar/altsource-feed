@@ -3,7 +3,7 @@
   "identifier": "com.hhbluestar.wqguard.repo",
   "subtitle": "",
   "description": "",
-  "iconURL": "https://github.com/Kianuni.png",
+  "iconURL": "https://raw.githubusercontent.com/hhbluestar/altsource-feed/main/docs/icons/wqguard.png",
   "website": "https://github.com/Kianuni/WQGuard",
   "tintColor": "#0EA5E9",
   "featuredApps": [
@@ -16,7 +16,7 @@
       "developerName": "Kianuni",
       "subtitle": "🛡️ 面向 iOS 26.2+/27.x 的 100% 只读开源沙盒越权检测、侧载 IPA 审查与固件 CVE 防护工具",
       "localizedDescription": "🛡️ 面向 iOS 26.2+/27.x 的 100% 只读开源沙盒越权检测、侧载 IPA 审查与固件 CVE 防护工具 | 100% Read-Only iOS Sandbox Escape Scanner, IPA Auditor & Firmware CVE Guard",
-      "iconURL": "https://github.com/Kianuni.png",
+      "iconURL": "https://raw.githubusercontent.com/hhbluestar/altsource-feed/main/docs/icons/wqguard.png",
       "tintColor": "#0EA5E9",
       "category": "utilities",
       "screenshots": [],

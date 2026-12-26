@@ -3,7 +3,7 @@
   "identifier": "com.hhbluestar.hghub.repo",
   "subtitle": "",
   "description": "",
-  "iconURL": "https://github.com/Minireel.png",
+  "iconURL": "https://raw.githubusercontent.com/hhbluestar/altsource-feed/main/docs/icons/hghub.png",
   "website": "https://github.com/Minireel/HGhub",
   "tintColor": "#0EA5E9",
   "featuredApps": [
@@ -16,7 +16,7 @@
       "developerName": "Minireel",
       "subtitle": "Plug-in media player",
       "localizedDescription": "Plug-in media player",
-      "iconURL": "https://github.com/Minireel.png",
+      "iconURL": "https://raw.githubusercontent.com/hhbluestar/altsource-feed/main/docs/icons/hghub.png",
       "tintColor": "#0EA5E9",
       "category": "entertainment",
       "screenshots": [],

@@ -3,7 +3,7 @@
   "identifier": "com.hhbluestar.battlab.repo",
   "subtitle": "",
   "description": "",
-  "iconURL": "https://github.com/huami1314.png",
+  "iconURL": "https://raw.githubusercontent.com/hhbluestar/altsource-feed/main/docs/icons/battlab.png",
   "website": "https://github.com/huami1314/BattLab",
   "tintColor": "#0EA5E9",
   "featuredApps": [
@@ -16,7 +16,7 @@
       "developerName": "huami1314",
       "subtitle": "手机端电池底层遥测体检，纯只读分析系统日志",
       "localizedDescription": "手机端电池底层遥测体检，纯只读分析系统日志",
-      "iconURL": "https://github.com/huami1314.png",
+      "iconURL": "https://raw.githubusercontent.com/hhbluestar/altsource-feed/main/docs/icons/battlab.png",
       "tintColor": "#0EA5E9",
       "category": "utilities",
       "screenshots": [],

@@ -3,7 +3,7 @@
   "identifier": "com.hhbluestar.wqfiles.repo",
   "subtitle": "",
   "description": "",
-  "iconURL": "https://github.com/kolbicz.png",
+  "iconURL": "https://raw.githubusercontent.com/hhbluestar/altsource-feed/main/docs/icons/wqfiles.png",
   "website": "https://github.com/kolbicz/WQFiles",
   "tintColor": "#0EA5E9",
   "featuredApps": [
@@ -16,7 +16,7 @@
       "developerName": "kolbicz",
       "subtitle": "File browser, app data manager and cache cleaner for iOS 1…",
       "localizedDescription": "File browser, app data manager and cache cleaner for iOS 15 to 27 (worse_query and hotd0g sandbox escapes, no jailbreak)",
-      "iconURL": "https://github.com/kolbicz.png",
+      "iconURL": "https://raw.githubusercontent.com/hhbluestar/altsource-feed/main/docs/icons/wqfiles.png",
       "tintColor": "#0EA5E9",
       "category": "utilities",
       "screenshots": [],

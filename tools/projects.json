@@ -29,7 +29,8 @@
         "digest-cache": "tools/digests.json",
         "build-pattern": "b(\\d+)-unsigned",
         "sums-asset": "SHA256SUMS.txt",
-        "min-os": "16.0"
+        "min-os": "16.0",
+        "icon": "https://raw.githubusercontent.com/hhbluestar/altsource-feed/main/docs/icons/iduanju.png"
       }
     },
     {
@@ -48,7 +49,8 @@
         "limit": "3",
         "digest-cache": "tools/digests.json",
         "build-pattern": "-(\\d+)-ios-arm64",
-        "min-os": "15.0"
+        "min-os": "15.0",
+        "icon": "https://raw.githubusercontent.com/hhbluestar/altsource-feed/main/docs/icons/hentaipark.png"
       }
     },
     {
@@ -68,7 +70,8 @@
         "digest-cache": "tools/digests.json",
         "version-pattern": "^v?(\\d+\\.\\d+)",
         "build-pattern": "-(\\d+)-unsigned",
-        "min-os": "18.0"
+        "min-os": "18.0",
+        "icon": "https://raw.githubusercontent.com/hhbluestar/altsource-feed/main/docs/icons/catloc.png"
       }
     },
     {
@@ -86,7 +89,8 @@
         "asset-regex": "^WQGuard_v[\\d.]+\\.ipa$",
         "limit": "3",
         "digest-cache": "tools/digests.json",
-        "min-os": "16.0"
+        "min-os": "16.0",
+        "icon": "https://raw.githubusercontent.com/hhbluestar/altsource-feed/main/docs/icons/wqguard.png"
       }
     },
     {
@@ -104,7 +108,8 @@
         "asset-regex": "^iReloc-v[\\d.]+\\.ipa$",
         "limit": "3",
         "digest-cache": "tools/digests.json",
-        "min-os": "16.0"
+        "min-os": "16.0",
+        "icon": "https://raw.githubusercontent.com/hhbluestar/altsource-feed/main/docs/icons/ireloc.png"
       }
     },
     {
@@ -122,7 +127,8 @@
         "asset-regex": "^iPadn-[0-9.]+-unsigned\\.ipa$",
         "limit": "3",
         "digest-cache": "tools/digests.json",
-        "min-os": "16.0"
+        "min-os": "16.0",
+        "icon": "https://raw.githubusercontent.com/hhbluestar/altsource-feed/main/docs/icons/ipadn.png"
       }
     },
     {
@@ -142,7 +148,8 @@
         "digest-cache": "tools/digests.json",
         "version-pattern": "anich-ios-no_sign-([\\d.]+)\\.ipa",
         "min-os": "12.0",
-        "version-from": "filename"
+        "version-from": "filename",
+        "icon": "https://raw.githubusercontent.com/hhbluestar/altsource-feed/main/docs/icons/anich.png"
       }
     },
     {
@@ -162,7 +169,8 @@
         "digest-cache": "tools/digests.json",
         "version-pattern": "CupO-X-v([\\d.]+)-ios",
         "min-os": "15.0",
-        "version-from": "filename"
+        "version-from": "filename",
+        "icon": "https://raw.githubusercontent.com/hhbluestar/altsource-feed/main/docs/icons/cupox.png"
       }
     },
     {
@@ -180,7 +188,8 @@
         "asset-regex": "^WQFiles\\.ipa$",
         "limit": "3",
         "digest-cache": "tools/digests.json",
-        "min-os": "15.0"
+        "min-os": "15.0",
+        "icon": "https://raw.githubusercontent.com/hhbluestar/altsource-feed/main/docs/icons/wqfiles.png"
       }
     },
     {
@@ -198,7 +207,8 @@
         "asset-regex": "^HGhub_[\\d.]+_ios\\.ipa$",
         "limit": "3",
         "digest-cache": "tools/digests.json",
-        "min-os": "15.0"
+        "min-os": "15.0",
+        "icon": "https://raw.githubusercontent.com/hhbluestar/altsource-feed/main/docs/icons/hghub.png"
       }
     },
     {
@@ -220,7 +230,8 @@
         "build-pattern": "\\+(\\d+)-",
         "include-prerelease": true,
         "min-os": "15.5",
-        "version-from": "filename"
+        "version-from": "filename",
+        "icon": "https://raw.githubusercontent.com/hhbluestar/altsource-feed/main/docs/icons/guoapp.png"
       }
     },
     {
@@ -238,7 +249,8 @@
         "asset-regex": "^XMGO\\.ipa$",
         "limit": "3",
         "digest-cache": "tools/digests.json",
-        "min-os": "15.0"
+        "min-os": "15.0",
+        "icon": "https://raw.githubusercontent.com/hhbluestar/altsource-feed/main/docs/icons/xmgo.png"
       }
     },
     {
@@ -256,7 +268,8 @@
         "asset-regex": "^BattLab_[\\d.]+\\.ipa$",
         "limit": "3",
         "digest-cache": "tools/digests.json",
-        "min-os": "16.0"
+        "min-os": "16.0",
+        "icon": "https://raw.githubusercontent.com/hhbluestar/altsource-feed/main/docs/icons/battlab.png"
       }
     },
     {
@@ -274,7 +287,8 @@
         "asset-regex": "^Facet_[\\d.]+\\.ipa$",
         "limit": "3",
         "digest-cache": "tools/digests.json",
-        "min-os": "16.0"
+        "min-os": "16.0",
+        "icon": "https://raw.githubusercontent.com/hhbluestar/altsource-feed/main/docs/icons/facet.png"
       }
     },
     {
@@ -294,7 +308,8 @@
         "digest-cache": "tools/digests.json",
         "version-pattern": "Kazumi_ios_([\\d.]+)_no_sign",
         "min-os": "15.0",
-        "version-from": "filename"
+        "version-from": "filename",
+        "icon": "https://raw.githubusercontent.com/hhbluestar/altsource-feed/main/docs/icons/kazumi.png"
       }
     },
     {
@@ -314,7 +329,8 @@
         "digest-cache": "tools/digests.json",
         "version-pattern": "PiPixiv-v([\\d.]+)",
         "min-os": "18.0",
-        "version-from": "filename"
+        "version-from": "filename",
+        "icon": "https://raw.githubusercontent.com/hhbluestar/altsource-feed/main/docs/icons/pipixiv.png"
       }
     }
   ]

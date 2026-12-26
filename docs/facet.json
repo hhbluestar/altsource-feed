@@ -3,7 +3,7 @@
   "identifier": "com.hhbluestar.facet.repo",
   "subtitle": "",
   "description": "",
-  "iconURL": "https://github.com/huami1314.png",
+  "iconURL": "https://raw.githubusercontent.com/hhbluestar/altsource-feed/main/docs/icons/facet.png",
   "website": "https://github.com/huami1314/Facet",
   "tintColor": "#0EA5E9",
   "featuredApps": [
@@ -16,7 +16,7 @@
       "developerName": "huami1314",
       "subtitle": "iOS Wallet card face, status bar & system customization ut…",
       "localizedDescription": "iOS Wallet card face, status bar & system customization utility (iOS 26.0–27.4 beta & TrollStore)",
-      "iconURL": "https://github.com/huami1314.png",
+      "iconURL": "https://raw.githubusercontent.com/hhbluestar/altsource-feed/main/docs/icons/facet.png",
       "tintColor": "#0EA5E9",
       "category": "utilities",
       "screenshots": [],

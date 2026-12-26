@@ -3,7 +3,7 @@
   "identifier": "com.hhbluestar.guoapp.repo",
   "subtitle": "",
   "description": "",
-  "iconURL": "https://github.com/Xanerix.png",
+  "iconURL": "https://raw.githubusercontent.com/hhbluestar/altsource-feed/main/docs/icons/guoapp.png",
   "website": "https://github.com/Xanerix/guoapp",
   "tintColor": "#0EA5E9",
   "featuredApps": [
@@ -16,7 +16,7 @@
       "developerName": "Xanerix",
       "subtitle": "Flutter 多端独立影视应用",
       "localizedDescription": "Flutter 多端独立影视应用",
-      "iconURL": "https://github.com/Xanerix.png",
+      "iconURL": "https://raw.githubusercontent.com/hhbluestar/altsource-feed/main/docs/icons/guoapp.png",
       "tintColor": "#0EA5E9",
       "category": "entertainment",
       "screenshots": [],

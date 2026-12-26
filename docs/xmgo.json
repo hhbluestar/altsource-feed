@@ -3,7 +3,7 @@
   "identifier": "com.hhbluestar.xmgo.repo",
   "subtitle": "",
   "description": "",
-  "iconURL": "https://github.com/juzinailao.png",
+  "iconURL": "https://raw.githubusercontent.com/hhbluestar/altsource-feed/main/docs/icons/xmgo.png",
   "website": "https://github.com/juzinailao/XMGO",
   "tintColor": "#0EA5E9",
   "featuredApps": [
@@ -16,7 +16,7 @@
       "developerName": "juzinailao",
       "subtitle": "XMGO ios 第三方喜马拉雅免费听书 app，跳过广告过程，直接听书",
       "localizedDescription": "XMGO ios 第三方喜马拉雅免费听书 app，跳过广告过程，直接听书",
-      "iconURL": "https://github.com/juzinailao.png",
+      "iconURL": "https://raw.githubusercontent.com/hhbluestar/altsource-feed/main/docs/icons/xmgo.png",
       "tintColor": "#0EA5E9",
       "category": "entertainment",
       "screenshots": [],
