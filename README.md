@@ -9,15 +9,15 @@
 
 | 用途 | 地址 |
 |---|---|
-| 合集（16 个 App，含 3 个历史版本） | `https://raw.githubusercontent.com/hhbluestar/altsource-feed/main/docs/all-in-one.json` |
-| **LiveContainer 专用**（每个 App 只列最新版） | `https://raw.githubusercontent.com/hhbluestar/altsource-feed/main/docs/livecontainer.json` |
+| 唯一合集源（16 个 App，每个 3 个历史版本） | `https://raw.githubusercontent.com/hhbluestar/altsource-feed/main/docs/all-in-one.json` |
 | 单个项目 | `https://raw.githubusercontent.com/hhbluestar/altsource-feed/main/docs/<slug>.json` |
 
 各项目的 slug 见下表。
 
-**LiveContainer 为什么要单独一份**：它的解析器把构建号映射到 `buildNumber`（`case buildVersion = "buildNumber"`），
-不认 `buildVersion`；而且它取 `versions.first` 当最新版、不做排序，详情页还会把所有版本列出来。
-`livecontainer.json` 每个 App 只留最新版、`buildNumber` 补齐，两个键都写，SideStore / AltStore / Feather 用 all-in-one 不受影响。
+**一份清单通吃 SideStore / AltStore / Feather / LiveContainer**。客户端之间的字段差异已经在这份文件里抹平：
+构建号同时写 `buildVersion`（AltStore / SideStore / Feather 读）和 `buildNumber`（LiveContainer 读），
+`versions` 按版本号从新到旧排好，所以无论哪个客户端把第一条当"最新版"都拿得到最新。
+LiveContainer 的详情页会把 3 个版本都列出来，**点最上面那一条**即为最新版（下面的可用于回退旧版）。
 
 `raw.githubusercontent.com` 的缓存只有 5 分钟，仓库里的文件一改，最多 5 分钟后取到的就是新版，
 不存在 CDN 节点长期吐旧清单的问题。

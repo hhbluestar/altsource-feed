@@ -115,9 +115,7 @@ def main():
 
     m = cfg.get("merge") or {}
     if m.get("enabled"):
-        merged = merge(sources, m, out_dir)
-        # 顺带派生 LiveContainer 专用清单（只留最新版 + buildNumber）
-        subprocess.run([sys.executable, os.path.join(HERE, "make_lc_feed.py"), merged], check=False)
+        merge(sources, m, out_dir)
 
 
 if __name__ == "__main__":
