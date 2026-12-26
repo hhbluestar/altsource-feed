@@ -38,6 +38,7 @@
           "downloadURL": "https://github.com/Sle2p/AniCh/releases/download/1.5.32/anich-ios-no_sign-1.5.32.ipa",
           "size": 41738581,
           "buildVersion": "1.5.32",
+          "buildNumber": "1.5.32",
           "minOSVersion": "12.0",
           "sha256": "8b53edf9e817a23e4c0007747b5a348b93ad2629cf54080e91150b4178c95efb"
         },
@@ -48,6 +49,7 @@
           "downloadURL": "https://github.com/Sle2p/AniCh/releases/download/1.5.31/anich-ios-no_sign-1.5.31.ipa",
           "size": 41666992,
           "buildVersion": "1.5.31",
+          "buildNumber": "1.5.31",
           "minOSVersion": "12.0",
           "sha256": "a77f0fa95c8916a7df1f3c5dfb05541c4b74d5e8284768be35606b74c460af57"
         },
@@ -58,6 +60,7 @@
           "downloadURL": "https://github.com/Sle2p/AniCh/releases/download/1.5.30/anich-ios-no_sign-1.5.30.ipa",
           "size": 25307024,
           "buildVersion": "1.5.30",
+          "buildNumber": "1.5.30",
           "minOSVersion": "12.0",
           "sha256": "79a0654443c8bdb6459e2c35e13fadc2e1c180e312f6d4bf508e7437cd6eb7a4"
         }

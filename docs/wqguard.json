@@ -38,6 +38,7 @@
           "downloadURL": "https://github.com/Kianuni/WQGuard/releases/download/v1.4.2/WQGuard_v1.4.2.ipa",
           "size": 3027285,
           "buildVersion": "1.4.2",
+          "buildNumber": "1.4.2",
           "minOSVersion": "16.0",
           "sha256": "7e1e7f160a45b4e9a5153053ff30a229f1d77ab043c102165b7e98c9dc356ba3"
         },
@@ -48,6 +49,7 @@
           "downloadURL": "https://github.com/Kianuni/WQGuard/releases/download/v1.4.1/WQGuard_v1.4.1.ipa",
           "size": 2983702,
           "buildVersion": "1.4.1",
+          "buildNumber": "1.4.1",
           "minOSVersion": "16.0",
           "sha256": "bfd24075b99285a0b10c2e9bf9e72c5f09ea8c3d0a748e376594d55c73c240e7"
         },
@@ -58,6 +60,7 @@
           "downloadURL": "https://github.com/Kianuni/WQGuard/releases/download/v1.4.0/WQGuard_v1.4.0.ipa",
           "size": 2952060,
           "buildVersion": "1.4.0",
+          "buildNumber": "1.4.0",
           "minOSVersion": "16.0",
           "sha256": "d690adafc19aab24b450c11d53c49d027344b9c25089366055a2f0c013835e4d"
         }

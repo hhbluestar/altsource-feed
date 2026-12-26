@@ -96,6 +96,7 @@ def merge(sources, cfg, out_dir):
         json.dump(merged, f, ensure_ascii=False, indent=2)
         f.write("\n")
     print(f"\n合并完成：{len(apps)} 个 App → {path}（{os.path.getsize(path)} 字节）", file=sys.stderr)
+    return path
 
 
 def main():
@@ -114,7 +115,9 @@ def main():
 
     m = cfg.get("merge") or {}
     if m.get("enabled"):
-        merge(sources, m, out_dir)
+        merged = merge(sources, m, out_dir)
+        # 顺带派生 LiveContainer 专用清单（只留最新版 + buildNumber）
+        subprocess.run([sys.executable, os.path.join(HERE, "make_lc_feed.py"), merged], check=False)
 
 
 if __name__ == "__main__":

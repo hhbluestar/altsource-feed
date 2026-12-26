@@ -38,6 +38,7 @@
           "downloadURL": "https://github.com/iiranlin/CatLoc/releases/download/v1.0.0-build.7/CatLoc-1.0-7-unsigned.ipa",
           "size": 3606183,
           "buildVersion": "7",
+          "buildNumber": "7",
           "minOSVersion": "18.0",
           "sha256": "87791cc54e02f605d1fc0eb6328b958da37c84701d2d34ef34b3ba2d017344f6"
         },
@@ -48,6 +49,7 @@
           "downloadURL": "https://github.com/iiranlin/CatLoc/releases/download/v1.0.0/CatLoc-1.0-1-unsigned.ipa",
           "size": 3734553,
           "buildVersion": "1",
+          "buildNumber": "1",
           "minOSVersion": "18.0",
           "sha256": "1f7efc171717cdd7ef2c03ae3a2723c4720842712ab53a37240ed0a49be99a7d"
         }

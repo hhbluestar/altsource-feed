@@ -38,6 +38,7 @@
           "downloadURL": "https://github.com/Minireel/HGhub/releases/download/v0.0.11/HGhub_0.0.11_ios.ipa",
           "size": 5922618,
           "buildVersion": "0.0.11",
+          "buildNumber": "0.0.11",
           "minOSVersion": "15.0",
           "sha256": "ea0322e733f0a71e8fb9082a1b712b1bd4397c9435eab8e93c42df99cee78181"
         },
@@ -48,6 +49,7 @@
           "downloadURL": "https://github.com/Minireel/HGhub/releases/download/v0.0.10/HGhub_0.0.10_ios.ipa",
           "size": 5920154,
           "buildVersion": "0.0.10",
+          "buildNumber": "0.0.10",
           "minOSVersion": "15.0",
           "sha256": "ae80d4c0ec1a27e4aa501ffa20da343290868bcbc3d888873316ce6593bd17bd"
         },
@@ -58,6 +60,7 @@
           "downloadURL": "https://github.com/Minireel/HGhub/releases/download/v0.0.9/HGhub_0.0.9_ios.ipa",
           "size": 5917863,
           "buildVersion": "0.0.9",
+          "buildNumber": "0.0.9",
           "minOSVersion": "15.0",
           "sha256": "877b1964ce982c74d229c0181e130b149988114d1aa5ac26ee9cd921d1c6adea"
         }

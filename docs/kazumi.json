@@ -38,6 +38,7 @@
           "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.5.1/Kazumi_ios_2.5.1_no_sign.ipa",
           "size": 31561544,
           "buildVersion": "2.5.1",
+          "buildNumber": "2.5.1",
           "minOSVersion": "15.0",
           "sha256": "560790465e81765785c78e56dd8ee5aa2837e9c28037c5dc964137a10e884479"
         },
@@ -48,6 +49,7 @@
           "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.5.0/Kazumi_ios_2.5.0_no_sign.ipa",
           "size": 30666036,
           "buildVersion": "2.5.0",
+          "buildNumber": "2.5.0",
           "minOSVersion": "15.0",
           "sha256": "4bd9e1d9fb8c02c8c79d823469b0be10d77764cb3da47a9e1e668c61d3324255"
         },
@@ -58,6 +60,7 @@
           "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.4.9/Kazumi_ios_2.4.9_no_sign.ipa",
           "size": 30514267,
           "buildVersion": "2.4.9",
+          "buildNumber": "2.4.9",
           "minOSVersion": "15.0",
           "sha256": "bd45d0354b263db649fb6845db7c3bbc18f2dc513a5f966c6ee5c7a0bb99053a"
         }

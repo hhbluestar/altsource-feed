@@ -38,6 +38,7 @@
           "downloadURL": "https://github.com/copymuse/iReloc/releases/download/1.1.0/iReloc-v1.1.0.ipa",
           "size": 6845016,
           "buildVersion": "1.1.0",
+          "buildNumber": "1.1.0",
           "minOSVersion": "16.0",
           "sha256": "4e2f6de6094b714fdfedfa8fe96e727113119e69827262a8657aa75ea6bff8b3"
         }

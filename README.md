@@ -5,22 +5,17 @@
 
 ## 源地址
 
-**推荐用 jsDelivr**（国内可直连，不需要域名、不需要开 Pages）：
+**直接用 GitHub 原始地址**，不经过任何 CDN / 镜像：
 
 | 源 | 地址 |
 |---|---|
-| 合集（16 个 App） | `https://cdn.jsdelivr.net/gh/hhbluestar/altsource-feed@main/docs/all-in-one.json` |
-| 单个项目 | `https://cdn.jsdelivr.net/gh/hhbluestar/altsource-feed@main/docs/<slug>.json` |
+| 合集（16 个 App） | `https://raw.githubusercontent.com/hhbluestar/altsource-feed/main/docs/all-in-one.json` |
+| 单个项目 | `https://raw.githubusercontent.com/hhbluestar/altsource-feed/main/docs/<slug>.json` |
 
-各项目的 slug 见下表。备选通道（内容完全一样）：
+各项目的 slug 见下表。
 
-- GitHub 原始：`https://raw.githubusercontent.com/hhbluestar/altsource-feed/main/docs/all-in-one.json`
-- gh-proxy 镜像：`https://gh-proxy.com/https://raw.githubusercontent.com/hhbluestar/altsource-feed/main/docs/all-in-one.json`
-- GitHub Pages：开启后 `https://hhbluestar.github.io/altsource-feed/all-in-one.json`
-
-jsDelivr 会缓存文件，仓库里的工作流已带 purge 步骤（按 `docs/*.json` 自动枚举）；
-手动改文件想马上生效，访问一次
-`https://purge.jsdelivr.net/gh/hhbluestar/altsource-feed@main/docs/all-in-one.json`。
+`raw.githubusercontent.com` 的缓存只有 5 分钟，仓库里的文件一改，最多 5 分钟后取到的就是新版，
+不存在 CDN 节点长期吐旧清单的问题。
 
 ## 收录清单
 
@@ -58,7 +53,7 @@ SideStore → Sources → 右上角 `+` → 粘贴合集地址 → Add。
 - 每 6 小时（`cron: 0 */6 * * *`）跑一次，也可在 Actions 页手动 `Run workflow`
 - 用 `secrets.GITHUB_TOKEN` 读 GitHub API 拿每个 Release 的资产名、大小与官方 `digest`
 - 重新生成 `docs/*.json`，有变化才提交（提交者是 `altsource-bot`）
-- 提交后清 jsDelivr 缓存，手机端下一次刷新就能看到新版
+- 提交完成，raw 地址最多 5 分钟后即为新版，手机端下一次刷新就能看到
 
 所以作者发新版本后，你什么都不用做，最多等 6 小时（想更快把 cron 改成 `0 */2 * * *`）。
 
@@ -70,7 +65,7 @@ tools/make_altsource.py                  单项目生成器
 tools/build_all.py                       批量生成 + 合并合集
 tools/projects.json                      16 个项目配置（加/删项目改这里）
 tools/digests.json                       sha256 缓存，API 限流时靠它保住校验值
-docs/*.json                              生成产物，jsDelivr / Pages 指向这里
+docs/*.json                              生成产物，源地址指向这里
 ```
 
 ## 加一个新项目

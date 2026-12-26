@@ -42,13 +42,3 @@ jobs:
             git push
             echo "changed=true" >> "$GITHUB_OUTPUT"
           fi
-
-      # jsDelivr 会缓存 GitHub 文件，不清缓存手机端可能拿到旧清单
-      - name: Purge jsDelivr cache
-        if: steps.commit.outputs.changed == 'true'
-        run: |
-          # 按 docs 目录实际文件枚举，新增/删除项目时不用改这里
-          for f in docs/*.json; do
-            curl -sS "https://purge.jsdelivr.net/gh/${{ github.repository }}@main/$f" > /dev/null || true
-            echo "purged $f"
-          done

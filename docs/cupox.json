@@ -38,6 +38,7 @@
           "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.34/CupO-X-v1.0.34-ios-unsigned.ipa",
           "size": 17035032,
           "buildVersion": "1.0.34",
+          "buildNumber": "1.0.34",
           "minOSVersion": "15.0",
           "sha256": "8a6a9909aa9e8e48900aa924975cc6e6b1baecf300ba35a13abbbc1ec781d66b"
         },
@@ -48,6 +49,7 @@
           "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.33/CupO-X-v1.0.33-ios-unsigned.ipa",
           "size": 17032975,
           "buildVersion": "1.0.33",
+          "buildNumber": "1.0.33",
           "minOSVersion": "15.0",
           "sha256": "e370fe5d544be7726f251b151bd2de4413a4e747fa6930e28549cb3bac8cd1c1"
         },
@@ -58,6 +60,7 @@
           "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.32/CupO-X-v1.0.32-ios-unsigned.ipa",
           "size": 16990294,
           "buildVersion": "1.0.32",
+          "buildNumber": "1.0.32",
           "minOSVersion": "15.0",
           "sha256": "f70a74d568ca4694a06a4b7b6b6cd993660207b95a26279e7f66a9da67af302d"
         }

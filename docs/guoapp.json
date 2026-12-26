@@ -38,6 +38,7 @@
           "downloadURL": "https://github.com/Xanerix/guoapp/releases/download/app-pre-release/guoapp-2.0.7%2B119-pre.20261226.ddadf1c-ios-unsigned.ipa",
           "size": 55902146,
           "buildVersion": "119",
+          "buildNumber": "119",
           "minOSVersion": "15.5",
           "sha256": "547ec6ff70d0e02e71817339195cbfe74dd8e649910d5c5975f0aa0fb490cf4d"
         },
@@ -48,6 +49,7 @@
           "downloadURL": "https://github.com/Xanerix/guoapp/releases/download/app-v2.0.6-118/guoapp-2.0.6%2B118-ios-unsigned.ipa",
           "size": 49682434,
           "buildVersion": "118",
+          "buildNumber": "118",
           "minOSVersion": "15.5",
           "sha256": "01847b326afe3a51fc07436e7db231076c40de4f85cc594081e752a7e9ddf08b"
         }

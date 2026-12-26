@@ -38,6 +38,7 @@
           "downloadURL": "https://github.com/huami1314/BattLab/releases/download/v0.1.2/BattLab_0.1.2.ipa",
           "size": 269082,
           "buildVersion": "0.1.2",
+          "buildNumber": "0.1.2",
           "minOSVersion": "16.0",
           "sha256": "cddee2876d40a5f727d708b9cd42a0e19362e26cd66160d4dbcab312c01cca4c"
         },
@@ -48,6 +49,7 @@
           "downloadURL": "https://github.com/huami1314/BattLab/releases/download/v0.1.1/BattLab_0.1.1.ipa",
           "size": 268676,
           "buildVersion": "0.1.1",
+          "buildNumber": "0.1.1",
           "minOSVersion": "16.0",
           "sha256": "bd3b7ffa7d7aa2ff28ad96d7310633cc7db77f8bf49b6bac8fc966e7b27ed37f"
         }

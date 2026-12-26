@@ -38,6 +38,7 @@
           "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.93/WQFiles.ipa",
           "size": 4409193,
           "buildVersion": "0.9.93",
+          "buildNumber": "0.9.93",
           "minOSVersion": "15.0",
           "sha256": "7df95e65ebc7ce622a78abff561f760453ddf7dfc3d18d497c3dba3a1f329e32"
         },
@@ -48,6 +49,7 @@
           "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.92/WQFiles.ipa",
           "size": 4390961,
           "buildVersion": "0.9.92",
+          "buildNumber": "0.9.92",
           "minOSVersion": "15.0",
           "sha256": "f56f04d6a9b323842715ba13f2ce81736861d8ec843c017c04d4117d8aed59ca"
         },
@@ -58,6 +60,7 @@
           "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.91/WQFiles.ipa",
           "size": 4370774,
           "buildVersion": "0.9.91",
+          "buildNumber": "0.9.91",
           "minOSVersion": "15.0",
           "sha256": "10d678ca6abefae0c0b6591a73ea2c2e4e179846b62710c03edd136a5ae90759"
         }

@@ -38,6 +38,7 @@
           "downloadURL": "https://github.com/mengangs/ipadn/releases/download/v2.3.5/iPadn-2.3.5-unsigned.ipa",
           "size": 50052300,
           "buildVersion": "2.3.5",
+          "buildNumber": "2.3.5",
           "minOSVersion": "16.0",
           "sha256": "87fbae3a85be6a9dfea945e6697a19de87c18cb73f04aa2bad358986bdb9d7a3"
         },
@@ -48,6 +49,7 @@
           "downloadURL": "https://github.com/mengangs/ipadn/releases/download/v2.3.4/iPadn-2.3.4-unsigned.ipa",
           "size": 49929497,
           "buildVersion": "2.3.4",
+          "buildNumber": "2.3.4",
           "minOSVersion": "16.0",
           "sha256": "9e03156799f0f8f7b69d2c3927d93f5cca4f87feab5786008cdf7a60602688e6"
         },
@@ -58,6 +60,7 @@
           "downloadURL": "https://github.com/mengangs/ipadn/releases/download/v2.3.3/iPadn-2.3.3-unsigned.ipa",
           "size": 49810722,
           "buildVersion": "2.3.3",
+          "buildNumber": "2.3.3",
           "minOSVersion": "16.0",
           "sha256": "edcc810ae3360bab13744c53496c5f7cb7a4f5f3283f9d0c33736533cdc56f74"
         }

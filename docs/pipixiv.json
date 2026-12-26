@@ -38,6 +38,7 @@
           "downloadURL": "https://github.com/darriousliu/PiPixiv/releases/download/v2.9.2/PiPixiv-v2.9.2-ios.ipa",
           "size": 24707986,
           "buildVersion": "2.9.2",
+          "buildNumber": "2.9.2",
           "minOSVersion": "18.0",
           "sha256": "e7e3b9ffa9cbc3d8db324f3334fb3e46cb838ba99f6a4e201aeb634e34dcced7"
         },
@@ -48,6 +49,7 @@
           "downloadURL": "https://github.com/darriousliu/PiPixiv/releases/download/v2.9.1/PiPixiv-v2.9.1-ios.ipa",
           "size": 24234251,
           "buildVersion": "2.9.1",
+          "buildNumber": "2.9.1",
           "minOSVersion": "18.0",
           "sha256": "e90bf42c844372c33b3e3e5a01dd465eef771cf7220ca3bb3662961edf35e625"
         },
@@ -58,6 +60,7 @@
           "downloadURL": "https://github.com/darriousliu/PiPixiv/releases/download/v2.9.0/PiPixiv-v2.9.0-ios.ipa",
           "size": 24165195,
           "buildVersion": "2.9.0",
+          "buildNumber": "2.9.0",
           "minOSVersion": "18.0",
           "sha256": "3724062a6c04a9a238297c092dc979c9c4c76f8d93445af733c46cb011a95850"
         }

@@ -38,6 +38,7 @@
           "downloadURL": "https://github.com/juzinailao/XMGO/releases/download/v0.1.2/XMGO.ipa",
           "size": 29114638,
           "buildVersion": "0.1.2",
+          "buildNumber": "0.1.2",
           "minOSVersion": "15.0",
           "sha256": "fb106a46e8a3a6df11751d9110149209deb19d900c39df81e3fec7e2cb2233ae"
         },
@@ -48,6 +49,7 @@
           "downloadURL": "https://github.com/juzinailao/XMGO/releases/download/v0.1.1/XMGO.ipa",
           "size": 29110128,
           "buildVersion": "0.1.1",
+          "buildNumber": "0.1.1",
           "minOSVersion": "15.0",
           "sha256": "aa4b050ac3c5c793ccc547334122749037da492b096a01ffb39e1ab7e813ccea"
         },
@@ -58,6 +60,7 @@
           "downloadURL": "https://github.com/juzinailao/XMGO/releases/download/v0.1.0/XMGO.ipa",
           "size": 27988910,
           "buildVersion": "0.1.0",
+          "buildNumber": "0.1.0",
           "minOSVersion": "15.0",
           "sha256": "90bcd74a72e872da6ea5664f6970927c796bf65a9d8ccb7e6e926e0d2eb5fbde"
         }

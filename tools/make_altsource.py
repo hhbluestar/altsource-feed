@@ -304,6 +304,9 @@ def build(args):
         # buildVersion 在 AltStore 规范里是必填项，缺失可能让客户端解析失败；
         # 文件名里提不到构建号时退化为版本号本身，保证字段始终存在且单调
         entry["buildVersion"] = build_no or entry["version"]
+        # LiveContainer 的解析器把构建号映射到 "buildNumber" 这个键（引擎里
+        # `case buildVersion = "buildNumber"`），只写 buildVersion 它读不到
+        entry["buildNumber"] = entry["buildVersion"]
         min_os = meta.get("min_os", "") if args.min_os == "auto" else args.min_os
         if min_os:
             entry["minOSVersion"] = min_os
