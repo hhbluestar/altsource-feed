@@ -7,12 +7,17 @@
 
 **直接用 GitHub 原始地址**，不经过任何 CDN / 镜像：
 
-| 源 | 地址 |
+| 用途 | 地址 |
 |---|---|
-| 合集（16 个 App） | `https://raw.githubusercontent.com/hhbluestar/altsource-feed/main/docs/all-in-one.json` |
+| 合集（16 个 App，含 3 个历史版本） | `https://raw.githubusercontent.com/hhbluestar/altsource-feed/main/docs/all-in-one.json` |
+| **LiveContainer 专用**（每个 App 只列最新版） | `https://raw.githubusercontent.com/hhbluestar/altsource-feed/main/docs/livecontainer.json` |
 | 单个项目 | `https://raw.githubusercontent.com/hhbluestar/altsource-feed/main/docs/<slug>.json` |
 
 各项目的 slug 见下表。
+
+**LiveContainer 为什么要单独一份**：它的解析器把构建号映射到 `buildNumber`（`case buildVersion = "buildNumber"`），
+不认 `buildVersion`；而且它取 `versions.first` 当最新版、不做排序，详情页还会把所有版本列出来。
+`livecontainer.json` 每个 App 只留最新版、`buildNumber` 补齐，两个键都写，SideStore / AltStore / Feather 用 all-in-one 不受影响。
 
 `raw.githubusercontent.com` 的缓存只有 5 分钟，仓库里的文件一改，最多 5 分钟后取到的就是新版，
 不存在 CDN 节点长期吐旧清单的问题。
