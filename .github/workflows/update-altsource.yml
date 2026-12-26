@@ -1,0 +1,53 @@
+name: Update AltSource feed
+
+# 项目作者发新版本后自动重新生成源清单，SideStore / AltStore 轮询即可看到更新
+on:
+  schedule:
+    - cron: "0 */6 * * *"      # 每 6 小时（UTC），想更频繁可改成 "0 */2 * * *"
+  workflow_dispatch:            # 支持手动触发
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      # 有 GITHUB_TOKEN 时走 GitHub API，能自动带上 sha256；
+      # 额度不够时脚本会自动降级到 atom + 资产页抓取，不会失败
+      - name: Generate sources
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 tools/build_all.py tools/projects.json
+
+      - name: Commit generated feed
+        id: commit
+        run: |
+          git config user.name  "altsource-bot"
+          git config user.email "altsource-bot@users.noreply.github.com"
+          git add docs tools/digests.json
+          if git diff --staged --quiet; then
+            echo "清单无变化，跳过提交"
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            git commit -m "chore: refresh altsource feed $(date -u +%Y-%m-%dT%H:%MZ)"
+            git push
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      # jsDelivr 会缓存 GitHub 文件，不清缓存手机端可能拿到旧清单
+      - name: Purge jsDelivr cache
+        if: steps.commit.outputs.changed == 'true'
+        run: |
+          for f in all-in-one iduanju utm camlo; do
+            curl -sS "https://purge.jsdelivr.net/gh/${{ github.repository }}@main/docs/$f.json" || true
+            echo
+          done

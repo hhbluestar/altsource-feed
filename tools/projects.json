@@ -1,0 +1,80 @@
+{
+  "output_dir": "../docs",
+  "merge": {
+    "enabled": true,
+    "identifier": "com.mynameisalan.selfhosted.repo",
+    "name": "自建源 · 多项目合集",
+    "subtitle": "由官方 Release 自动生成的第三方源合集",
+    "description": "本源的每个 App 都直接指向对应项目的官方 GitHub Release 原始安装包，不做二次修改或重新签名。",
+    "icon": "https://github.com/my-name-is-alan.png",
+    "tint": "#E8590C",
+    "website": "https://github.com/my-name-is-alan/iDuanJu",
+    "out": "all-in-one.json"
+  },
+  "projects": [
+    {
+      "repo": "my-name-is-alan/iDuanJu",
+      "identifier": "com.mynameisalan.iduanju.repo",
+      "name": "i短剧 · 第三方更新源",
+      "out": "iduanju.json",
+      "args": {
+        "subtitle": "i短剧 自动更新源 · 非官方整理（GPL-3.0，禁止付费分发）",
+        "description": "由 my-name-is-alan/iDuanJu 官方 GitHub Release 自动生成的第三方更新源，直接指向官方原始未签名安装包。",
+        "bundle-id": "com.local.STV",
+        "app-name": "i短剧",
+        "developer": "my-name-is-alan",
+        "app-subtitle": "多源短剧 / 视频 / 漫画聚合播放器",
+        "app-description": "基于 SwiftUI + QuickJS 插件沙箱的短剧聚合播放器。官方发布未签名 IPA，安装需自行签名（SideStore / AltStore / Feather 等）。内容来源由用户添加的插件决定，请自行确认所用来源的授权情况。",
+        "category": "entertainment",
+        "tint": "#E8590C",
+        "asset-regex": "STV-.*\\.ipa$",
+        "min-os": "16.0",
+        "limit": "5",
+        "sums-asset": "SHA256SUMS.txt",
+        "build-pattern": "b(\\d+)-unsigned",
+        "digest-cache": "tools/digests.json"
+      }
+    },
+    {
+      "repo": "utmapp/UTM",
+      "identifier": "com.utmapp.utm.repo",
+      "name": "UTM · 第三方更新源",
+      "out": "utm.json",
+      "args": {
+        "subtitle": "UTM 虚拟机（免费版）自动更新源 · 非官方整理",
+        "description": "由 utmapp/UTM 官方 GitHub Release 自动生成的第三方更新源，指向官方原始安装包。",
+        "bundle-id": "com.utmapp.UTM",
+        "app-name": "UTM",
+        "developer": "utmapp",
+        "app-subtitle": "iOS 上的完整虚拟机（QEMU / 免费版）",
+        "app-description": "基于 QEMU 的 iOS / iPadOS 虚拟机宿主。",
+        "category": "utilities",
+        "tint": "#4C6EF5",
+        "asset-regex": "^UTM\\.ipa$",
+        "min-os": "15.0",
+        "limit": "3",
+        "digest-cache": "tools/digests.json"
+      }
+    },
+    {
+      "repo": "Kianuni/Camlo",
+      "identifier": "com.kianuni.Camlo.repo",
+      "name": "Camlo · 第三方更新源",
+      "out": "camlo.json",
+      "args": {
+        "subtitle": "Camlo 动态锁屏工坊自动更新源 · 非官方整理",
+        "description": "由 Kianuni/Camlo 官方 GitHub Release 自动生成的第三方更新源。",
+        "bundle-id": "com.kianuni.Camlo",
+        "app-name": "Camlo",
+        "developer": "Kianuni",
+        "app-subtitle": "设备端动态锁屏与壁纸工坊",
+        "app-description": "设备端动态锁屏工坊，可把相册视频与实况照片做成动态锁屏。",
+        "category": "utilities",
+        "tint": "#CF7D46",
+        "asset-regex": "^Camlo_.*\\.ipa$",
+        "limit": "3",
+        "digest-cache": "tools/digests.json"
+      }
+    }
+  ]
+}
