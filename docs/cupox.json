@@ -1,0 +1,68 @@
+{
+  "name": "CupO-X · 第三方更新源",
+  "identifier": "com.hhbluestar.cupox.repo",
+  "subtitle": "",
+  "description": "",
+  "iconURL": "https://github.com/kbykb.png",
+  "website": "https://github.com/kbykb/CupO-X",
+  "tintColor": "#0EA5E9",
+  "featuredApps": [
+    "com.cupo.x"
+  ],
+  "apps": [
+    {
+      "name": "CupO-X",
+      "bundleIdentifier": "com.cupo.x",
+      "developerName": "kbykb",
+      "subtitle": "为 macOS · Windows · iOS · Android · Android TV 打造的全平台极简影院端…",
+      "localizedDescription": "为 macOS · Windows · iOS · Android · Android TV 打造的全平台极简影院端 · Cross-platform minimalist cinema client",
+      "iconURL": "https://github.com/kbykb.png",
+      "tintColor": "#0EA5E9",
+      "category": "entertainment",
+      "screenshots": [],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.0.34",
+      "buildVersion": "1.0.34",
+      "versionDate": "2026-12-24T11:05:18Z",
+      "versionDescription": "更新亮点\n· 彻底修复直播页面退出死循环：固定 CupoShell 导航页面状态，防止手机横竖屏切换跨越 840dp 断点时重建 LivePage 进而再次触发自动进入直播。\n· 彻底修复播放页无法返回与自锁：顶部返回按钮直接退出播放页、不再被控制栏焦点拦截；移动端系统返回手势与 iOS 侧滑返回恢复畅通，并补齐直播遥控器 goBack 键路由。\n· 优化横竖屏方向管理：手机退出播放器后自动恢复竖屏、不再卡死横屏，同时新增手机端横竖屏切换按钮，并排除平板与非标 Android TV 盒子以避免误触发强制转屏。\n\n完整变更对比：https://github.com/kbykb/CupO-X/compare/v1.0.33...v1.0.34",
+      "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.34/CupO-X-v1.0.34-ios-unsigned.ipa",
+      "size": 17035032,
+      "versions": [
+        {
+          "version": "1.0.34",
+          "date": "2026-12-24T11:05:18Z",
+          "localizedDescription": "更新亮点\n· 彻底修复直播页面退出死循环：固定 CupoShell 导航页面状态，防止手机横竖屏切换跨越 840dp 断点时重建 LivePage 进而再次触发自动进入直播。\n· 彻底修复播放页无法返回与自锁：顶部返回按钮直接退出播放页、不再被控制栏焦点拦截；移动端系统返回手势与 iOS 侧滑返回恢复畅通，并补齐直播遥控器 goBack 键路由。\n· 优化横竖屏方向管理：手机退出播放器后自动恢复竖屏、不再卡死横屏，同时新增手机端横竖屏切换按钮，并排除平板与非标 Android TV 盒子以避免误触发强制转屏。\n\n完整变更对比：https://github.com/kbykb/CupO-X/compare/v1.0.33...v1.0.34",
+          "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.34/CupO-X-v1.0.34-ios-unsigned.ipa",
+          "size": 17035032,
+          "buildVersion": "1.0.34",
+          "minOSVersion": "15.0",
+          "sha256": "8a6a9909aa9e8e48900aa924975cc6e6b1baecf300ba35a13abbbc1ec781d66b"
+        },
+        {
+          "version": "1.0.33",
+          "date": "2026-12-24T08:13:35Z",
+          "localizedDescription": "更新亮点\n· 新增纯 Dart 零依赖 DLNA 投屏（手机 / 平板 / 桌面均可用）：自动局域网 SSDP 发现智能电视与电视盒子（兼容酒店/民宿电视，支持手动输入 IP 兜底）；播放页遥控模式支持播放/暂停、进度拖动、音量调节、选集、切换画质/转码流，以及无缝切回本机续播。\n· 智能直连 / 局域网中转双模式与清晰状态提示：普通公网直链由电视独立拉流（页面绿标提示可放心锁屏或退出）；网盘及防盗链片源自动按需开启临时局域网中转端口（页面琥珀标明确提示需保持本页在前台并防息屏，停投即关端口、零 Cookie 泄露）。\n· TV 遥控器全功能 D-Pad 播控导航（修复 #10）：点播模式下遥控器按方向键 / 菜单键即可流畅进入底部播控栏操作「下一集、选集、换源、画质、音轨/字幕、倍速、画面比例、片头片尾」等全部功能，支持频道上下键直接切集、返回键先收起控制栏再退出，并保留左右长按加速快进。\n\n完整变更对比：https://github.com/kbykb/CupO-X/compare/v1.0.32...v1.0.33",
+          "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.33/CupO-X-v1.0.33-ios-unsigned.ipa",
+          "size": 17032975,
+          "buildVersion": "1.0.33",
+          "minOSVersion": "15.0",
+          "sha256": "e370fe5d544be7726f251b151bd2de4413a4e747fa6930e28549cb3bac8cd1c1"
+        },
+        {
+          "version": "1.0.32",
+          "date": "2026-12-23T13:26:30Z",
+          "localizedDescription": "更新亮点\n· 4K 字幕全链路重做与外挂字幕打通：新增位图/文本字幕混合渲染路由（彻底解决位图字幕不显示且防止重影与 Android 缺字豆腐块），全面接回夸克/UC/百度网盘同目录及 Subs/ 与 CatVod 外挂字幕（走本机鉴权代理并自动将 GBK/UTF-16 转为 UTF-8），支持简中优先与用户语言偏好记忆、字幕时间轴偏移（±0.5s）、字号与底边高度调节、手动挂外挂字幕，Apple 杜比 Native EDR 模式新增一键切至 libmpv 启用完整字幕；\n· 播放内核与容错全面升级：修复本地代理将 DASH .mpd 误判为 HLS 报 502；新增网盘/CDN 直链过期自动无感刷新并续播原进度、点播（VOD）打开失败自动顺延下一条可用线路；音频放开 130% 音量增益、音画同步偏移（±0.1s）与 2.0/自动声道切换；\n· 追剧与五端操控体验补齐：新增按剧记忆片头/片尾自动跳过、MKV 章节菜单、下一集 5 秒可取消倒计时与静默预解析；手机端补齐长按 2x 倍速与屏幕锁防误触，桌面补全倍速/字幕微调/切轨快捷键，TV 端支持左右长按加速快进与直播数字键换台；进度条拖动与续播改用精确定位，播放器实时展示硬解/软解状态并接入 Android 来电/音频焦点自动暂停。",
+          "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.32/CupO-X-v1.0.32-ios-unsigned.ipa",
+          "size": 16990294,
+          "buildVersion": "1.0.32",
+          "minOSVersion": "15.0",
+          "sha256": "f70a74d568ca4694a06a4b7b6b6cd993660207b95a26279e7f66a9da67af302d"
+        }
+      ]
+    }
+  ],
+  "news": []
+}

@@ -1,25 +1,38 @@
 {
-  "name": "自建源 · 多项目合集",
-  "identifier": "com.mynameisalan.selfhosted.repo",
-  "subtitle": "由官方 Release 自动生成的第三方源合集",
-  "description": "本源的每个 App 都直接指向对应项目的官方 GitHub Release 原始安装包，不做二次修改或重新签名。",
-  "iconURL": "https://github.com/my-name-is-alan.png",
-  "website": "https://github.com/my-name-is-alan/iDuanJu",
-  "tintColor": "#E8590C",
+  "name": "自建源 · 16 个开源项目",
+  "identifier": "com.hhbluestar.altsource.repo",
+  "subtitle": "全部指向项目官方 GitHub Release，自动跟版",
+  "description": "清单由各项目官方 Release 自动生成，不含任何二次修改的安装包；每 6 小时刷新一次。",
+  "iconURL": "https://github.com/hhbluestar.png",
+  "website": "https://github.com/hhbluestar/altsource-feed",
+  "tintColor": "#0E7490",
   "featuredApps": [
     "com.local.STV",
-    "com.utmapp.UTM",
-    "com.kianuni.Camlo"
+    "com.hentaipark.hentaiPark",
+    "dev.catloc.ios",
+    "com.wqguard.app",
+    "com.ireloc.ios",
+    "app.local.iPadn",
+    "app.anich",
+    "com.cupo.x",
+    "cz.kolbi.wqfiles",
+    "com.hghub.player",
+    "com.yingshib.xg",
+    "com.xmgo.player",
+    "com.huami.battlab",
+    "com.huami.facet",
+    "com.example.kazumi",
+    "com.mrl.pixiv.PiPixiv"
   ],
   "apps": [
     {
       "name": "i短剧",
       "bundleIdentifier": "com.local.STV",
       "developerName": "my-name-is-alan",
-      "subtitle": "多源短剧 / 视频 / 漫画聚合播放器",
-      "localizedDescription": "基于 SwiftUI + QuickJS 插件沙箱的短剧聚合播放器。官方发布未签名 IPA，安装需自行签名（SideStore / AltStore / Feather 等）。内容来源由用户添加的插件决定，请自行确认所用来源的授权情况。",
+      "subtitle": "i短剧：免费开源的 iOS 多源短剧/视频/漫画/Telegram 聚合播放器（SwiftUI + QuickJS …",
+      "localizedDescription": "i短剧：免费开源的 iOS 多源短剧/视频/漫画/Telegram 聚合播放器（SwiftUI + QuickJS 插件沙箱）。GPL-3.0，禁止付费分发。",
       "iconURL": "https://github.com/my-name-is-alan.png",
-      "tintColor": "#E8590C",
+      "tintColor": "#0EA5E9",
       "category": "entertainment",
       "screenshots": [],
       "appPermissions": {
@@ -62,123 +75,751 @@
           "buildVersion": "37",
           "minOSVersion": "16.0",
           "sha256": "2bdcc829f0577cc16ffdbb128891f8a24fbe0a36f5c5858f8d91fdf09bd762b4"
+        }
+      ]
+    },
+    {
+      "name": "HentaiPark",
+      "bundleIdentifier": "com.hentaipark.hentaiPark",
+      "developerName": "twobirdsfly",
+      "subtitle": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护",
+      "localizedDescription": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "iconURL": "https://github.com/twobirdsfly.png",
+      "tintColor": "#0EA5E9",
+      "category": "entertainment",
+      "screenshots": [],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "0.18.2",
+      "buildVersion": "100",
+      "versionDate": "2026-12-24T18:46:48Z",
+      "versionDescription": "中文\n新功能\n· 五端统一新版排行榜，支持区分市场与站点榜单、按作品、女优、分类或卖家类型浏览，支持行内筛选项、显隐已屏蔽内容及按分区配置详情和搜索站点。\n· Windows 新增音声后台播放迷你控制栏和收藏更新列表，可在书库查看新章节并直接打开或加入下载队列；Android、Apple、Windows、Linux 和 Web 进一步统一站内与聚合搜索联想，尊重无痕模式与排除站点设置。\n· Linux 新增离线安装内置标签词包、列表与网格目录切换，以及指定章节和读到此处标记已读的入口。\n改进\n· 优化长章节下载、封面缓存、标签词包查找、屏蔽规则匹配和流式备份的速度与内存占用，减少后台备份与高频刷新的卡顿。\n· 改善多端大字号、窄屏与主题对比度体验：Android 统一阅读器纸张与状态栏明暗对比并完整显示长标题和酒馆多会话信息；Windows 优化短窗与窄窗书架、下载行和操作栏布局；Linux 改善深浅主题对比度与全屏自动隐藏控制栏；Web 优化漫画翻页条、酒馆短屏布局、选文浮栏和字幕时间轴可读性。\n· Web 漫画导出改为逐页流式生成，导出前可预览页数与体积上限并支持调整每卷页数，超限时可直接重选分卷重试。\n· Apple 优化多窗口书库刷新、同站下载额度复用、省流模式封面缓存与音声目录字幕索引。\n修复\n· 修复 Android 漫画末页返回详情时阅读位置回退、进度保存失败无提示、移出最近任务后失败下载持续占用唤醒锁，以及音声暂停后仍轮询的问题。\n· 修复 Windows 历史记录打开本地漫画和酒馆会话失败、切换标签时后台播放自动切集抢占当前页面、文章内视频无法播放或续播、酒馆离页丢草稿，以及窗口关闭准备失败导致标签页空白的问题。\n· 修复 Linux 从首页进入详情缺失章节与下载入口、反复进出长会话导致内存持续增长、横封导致宽屏书架退化为单列、撤销操作误报成功，以及网页视频线路无法打开和快照绕过屏蔽规则的问题。\n· 修复 Web 竖屏虚拟手柄遮挡游戏画面与离屏仍持续刷新、日漫模式页码反排、工具栏收起后压住下一章按钮、播放进度触发整库重复拉取，以及直播录制清单体积膨胀与无详情短视频无法播放的问题。\n· 修复删除下载任务最后一个未完成章节后状态仍停留在失败或暂停，以及按章删除后已下载体积累计不准确的问题。\nEnglish\nNew…",
+      "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.18.2/HentaiPark-0.18.2-100-ios-arm64-unsigned.ipa",
+      "size": 21253773,
+      "versions": [
+        {
+          "version": "0.18.2",
+          "date": "2026-12-24T18:46:48Z",
+          "localizedDescription": "中文\n新功能\n· 五端统一新版排行榜，支持区分市场与站点榜单、按作品、女优、分类或卖家类型浏览，支持行内筛选项、显隐已屏蔽内容及按分区配置详情和搜索站点。\n· Windows 新增音声后台播放迷你控制栏和收藏更新列表，可在书库查看新章节并直接打开或加入下载队列；Android、Apple、Windows、Linux 和 Web 进一步统一站内与聚合搜索联想，尊重无痕模式与排除站点设置。\n· Linux 新增离线安装内置标签词包、列表与网格目录切换，以及指定章节和读到此处标记已读的入口。\n改进\n· 优化长章节下载、封面缓存、标签词包查找、屏蔽规则匹配和流式备份的速度与内存占用，减少后台备份与高频刷新的卡顿。\n· 改善多端大字号、窄屏与主题对比度体验：Android 统一阅读器纸张与状态栏明暗对比并完整显示长标题和酒馆多会话信息；Windows 优化短窗与窄窗书架、下载行和操作栏布局；Linux 改善深浅主题对比度与全屏自动隐藏控制栏；Web 优化漫画翻页条、酒馆短屏布局、选文浮栏和字幕时间轴可读性。\n· Web 漫画导出改为逐页流式生成，导出前可预览页数与体积上限并支持调整每卷页数，超限时可直接重选分卷重试。\n· Apple 优化多窗口书库刷新、同站下载额度复用、省流模式封面缓存与音声目录字幕索引。\n修复\n· 修复 Android 漫画末页返回详情时阅读位置回退、进度保存失败无提示、移出最近任务后失败下载持续占用唤醒锁，以及音声暂停后仍轮询的问题。\n· 修复 Windows 历史记录打开本地漫画和酒馆会话失败、切换标签时后台播放自动切集抢占当前页面、文章内视频无法播放或续播、酒馆离页丢草稿，以及窗口关闭准备失败导致标签页空白的问题。\n· 修复 Linux 从首页进入详情缺失章节与下载入口、反复进出长会话导致内存持续增长、横封导致宽屏书架退化为单列、撤销操作误报成功，以及网页视频线路无法打开和快照绕过屏蔽规则的问题。\n· 修复 Web 竖屏虚拟手柄遮挡游戏画面与离屏仍持续刷新、日漫模式页码反排、工具栏收起后压住下一章按钮、播放进度触发整库重复拉取，以及直播录制清单体积膨胀与无详情短视频无法播放的问题。\n· 修复删除下载任务最后一个未完成章节后状态仍停留在失败或暂停，以及按章删除后已下载体积累计不准确的问题。\nEnglish\nNew…",
+          "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.18.2/HentaiPark-0.18.2-100-ios-arm64-unsigned.ipa",
+          "size": 21253773,
+          "buildVersion": "100",
+          "minOSVersion": "15.0",
+          "sha256": "caac04fc3da7a7b928bf6a3a898dc2c6a785478c924ac845e3a2f8e742c9ec97"
         },
         {
-          "version": "1.0.35",
-          "date": "2026-12-16T09:15:43Z",
-          "localizedDescription": "更新内容\n· 全三端原生支持 type: \"live\" 直播插件（iOS / Android 含 TV / Desktop）：\n· 将已启用的 type: \"live\" 插件纳入首页来源、发现/分类、搜索及 Android TV 片源与分组，同时排除出点播「换源」流程。\n· 兼容带完整 detail 频道列表与省略 detail 直出播放的直播插件；播放直播插件时自动进入直播态（锁定 1.0× 倍速、禁用自动连播队列/跳过片头/断点续播与进度条，保留频道抽屉与线路切换）。\n· 三端滑动卡顿专项优化与 iOS 26/27 底栏返回修复：\n· 修复 iOS 26/27 滚动收起原生液态玻璃底栏后进入二级页返回、底栏展开卡死不再随滚动收起的问题（返回稳定后与首次触控自动重装 tabBarMinimizeBehavior 并重绑纵向 UIScrollView）。\n· iOS 隔离 HomeView 顶栏收起状态、修复 KVO 异步回弹竞态、拆分后台听书/歌词时钟避免打断根树、移除短剧切集主线程 drawHierarchy 与重复 AVAudioSession IPC、限制插件封面反条纹并发；Android 消除双层全屏离屏玻璃捕获并补齐 Coil 磁盘缓存、反条纹下采样与 Compose 稳定模型配置；PC 端拆分 MaterialApp 主题与高频媒体进度通知，全站封面补齐 DPR cacheWidth 与模糊隔离。\n· 短剧无缝连播队列与连续虚拟弹幕舞台（三端）：\n· 播放层接入原生队列（iOS AVQueuePlayer + MPV prefetch-playlist、Android Media3 Playlist、PC media_kit Playlist），自动连播与预缓冲切集消除黑屏遮罩与重建停顿，完整保留上下滑切集、画中画与单集进度条。\n· 弹幕层切集不再卸载舞台，新增下一集弹幕预取与首屏第 1 页流式下发，并在自动连播跨集时维持连续虚拟舞台时钟与轨道顺接，彻底消除弹幕闪断。\n· 自定义底部栏 / 侧栏排序与命名 + Sync v2 同步（三端）：\n· 支持自由排序、自定义名称与恢复默认（iOS 底栏、Android 手机底栏/平板侧栏/TV 侧栏、PC 左侧悬浮栏），通过 Sync v2 portable.homePrefs（bottomTabOrder / bottomTabLabels）跨端三方合并同步，并修复 iOS 非原生/涂鸦底栏图标错位问题。\n· 音乐搜索扩容分页与全端本机歌单管理（三端）：\n· 音乐聚合搜索单源单页上限由 18/20 提升至 50、移除 UI 30 条硬截断、兼容 items/songs/list/data 多字段解析，补齐真分页「加载更多」、显式「搜索」按钮、多源筛选与 0 结果清晰空态。…",
-          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.35-release/STV-1.0.35b36-unsigned.ipa",
-          "size": 55745077,
-          "buildVersion": "36",
-          "minOSVersion": "16.0",
-          "sha256": "454569b0ac456ea75a0605f0e7b7e724263c109306f715d5d8c8bfc9f78981ae"
+          "version": "0.18.1",
+          "date": "2026-12-22T18:20:19Z",
+          "localizedDescription": "中文\n新功能\n· 安装站点时可按名称或分类筛选，只勾选想安装的站点。站点管理也支持筛选和批量操作。\n· 内置翻译在 Google 翻译限流或连接失败时会将相应文字发给微软翻译。自定义翻译服务不受影响。\n改进\n· 作品详情按组展示同系列和相关推荐，支持调整每行预览图数量。Android 可长按标题查看和复制完整原文。\n· 主页书架更适合横屏浏览。没有封面的小说会显示带书名的书封，音声改用紧凑信息卡。\n· 设置按阅读、播放、收藏与下载等用途分组，常用选项可在设置和对应功能页调整。\n· Android 短视频可从标题和按钮区域上下滑动切换，重试失败条目时保留已加载的视频。\n修复\n· 修复 Android 条漫滚动到章节末尾时可能闪退的问题。\n· 改善 Android 在不支持多配置的 WebView 上加载站点的兼容性，站点会话仍保持隔离。\n· 修复旧版 WebView 中浏览列表和站点测速可能无法正常发起请求的问题。\n插件更新\n· 每日大赛 0.0.14 支持查看详情标签、评论和回复。黑料网 0.0.14、51吃瓜网 0.0.14 改进标签去重与链接识别。\n· Hanime1 0.0.14 适配新版列表、分页、播放列表和清晰度选项。\n· 肉视频 0.0.4、肉视频短剧 0.0.4 适配新版页面，短剧会检查分集编号是否重复或缺失。\n· Pixiv 0.0.16 改善漫画筛选下推荐作品过少的问题。\n· Rule34Video 0.0.13 新增最新和热门分区。\n· myfans.jp 0.0.14 修复请求未带上已有登录状态的问题。\nEnglish\nNew\n· Filter sites by name or category and choose which ones to install. Site management also supports filters and bulk actions.\n· If Google Translate rate-limits a request or the connection fails, the built-in translator sends the affected text to Microsoft Translator. Custom translation services are unaffected.\nImprovements\n· Work details group series entries and recommendations. You can adjust the number of previews per row and long-press a title on Android to view and copy the full original text.…",
+          "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.18.1/HentaiPark-0.18.1-99-ios-arm64-unsigned.ipa",
+          "size": 20988932,
+          "buildVersion": "99",
+          "minOSVersion": "15.0",
+          "sha256": "3f523058d36058c36a3e17c1b565dc99116881f36d7f057a1d3655a1a1e11545"
         },
+        {
+          "version": "0.18.0",
+          "date": "2026-12-22T06:35:38Z",
+          "localizedDescription": "中文\n新功能\n· iPhone、iPad 和 macOS 可使用原生客户端浏览站点、管理书库和阅读作品。Linux 桌面预览版提供 Ubuntu 26.04 x86_64 安装包。\n· Android、Apple、Windows 和 Web 可直接阅读本地漫画文件夹，每个子文件夹对应一本书，原文件保持只读。\n· Apple、Windows、Linux 和 Web 的站点列表可跳到指定页。Web 支持批量启停站点、调整顺序和更改发现分组。\n· Windows 和 Linux 的酒馆支持从中间消息创建分支、编辑和回滚。Web 可单独保存并导出一段会话。\n· Linux 漫画阅读器可拆分宽页、调整翻页区域，并设置灰度、反色、暖色和亮度。\n改进\n· 首次打开页面时，加载指示器居中显示在内容区。刷新和翻页时保留已有内容。\n· Android 短视频在拖动时继续播放，松手切换，页面停稳后再更新观看历史。\n· Android 小说可在调整字号和行距时预览排版，漫画阅读器改进了双页显示、缩放和翻页。\n· 作品详情按组展示标签。图片反搜可先裁剪图片，再选择一个或多个服务查找出处。\n· 视频拖动时可预览进度，长按加速后松手恢复原倍速。直播弹幕会避开播放控件。\n· Android 音声可从文件目录选择曲目，按字幕跳转。Web 重新打开音声时会恢复专辑曲目和时间轴。\n· 备份可用密码加密，仍可导入旧版明文备份。Web 支持通过 Docker Hub 或 GHCR 部署稳定版。\n修复\n· 修复 Android 漫画预加载完成后翻页或退出阅读时可能闪退的问题。\n· 修复 Android 音声开始播放后进度可能不更新的问题。\n· 修复 Windows 在收到较早的阅读进度时可能无法继续写入书库的问题，并改进收藏和历史的媒体类型识别。\n· 修复 Windows 切换分区后筛选范围和选中状态不一致的问题。\n· 修复游戏按键在隐藏控制区或窗口失去焦点后可能保持按下的问题。\n插件更新\n· 禁漫天堂 0.0.23 改用原站最新列表，修正后续页面的加载顺序。\nEnglish\nNew\n· Native apps for iPhone, iPad and macOS let you browse sites, manage your library and read works. The Linux desktop preview is available for Ubuntu 26.04 x86_64.\n· Android, Apple devices, Windows and Web can open local comic folders. Each subfolder appears as a book, and the original files remain read-only.…",
+          "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.18.0/HentaiPark-0.18.0-98-ios-arm64-unsigned.ipa",
+          "size": 20669375,
+          "buildVersion": "98",
+          "minOSVersion": "15.0",
+          "sha256": "15c514a2070736e1b08d4993d26f412e4aee80a4879535982e80082184de276c"
+        }
+      ]
+    },
+    {
+      "name": "CatLoc",
+      "bundleIdentifier": "dev.catloc.ios",
+      "developerName": "iiranlin",
+      "subtitle": "iphone 虚拟定位+外设硬件定位+内置隧道版本，testflight 商店直接安装试用",
+      "localizedDescription": "iphone 虚拟定位+外设硬件定位+内置隧道版本，testflight 商店直接安装试用",
+      "iconURL": "https://github.com/iiranlin.png",
+      "tintColor": "#0EA5E9",
+      "category": "utilities",
+      "screenshots": [],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.0",
+      "buildVersion": "7",
+      "versionDate": "2026-12-02T03:48:31Z",
+      "versionDescription": "CatLoc 1.0（Build 7），最低支持 iOS 18.0。\n· 支持外设直连和虚拟定位。\n· 新增首页「关于」入口，可再次打开使用说明并访问 GitHub 项目。\n· 主应用和隧道扩展的版本号及构建号已统一。\n\n附件为未签名 IPA，包含外设直连所需的 MFi 资源。安装前需要签名。\n2026-12-25 更新\n· 此版本不上传 testflight，请需要 WLOC MITM 的自签。\n· 新增 MITM 定位。在首页或设置中切换到「MITM」，选点后点击「开始 MITM 定位」。会话期间可更新目标坐标，选择路线时会以路线起点作为定点目标。\n· MITM 模式需要 iPhone 真机及支持 Packet Tunnel Provider 的签名，会占用系统 VPN。可在设置的「MITM 本机代理」中查看兼容性和隧道状态。\n\n下载新版未签名 IPA（CatLoc-Unsigned-20261225.ipa）",
+      "downloadURL": "https://github.com/iiranlin/CatLoc/releases/download/v1.0.0-build.7/CatLoc-1.0-7-unsigned.ipa",
+      "size": 3606183,
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-12-02T03:48:31Z",
+          "localizedDescription": "CatLoc 1.0（Build 7），最低支持 iOS 18.0。\n· 支持外设直连和虚拟定位。\n· 新增首页「关于」入口，可再次打开使用说明并访问 GitHub 项目。\n· 主应用和隧道扩展的版本号及构建号已统一。\n\n附件为未签名 IPA，包含外设直连所需的 MFi 资源。安装前需要签名。\n2026-12-25 更新\n· 此版本不上传 testflight，请需要 WLOC MITM 的自签。\n· 新增 MITM 定位。在首页或设置中切换到「MITM」，选点后点击「开始 MITM 定位」。会话期间可更新目标坐标，选择路线时会以路线起点作为定点目标。\n· MITM 模式需要 iPhone 真机及支持 Packet Tunnel Provider 的签名，会占用系统 VPN。可在设置的「MITM 本机代理」中查看兼容性和隧道状态。\n\n下载新版未签名 IPA（CatLoc-Unsigned-20261225.ipa）",
+          "downloadURL": "https://github.com/iiranlin/CatLoc/releases/download/v1.0.0-build.7/CatLoc-1.0-7-unsigned.ipa",
+          "size": 3606183,
+          "buildVersion": "7",
+          "minOSVersion": "18.0",
+          "sha256": "87791cc54e02f605d1fc0eb6328b958da37c84701d2d34ef34b3ba2d017344f6"
+        },
+        {
+          "version": "1.0",
+          "date": "2026-11-27T06:07:48Z",
+          "localizedDescription": "CatLoc 首个公开版本，适用于 iOS 18 及更新版本的 iPhone。整合 Reloc 外设定位、Locus 虚拟定位和基于 LocalDevVPN 的内置回环隧道。\n· 此 IPA 为未签名包，安装前需自行签名。使用内置隧道时，签名须保留 CatLocTunnel 扩展并具有 Packet Tunnel Provider 权限。\n· 此公开 IPA 随包附带用于外设模式的 MFi 证书和私钥。\n· 对应源码可从本 Release 的 Source code 下载，构建步骤及上游许可见 README。",
+          "downloadURL": "https://github.com/iiranlin/CatLoc/releases/download/v1.0.0/CatLoc-1.0-1-unsigned.ipa",
+          "size": 3734553,
+          "buildVersion": "1",
+          "minOSVersion": "18.0",
+          "sha256": "1f7efc171717cdd7ef2c03ae3a2723c4720842712ab53a37240ed0a49be99a7d"
+        }
+      ]
+    },
+    {
+      "name": "WQGuard",
+      "bundleIdentifier": "com.wqguard.app",
+      "developerName": "Kianuni",
+      "subtitle": "🛡️ 面向 iOS 26.2+/27.x 的 100% 只读开源沙盒越权检测、侧载 IPA 审查与固件 CVE 防护工具",
+      "localizedDescription": "🛡️ 面向 iOS 26.2+/27.x 的 100% 只读开源沙盒越权检测、侧载 IPA 审查与固件 CVE 防护工具 | 100% Read-Only iOS Sandbox Escape Scanner, IPA Auditor & Firmware CVE Guard",
+      "iconURL": "https://github.com/Kianuni.png",
+      "tintColor": "#0EA5E9",
+      "category": "utilities",
+      "screenshots": [],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.4.2",
+      "buildVersion": "1.4.2",
+      "versionDate": "2026-12-23T14:39:25Z",
+      "versionDescription": "更新内容\n· 新增 CVE-2026-114015 本机隧道 TLS 劫持高危检测，覆盖畸形叶子证书剥离特征、wloc-mitm 与 boringfail 载荷、com.apple.private.necp* / neagent* 私有网络拦截权限，以及侧载 NetworkExtension 隧道配合 /clls/wloc 的本机回环劫持元组（支持 Go rodata、Rust const 非 NUL 字符串表及跨组件拆分包）。\n· 新增侧载全机流量隧道前置提醒（NetworkExtension:SideloadedTunnel，留意级），无需声明 App Groups 即可识别含 packet-tunnel-provider、allow-vpn、com.apple.networkextension. 或 NEPacketTunnelProvider 的非商店侧载包与未签名扩展；正版 App Store 与 TestFlight 代理客户端、自编译常规 VPN（仅报留意、不误报高危）及 IoT NEHotspot 配网应用均保持零误报。\n· 新增 installation_proxy（PluginKitPlugins）与 xcrun devicectl（appExtensions / ExtensionKit）已安装隧道扩展权限盘点，同时补齐 Apple 原生网络与共享系统服务、自封签 .systemextension 嵌套包兼容。\n· 调整多端防 Brotli 溢出护盾规则与测试套件版本至 v1.4.2（Build 31，53 个 XCTest 套件共 1,040 项自动化测试全部通过）。\nRelease Notes (English)\n· Added high-risk static and registry detection for CVE-2026-114015 on-device TLS MITM payloads, covering malformed X.509 leaf TBSCertificate stripping routines, wloc-mitm and boringfail indicators, restricted com.apple.private.necp* / neagent* entitlements, and split-component NetworkExtension + /clls/wloc local loopback hijack tuples across Mach-O, Go rodata, and Rust const sections.…",
+      "downloadURL": "https://github.com/Kianuni/WQGuard/releases/download/v1.4.2/WQGuard_v1.4.2.ipa",
+      "size": 3027285,
+      "versions": [
+        {
+          "version": "1.4.2",
+          "date": "2026-12-23T14:39:25Z",
+          "localizedDescription": "更新内容\n· 新增 CVE-2026-114015 本机隧道 TLS 劫持高危检测，覆盖畸形叶子证书剥离特征、wloc-mitm 与 boringfail 载荷、com.apple.private.necp* / neagent* 私有网络拦截权限，以及侧载 NetworkExtension 隧道配合 /clls/wloc 的本机回环劫持元组（支持 Go rodata、Rust const 非 NUL 字符串表及跨组件拆分包）。\n· 新增侧载全机流量隧道前置提醒（NetworkExtension:SideloadedTunnel，留意级），无需声明 App Groups 即可识别含 packet-tunnel-provider、allow-vpn、com.apple.networkextension. 或 NEPacketTunnelProvider 的非商店侧载包与未签名扩展；正版 App Store 与 TestFlight 代理客户端、自编译常规 VPN（仅报留意、不误报高危）及 IoT NEHotspot 配网应用均保持零误报。\n· 新增 installation_proxy（PluginKitPlugins）与 xcrun devicectl（appExtensions / ExtensionKit）已安装隧道扩展权限盘点，同时补齐 Apple 原生网络与共享系统服务、自封签 .systemextension 嵌套包兼容。\n· 调整多端防 Brotli 溢出护盾规则与测试套件版本至 v1.4.2（Build 31，53 个 XCTest 套件共 1,040 项自动化测试全部通过）。\nRelease Notes (English)\n· Added high-risk static and registry detection for CVE-2026-114015 on-device TLS MITM payloads, covering malformed X.509 leaf TBSCertificate stripping routines, wloc-mitm and boringfail indicators, restricted com.apple.private.necp* / neagent* entitlements, and split-component NetworkExtension + /clls/wloc local loopback hijack tuples across Mach-O, Go rodata, and Rust const sections.…",
+          "downloadURL": "https://github.com/Kianuni/WQGuard/releases/download/v1.4.2/WQGuard_v1.4.2.ipa",
+          "size": 3027285,
+          "buildVersion": "1.4.2",
+          "minOSVersion": "16.0",
+          "sha256": "7e1e7f160a45b4e9a5153053ff30a229f1d77ab043c102165b7e98c9dc356ba3"
+        },
+        {
+          "version": "1.4.1",
+          "date": "2026-12-23T08:51:39Z",
+          "localizedDescription": "🇨🇳 更新说明 (v1.4.1 / Build 30)\n· 新增 0day:hotd0g（siriactionsd / VoiceShortcuts 与 PhotosFileProvider 跨沙盒任意读写 0day，截至 iOS 27.3.1+ 仍未修复）免 App Group 前置检测，覆盖 VoiceShortcuts.framework、com.apple.siri.VoiceShortcuts.xpc、resolveBookmarkData:completion:、Swift/ObjC 修饰协议符号与剥离符号表 objc_classname、伪造 fp:/ PhotosFileProvider / FileProvider.LocalStorage 书签记录、私有权限及跨二进制 XPC + Bookmark/syscall + sandbox_extension_consume 行为元组，并对 Apple 原生快捷指令、TestFlight 空数组占位符及合规 AppIntents / FileProvider / PhotosUI 应用保持零误报。\n· 调整固件雷达规则库至 20 项 2026 iOS 漏洞，补齐 0day:hotd0g 跨分支未修复状态评估（覆盖 iOS 15.0 至 27.3.1+ 及 26.x / 18.x）。\n· 调整 CVE-2026-114015（BoringSSL 与 Security.framework 首位畸形叶子证书解析差异）威胁说明与首要处置项，明确提示未升级至 iOS 27.3.1 / 26.7.5 / 18.7.13 的设备将隔空投送（AirDrop）设为「接收关闭」，防止近场攻击者伪造本人 Apple ID 绕过「仅限联系人」免弹窗接收并自动打开 PDF。\n· 修复侧载环境下点击 App-Prefs: 系统设置跳转被沙盒拦截时无响应的问题，自动回退打开系统设置，并补齐 Surge 护盾一键导入 URL 参数。\n· 修复 iOS 端导出审计报告时未附带当前固件雷达评估结果的问题，并在 CLI 与 Markdown / 纯文本报告中补充各漏洞已修复版本字段与固件暴露提示。\n· 同步五端防 Brotli 护盾规则版本号至 1.4.1，扩充自动化回归测试至 52 个 XCTest 套件共 1,031 项用例。\n🇺🇸 What's Changed (v1.4.1 / Build 30)…",
+          "downloadURL": "https://github.com/Kianuni/WQGuard/releases/download/v1.4.1/WQGuard_v1.4.1.ipa",
+          "size": 2983702,
+          "buildVersion": "1.4.1",
+          "minOSVersion": "16.0",
+          "sha256": "bfd24075b99285a0b10c2e9bf9e72c5f09ea8c3d0a748e376594d55c73c240e7"
+        },
+        {
+          "version": "1.4.0",
+          "date": "2026-12-22T18:52:31Z",
+          "localizedDescription": "WQGuard v1.4.0 (Build 29)\n🇨🇳 核心更新与新增检测能力\nSQLite B-Tree / WAL 漏洞载荷与 MobileBackup 备份逃逸深度扫描（CVE-2026-145459 / BookRestore:WeaponizedSQLiteSeed）\n· 内置纯 Swift 零外部依赖的 SQLite 3 B-Tree 叶子页、索引页、多页溢出链（Overflow Chain）与 -wal / -journal 叠加页重组器（支持 UTF-8、UTF-16LE、UTF-16BE 全编码与最高 1 GB 分页对齐流式扫描，全程严守 O_RDONLY | O_NOFOLLOW 物理只读不变量）。\n· 精准检出二进制双参数 fts3_tokenizer(...) 指针劫持、load_extension(...) 动态扩展加载、跨沙盒 ATTACH DATABASE 越界挂载、篡改 MobileGestalt 或 CloudConfigurationDetails.plist 的恶意 SQL 触发器、包内/容器内伪装 Manifest.db 越界域与路径穿越载荷，以及 // SHA-1 哈希备份目录中的 BookRestore（ZBLDOWNLOADINFO / ZBKLIBRARYASSET）越界覆写种子，对正常 Finder / iTunes 整机备份保持零误报。\n· 新增私有 MobileBackup.framework、MBManager、com.apple.backupd / com.apple.mobilebackupd XPC 服务及 com.apple.private.mobilebackup* / com.apple.private.backupd* 越权权限静态与注册表审计。\n私有 TCC.framework 篡改接口与 tccd 竞态绕过检测（CVE-2026-132413）\n· 覆盖 PrivateFrameworks/TCC.framework 静态链接与 dlopen / NSBundle 动态加载、私有授权写入 SPI（TCCAccessSetForBundleId、TCCAccessSetForPath、TCCAccessOverride、TCCAccessReset，含 dlsym 运行时解析提取）、com.apple.tccd / com.apple.tccd.system Mach 服务引用及非官方应用持有的 com.apple.private.tcc.* 越权签名声明。\n2026 固件 CVE 暴露评估雷达扩展至 19 项（覆盖至 iOS 27.3 / 27.3.1、26.7.4 / 26.7.5 与 18.7.13）…",
+          "downloadURL": "https://github.com/Kianuni/WQGuard/releases/download/v1.4.0/WQGuard_v1.4.0.ipa",
+          "size": 2952060,
+          "buildVersion": "1.4.0",
+          "minOSVersion": "16.0",
+          "sha256": "d690adafc19aab24b450c11d53c49d027344b9c25089366055a2f0c013835e4d"
+        }
+      ]
+    },
+    {
+      "name": "iReloc",
+      "bundleIdentifier": "com.ireloc.ios",
+      "developerName": "copymuse",
+      "subtitle": "iOS accessory-level location simulator(Virtual Accessory G…",
+      "localizedDescription": "iOS accessory-level location simulator(Virtual Accessory GPS)",
+      "iconURL": "https://github.com/copymuse.png",
+      "tintColor": "#0EA5E9",
+      "category": "utilities",
+      "screenshots": [],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.1.0",
+      "buildVersion": "1.1.0",
+      "versionDate": "2026-12-10T12:20:10Z",
+      "versionDescription": "· Anti-Reselling & Disclaimer: Added clear anti-reselling notices and legal disclaimers.\n· Fixed Plaintext MFi-v3 Credential Exposure in IPA: Removed plaintext MFi/ files from the .ipa bundle and switched to encrypted embedded credential protection.\n· Comprehensive AI-Assisted UI & UX Polish: Refined the UI and interaction experience across all screens with AI assistance for a cleaner interface and smoother, friendlier interactions.\n· Anti-Snapback & Background Keep-Alive Enhancements: Eliminated void-fix gaps during live updates and soft reconnects, added high-authority distant NMEA output, smooth micro-drift, CLBackgroundActivitySession authorization guards, and expanded gs-loc anti-snapback rules.\n· Copy & Localization Refinements: Polished user-facing copy across all 6 languages into clear, plain guidance and added Settings navigation hints to the PiP refresh overlay.",
+      "downloadURL": "https://github.com/copymuse/iReloc/releases/download/1.1.0/iReloc-v1.1.0.ipa",
+      "size": 6845016,
+      "versions": [
+        {
+          "version": "1.1.0",
+          "date": "2026-12-10T12:20:10Z",
+          "localizedDescription": "· Anti-Reselling & Disclaimer: Added clear anti-reselling notices and legal disclaimers.\n· Fixed Plaintext MFi-v3 Credential Exposure in IPA: Removed plaintext MFi/ files from the .ipa bundle and switched to encrypted embedded credential protection.\n· Comprehensive AI-Assisted UI & UX Polish: Refined the UI and interaction experience across all screens with AI assistance for a cleaner interface and smoother, friendlier interactions.\n· Anti-Snapback & Background Keep-Alive Enhancements: Eliminated void-fix gaps during live updates and soft reconnects, added high-authority distant NMEA output, smooth micro-drift, CLBackgroundActivitySession authorization guards, and expanded gs-loc anti-snapback rules.\n· Copy & Localization Refinements: Polished user-facing copy across all 6 languages into clear, plain guidance and added Settings navigation hints to the PiP refresh overlay.",
+          "downloadURL": "https://github.com/copymuse/iReloc/releases/download/1.1.0/iReloc-v1.1.0.ipa",
+          "size": 6845016,
+          "buildVersion": "1.1.0",
+          "minOSVersion": "16.0",
+          "sha256": "4e2f6de6094b714fdfedfa8fe96e727113119e69827262a8657aa75ea6bff8b3"
+        }
+      ]
+    },
+    {
+      "name": "iPadn",
+      "bundleIdentifier": "app.local.iPadn",
+      "developerName": "mengangs",
+      "subtitle": "iOS App Store IPA downloader & installer (GPL-2.0). Public…",
+      "localizedDescription": "iOS App Store IPA downloader & installer (GPL-2.0). Public repo archived at v2.3.5; v2.3.6+ updates & source via Afdian (afdian.com/a/mengangs) & @ipadn_bot; announcements: t.me/ipadn_official",
+      "iconURL": "https://github.com/mengangs.png",
+      "tintColor": "#0EA5E9",
+      "category": "utilities",
+      "screenshots": [],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "2.3.5",
+      "buildVersion": "2.3.5",
+      "versionDate": "2026-11-23T15:22:43Z",
+      "versionDescription": "iPadn 2.3.5\n\n目录 / Contents：简体中文 · TestFlight 说明与免责 · English · TestFlight Notice\n\n本次为 v2.3.5 稳定性修复与体验升级版：根治 iOS 16.0–16.2 强链接符号闪退、iOS 27.2 beta 2 历史版本加载闪退 与 iPadOS 全屏/专业模式导航栏异常；TestFlight 现支持切换下载 Apple TV 等多平台测试包并统一展示单色客户端标识，同时修复大型/多变体游戏误报「产物校验失败，已清理」及详情页顶部虚化异常；在「设置 › 外观与图标」开放自定义全部 177 个 Apple 商店地区（支持搜索筛选、勾选、拖拽排序与国旗展示）；并修复 FairPlay 高熵插件误拒、登录 5020/2FA 提示、未购免费应用首次获取旧版报错与「应用包」批量导入打断问题。安装包均未签名，请使用自用签名工具签名后安装。\n🔧 核心修复与优化\n· 修复 iOS 16/27 闪退与 iPadOS 专业模式导航异常\n· 移除强链接 iOS 17+/18+ 的 UnevenRoundedRectangle 与全部 .onGeometryChange 调用，改用向后兼容路径与几何读取实现，根治 iOS 16.0 / 16.0.2 / 16.2 打开界面或卡片时因动态符号缺失导致的闪退。\n· 修复 iOS 27.2 beta 2 在应用详情页加载历史版本时偶发崩溃的问题（修正版本行布局优先级与骨架屏几何回调防抖阈值）。\n· 修复 iPadOS 全屏及开启「专业模式」后导航栏切换错乱、标题丢失与工具栏按钮跨标签泄露的问题，改为按当前活动标签隔离独立导航栈。\n· TestFlight 支持 Apple TV 多平台下载、校验修复与顶部优化\n· TestFlight 详情页新增多平台切换（如 iOS / Apple TV），支持直接下载 Apple TV（tvOS）测试包，并与同一应用的 iOS 测试包独立索引、互不覆盖。\n· 在「下载」「应用包」「存储空间」「包体详情」「解密详情」等全应用页面为 Apple TV 等非 iPhone 包并列展示单色客户端图标（紧邻单色 TestFlight 图标）；点击 TestFlight 任务与安装包详情均可查看来源、客户端与对应最低系统版本（如 tvOS）；Apple TV 测试包下载后与常规商店包一致不显示「安装」按钮且不触发自动安装。\n· 修复 TestFlight 下载大型/多变体游戏（如多架构或超大二进制包）误报「产物校验失败，已清理」的问题：改用流式读取 Mach-O 头部前缀并兼容 FAT 32/64 位架构 cryptid 校验，修正替换 SINF 计数与完整变体（packages.full）筛选逻辑。…",
+      "downloadURL": "https://github.com/mengangs/ipadn/releases/download/v2.3.5/iPadn-2.3.5-unsigned.ipa",
+      "size": 50052300,
+      "versions": [
+        {
+          "version": "2.3.5",
+          "date": "2026-11-23T15:22:43Z",
+          "localizedDescription": "iPadn 2.3.5\n\n目录 / Contents：简体中文 · TestFlight 说明与免责 · English · TestFlight Notice\n\n本次为 v2.3.5 稳定性修复与体验升级版：根治 iOS 16.0–16.2 强链接符号闪退、iOS 27.2 beta 2 历史版本加载闪退 与 iPadOS 全屏/专业模式导航栏异常；TestFlight 现支持切换下载 Apple TV 等多平台测试包并统一展示单色客户端标识，同时修复大型/多变体游戏误报「产物校验失败，已清理」及详情页顶部虚化异常；在「设置 › 外观与图标」开放自定义全部 177 个 Apple 商店地区（支持搜索筛选、勾选、拖拽排序与国旗展示）；并修复 FairPlay 高熵插件误拒、登录 5020/2FA 提示、未购免费应用首次获取旧版报错与「应用包」批量导入打断问题。安装包均未签名，请使用自用签名工具签名后安装。\n🔧 核心修复与优化\n· 修复 iOS 16/27 闪退与 iPadOS 专业模式导航异常\n· 移除强链接 iOS 17+/18+ 的 UnevenRoundedRectangle 与全部 .onGeometryChange 调用，改用向后兼容路径与几何读取实现，根治 iOS 16.0 / 16.0.2 / 16.2 打开界面或卡片时因动态符号缺失导致的闪退。\n· 修复 iOS 27.2 beta 2 在应用详情页加载历史版本时偶发崩溃的问题（修正版本行布局优先级与骨架屏几何回调防抖阈值）。\n· 修复 iPadOS 全屏及开启「专业模式」后导航栏切换错乱、标题丢失与工具栏按钮跨标签泄露的问题，改为按当前活动标签隔离独立导航栈。\n· TestFlight 支持 Apple TV 多平台下载、校验修复与顶部优化\n· TestFlight 详情页新增多平台切换（如 iOS / Apple TV），支持直接下载 Apple TV（tvOS）测试包，并与同一应用的 iOS 测试包独立索引、互不覆盖。\n· 在「下载」「应用包」「存储空间」「包体详情」「解密详情」等全应用页面为 Apple TV 等非 iPhone 包并列展示单色客户端图标（紧邻单色 TestFlight 图标）；点击 TestFlight 任务与安装包详情均可查看来源、客户端与对应最低系统版本（如 tvOS）；Apple TV 测试包下载后与常规商店包一致不显示「安装」按钮且不触发自动安装。\n· 修复 TestFlight 下载大型/多变体游戏（如多架构或超大二进制包）误报「产物校验失败，已清理」的问题：改用流式读取 Mach-O 头部前缀并兼容 FAT 32/64 位架构 cryptid 校验，修正替换 SINF 计数与完整变体（packages.full）筛选逻辑。…",
+          "downloadURL": "https://github.com/mengangs/ipadn/releases/download/v2.3.5/iPadn-2.3.5-unsigned.ipa",
+          "size": 50052300,
+          "buildVersion": "2.3.5",
+          "minOSVersion": "16.0",
+          "sha256": "87fbae3a85be6a9dfea945e6697a19de87c18cb73f04aa2bad358986bdb9d7a3"
+        },
+        {
+          "version": "2.3.4",
+          "date": "2026-11-22T05:56:54Z",
+          "localizedDescription": "iPadn 2.3.4\n\n目录 / Contents：简体中文 · TestFlight 说明与免责 · English · TestFlight Notice\n\n本次为 v2.3.4 体验与稳定性全面升级版：全面打通 TestFlight 实时同步下载、后台断点续传、统一自动安装与灵动岛进度同步；取消下载页与「应用包」冗余分组并在全应用（含「已解密」「Wi‑Fi 传输」「存储空间」）统一极简单色 TestFlight 图标；重构下载与 TestFlight 暂停/继续及全状态切换弹性形变动效；根治多账号切换反复触发验证码、多手机号 2FA 与 0 应用账号卡顿；统一「应用包」5 秒侧滑撤销与全应用原生居中弹窗、优化本机配对引导，并补齐 App Store 账单/条款报错引导及原生安装 iOS 17.4+ 与局域网防护。安装包均未签名，请使用自用签名工具签名后安装。\n🔧 核心修复与优化\n· TestFlight 同步下载、后台续传、自动安装与灵动岛同步\n· TestFlight 任务在元数据就绪并实际开始下载后，实时同步显示在「下载」页顶部（准备阶段不提前占位）并联动底部「下载」标签角标，下载过程进度环与常规 App Store 下载体验保持一致。\n· 接入后台传输与前台回退保活，支持真暂停/断点续传（resumeData 保存、续传不消耗重试次数、CDN 签名过期自动刷新链接）、实时网速/ETA 估算，并联动「全部暂停 / 全部继续」。\n· TestFlight 同步接入「下载完成后自动安装」与统一安装弹窗，移除会话级「已安装」标签与按钮变色残留，安装行为与常规 IPA 完全一致。\n· TestFlight 与普通下载统一接入灵动岛与锁屏实时活动，启用高频实时活动更新与后台保活同步，彻底修复退回后台后灵动岛百分比停滞不同步的问题（完成或暂停自动收起）。\n· 全应用统一列表/单色 TestFlight 图标与状态切换动效\n· 「下载」页与「应用包 › 原始 IPA」取消单独的 TestFlight 分组，与普通 IPA 合并排序展示；全应用统一在版本信息行前置极简单色 TestFlight 图标，移除旧蓝色 TF 胶囊。\n· 补齐所有关联页面的统一展示与数据联动：「应用包 › 已解密」、解密详情、处理记录、正在处理卡片、原始 IPA 详情、安装页、「Wi‑Fi 传输」以及「设置 › 备份与维护 › 存储空间」（计入总容量、按大小排序并支持侧滑删除）；DecryptRecord 持久记录来源标识，删除原始 TF 包后解密产物与记录仍保留 TestFlight 图标。…",
+          "downloadURL": "https://github.com/mengangs/ipadn/releases/download/v2.3.4/iPadn-2.3.4-unsigned.ipa",
+          "size": 49929497,
+          "buildVersion": "2.3.4",
+          "minOSVersion": "16.0",
+          "sha256": "9e03156799f0f8f7b69d2c3927d93f5cca4f87feab5786008cdf7a60602688e6"
+        },
+        {
+          "version": "2.3.3",
+          "date": "2026-11-21T14:14:24Z",
+          "localizedDescription": "iPadn 2.3.3\n\n目录 / Contents：简体中文 · TestFlight 说明与免责 · English · TestFlight Notice\n\n本次为 v2.3.3 全面加固与体验升级版：重点修复下载/领许可时偶发「Apple 暂时无法完成该操作」的协议盲区（补齐 1008 会话过期刷新、-128 地区自动纠偏、新版条款提示与 HTTP 200 诊断日志）；升级「下载」页多选与统一撤销删除，新增安装包构建 SDK / Xcode 版本速查，修复「应用包」左滑变灰遮罩，并完成一轮覆盖安全脱敏、滚动性能、深浅色对比度与 11 语言本地化的全面审计优化。安装包均未签名，请使用自用签名工具签名后安装。\n🔧 核心修复与优化\n· 修复 Apple 下载/获取报错「暂时无法完成该操作」与诊断盲区\n· 补齐 1008（设备验证/会话过期）在下载、历史版本票据、领免费许可及 Mac 包路径中的自动刷新与重新登录处理；补充密码已更改（Your password has changed.）与账号停用（Your account is disabled.）的明确引导。\n· 新增 -128（MZCommerce.CountryMismatch）自动纠偏：安全校验 Apple 返回的 resetAndRedirect?dsf= 商店代码，自动更新账号真实地区并重试，避免 +86 手机号或转区账号卡在地区错配。\n· 新增 buyProductFailure 新版 App Store 条款（termsPage）检测与严格 purchaseSuccess 判定，并补全 buyProduct 请求参数与 pod 路由。\n· 消除诊断盲区：Apple HTTP 200 plist 业务失败现自动写入严格脱敏的 RequestFailureLog（仅记录错误码、文档与弹窗标识，零隐私泄露），未知数字错误码亦会附带在提示末尾便于一眼定位。\n· 「下载」页多选体验升级与统一撤销删除\n· 「下载」页多选改为与「应用包」一致的就地勾选交互，同时纳入 TestFlight 任务支持全选与批量删除。\n· 常规下载与 TestFlight 删除（单条左滑或批量多选）统一接入 5 秒撤销倒计时栈，点击撤销可一次性恢复全部已删任务与文件。\n· 安装包构建 SDK / Xcode 版本速查与交互修复\n· 下载详情、应用包与 TestFlight 详情新增构建 SDK 与 Xcode 版本快捷查看（自动结合 Info.plist 与 Mach-O LC_BUILD_VERSION 解析）。\n· 修复专业模式「应用包」与「解密记录」列表左滑操作时整行变灰/出现半透明遮罩的问题。\n· 安全、性能与多语言体验全面加固…",
+          "downloadURL": "https://github.com/mengangs/ipadn/releases/download/v2.3.3/iPadn-2.3.3-unsigned.ipa",
+          "size": 49810722,
+          "buildVersion": "2.3.3",
+          "minOSVersion": "16.0",
+          "sha256": "edcc810ae3360bab13744c53496c5f7cb7a4f5f3283f9d0c33736533cdc56f74"
+        }
+      ]
+    },
+    {
+      "name": "AniCh",
+      "bundleIdentifier": "app.anich",
+      "developerName": "Sle2p",
+      "subtitle": "一个支持超分辨率的在线动漫弹幕APP。多平台，多番剧源，多弹幕，高清无广告。追番看番必备软件。",
+      "localizedDescription": "一个支持超分辨率的在线动漫弹幕APP。多平台，多番剧源，多弹幕，高清无广告。追番看番必备软件。",
+      "iconURL": "https://github.com/Sle2p.png",
+      "tintColor": "#0EA5E9",
+      "category": "entertainment",
+      "screenshots": [],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.5.32",
+      "buildVersion": "1.5.32",
+      "versionDate": "2026-12-19T13:42:45Z",
+      "versionDescription": "· 新增热度、评分排序\n· 新增季度筛选\n· 新增最近更新加载更多功能\n· 修复共享元素过渡动画异常的问题\n· 修复弹弹PLAY弹幕获取失败的问题\n· 重构反馈功能\n· 适配应用协议\n~\nanich://bangumi/32186\nanich://b/32186\nanich://play/32186/1\nanich://search/进击的巨人\nanich://site/bgm/454684\nanich://open?site=tmdb&id=224207\nani://b/32186\nanime://b/32186\nac://b/32186\nch://b/32186\n~",
+      "downloadURL": "https://github.com/Sle2p/AniCh/releases/download/1.5.32/anich-ios-no_sign-1.5.32.ipa",
+      "size": 41738581,
+      "versions": [
+        {
+          "version": "1.5.32",
+          "date": "2026-12-19T13:42:45Z",
+          "localizedDescription": "· 新增热度、评分排序\n· 新增季度筛选\n· 新增最近更新加载更多功能\n· 修复共享元素过渡动画异常的问题\n· 修复弹弹PLAY弹幕获取失败的问题\n· 重构反馈功能\n· 适配应用协议\n~\nanich://bangumi/32186\nanich://b/32186\nanich://play/32186/1\nanich://search/进击的巨人\nanich://site/bgm/454684\nanich://open?site=tmdb&id=224207\nani://b/32186\nanime://b/32186\nac://b/32186\nch://b/32186\n~",
+          "downloadURL": "https://github.com/Sle2p/AniCh/releases/download/1.5.32/anich-ios-no_sign-1.5.32.ipa",
+          "size": 41738581,
+          "buildVersion": "1.5.32",
+          "minOSVersion": "12.0",
+          "sha256": "8b53edf9e817a23e4c0007747b5a348b93ad2629cf54080e91150b4178c95efb"
+        },
+        {
+          "version": "1.5.31",
+          "date": "2026-12-16T05:56:05Z",
+          "localizedDescription": "· 回退Flutter版本解决部分用户卡顿、闪退的问题\n· 修复鸿蒙平台无法保存图片的问题",
+          "downloadURL": "https://github.com/Sle2p/AniCh/releases/download/1.5.31/anich-ios-no_sign-1.5.31.ipa",
+          "size": 41666992,
+          "buildVersion": "1.5.31",
+          "minOSVersion": "12.0",
+          "sha256": "a77f0fa95c8916a7df1f3c5dfb05541c4b74d5e8284768be35606b74c460af57"
+        },
+        {
+          "version": "1.5.30",
+          "date": "2026-12-15T04:23:25Z",
+          "localizedDescription": "· 升级Flutter版本\n· 新增全局字体大小调节功能\n· 新增过渡动画\n· 新增共享元素过渡动画\n· 观看记录在长按删除的基础上添加单独的删除按钮",
+          "downloadURL": "https://github.com/Sle2p/AniCh/releases/download/1.5.30/anich-ios-no_sign-1.5.30.ipa",
+          "size": 25307024,
+          "buildVersion": "1.5.30",
+          "minOSVersion": "12.0",
+          "sha256": "79a0654443c8bdb6459e2c35e13fadc2e1c180e312f6d4bf508e7437cd6eb7a4"
+        }
+      ]
+    },
+    {
+      "name": "CupO-X",
+      "bundleIdentifier": "com.cupo.x",
+      "developerName": "kbykb",
+      "subtitle": "为 macOS · Windows · iOS · Android · Android TV 打造的全平台极简影院端…",
+      "localizedDescription": "为 macOS · Windows · iOS · Android · Android TV 打造的全平台极简影院端 · Cross-platform minimalist cinema client",
+      "iconURL": "https://github.com/kbykb.png",
+      "tintColor": "#0EA5E9",
+      "category": "entertainment",
+      "screenshots": [],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.0.34",
+      "buildVersion": "1.0.34",
+      "versionDate": "2026-12-24T11:05:18Z",
+      "versionDescription": "更新亮点\n· 彻底修复直播页面退出死循环：固定 CupoShell 导航页面状态，防止手机横竖屏切换跨越 840dp 断点时重建 LivePage 进而再次触发自动进入直播。\n· 彻底修复播放页无法返回与自锁：顶部返回按钮直接退出播放页、不再被控制栏焦点拦截；移动端系统返回手势与 iOS 侧滑返回恢复畅通，并补齐直播遥控器 goBack 键路由。\n· 优化横竖屏方向管理：手机退出播放器后自动恢复竖屏、不再卡死横屏，同时新增手机端横竖屏切换按钮，并排除平板与非标 Android TV 盒子以避免误触发强制转屏。\n\n完整变更对比：https://github.com/kbykb/CupO-X/compare/v1.0.33...v1.0.34",
+      "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.34/CupO-X-v1.0.34-ios-unsigned.ipa",
+      "size": 17035032,
+      "versions": [
         {
           "version": "1.0.34",
-          "date": "2026-12-15T12:42:01Z",
-          "localizedDescription": "更新内容\n· iOS 26/27 顶栏与原生液态玻璃底栏同步修复：\n· 修复 HomeTabBarScrollBinder / TopBarScrollCollapseObserver 重绑滚动视图时状态归零失步导致顶栏偶发卡死隐藏的问题，并将上滑展开阈值对齐原生底栏、增加停滚自动吸附与全链路底栏展开联动（二级页返回、点击收起态 Dock、音乐迷你条展开、回顶等均同步展开顶栏）。\n· 消除 iOS 26/27 透明安全区占位触发的系统 UIScrollEdgeEffect 雾化横带（修复播放音乐时迷你条与底栏之间的发白截断条及顶栏收起后的状态栏模糊重影），并动态提升带音乐/听书迷你条时的底部可滚留白。\n· 插件详情二级列表真分页与上限放开（iOS / Android / Desktop）：\n· 将 detail({ mode: \"list\", items }) 单页条目上限由写死的 120 条放宽至 2000 条，解决超 120 部作品的合集/标签详情被截断的问题。\n· 新增真分页支持：请求透传 page 与可选游标 cursor，返回解析 hasMore、total / totalCount、nextPage 与 nextCursor / cursor，跨页自动去重并内置零新增防死循环保护；旧插件 100% 向后兼容。\n· 详情页「作品列表」新增触底自动加载更多、加载进度角标（已加载 M / 共 N 部）、失败重试与手动「加载更多」交互。\n· 全三端架构瘦身：移除 TVBox 与苹果 CMS / 采集站支持（iOS / Android / Desktop）：\n· 完整移除 TVBox（含内置 Python / Spider / Web 嗅探运行时、点播与配置页）及苹果 CMS（MacCMS / 采集站）遗留代码与构建依赖，聚焦原生 idj1 插件生态并缩减包体积。\n· 保留旧版历史记录、收藏及云同步备份的向后解码兼容，确保老用户平滑升级不丢失数据。…",
-          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.34-release/STV-1.0.34b35-unsigned.ipa",
-          "size": 55438470,
-          "buildVersion": "35",
+          "date": "2026-12-24T11:05:18Z",
+          "localizedDescription": "更新亮点\n· 彻底修复直播页面退出死循环：固定 CupoShell 导航页面状态，防止手机横竖屏切换跨越 840dp 断点时重建 LivePage 进而再次触发自动进入直播。\n· 彻底修复播放页无法返回与自锁：顶部返回按钮直接退出播放页、不再被控制栏焦点拦截；移动端系统返回手势与 iOS 侧滑返回恢复畅通，并补齐直播遥控器 goBack 键路由。\n· 优化横竖屏方向管理：手机退出播放器后自动恢复竖屏、不再卡死横屏，同时新增手机端横竖屏切换按钮，并排除平板与非标 Android TV 盒子以避免误触发强制转屏。\n\n完整变更对比：https://github.com/kbykb/CupO-X/compare/v1.0.33...v1.0.34",
+          "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.34/CupO-X-v1.0.34-ios-unsigned.ipa",
+          "size": 17035032,
+          "buildVersion": "1.0.34",
+          "minOSVersion": "15.0",
+          "sha256": "8a6a9909aa9e8e48900aa924975cc6e6b1baecf300ba35a13abbbc1ec781d66b"
+        },
+        {
+          "version": "1.0.33",
+          "date": "2026-12-24T08:13:35Z",
+          "localizedDescription": "更新亮点\n· 新增纯 Dart 零依赖 DLNA 投屏（手机 / 平板 / 桌面均可用）：自动局域网 SSDP 发现智能电视与电视盒子（兼容酒店/民宿电视，支持手动输入 IP 兜底）；播放页遥控模式支持播放/暂停、进度拖动、音量调节、选集、切换画质/转码流，以及无缝切回本机续播。\n· 智能直连 / 局域网中转双模式与清晰状态提示：普通公网直链由电视独立拉流（页面绿标提示可放心锁屏或退出）；网盘及防盗链片源自动按需开启临时局域网中转端口（页面琥珀标明确提示需保持本页在前台并防息屏，停投即关端口、零 Cookie 泄露）。\n· TV 遥控器全功能 D-Pad 播控导航（修复 #10）：点播模式下遥控器按方向键 / 菜单键即可流畅进入底部播控栏操作「下一集、选集、换源、画质、音轨/字幕、倍速、画面比例、片头片尾」等全部功能，支持频道上下键直接切集、返回键先收起控制栏再退出，并保留左右长按加速快进。\n\n完整变更对比：https://github.com/kbykb/CupO-X/compare/v1.0.32...v1.0.33",
+          "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.33/CupO-X-v1.0.33-ios-unsigned.ipa",
+          "size": 17032975,
+          "buildVersion": "1.0.33",
+          "minOSVersion": "15.0",
+          "sha256": "e370fe5d544be7726f251b151bd2de4413a4e747fa6930e28549cb3bac8cd1c1"
+        },
+        {
+          "version": "1.0.32",
+          "date": "2026-12-23T13:26:30Z",
+          "localizedDescription": "更新亮点\n· 4K 字幕全链路重做与外挂字幕打通：新增位图/文本字幕混合渲染路由（彻底解决位图字幕不显示且防止重影与 Android 缺字豆腐块），全面接回夸克/UC/百度网盘同目录及 Subs/ 与 CatVod 外挂字幕（走本机鉴权代理并自动将 GBK/UTF-16 转为 UTF-8），支持简中优先与用户语言偏好记忆、字幕时间轴偏移（±0.5s）、字号与底边高度调节、手动挂外挂字幕，Apple 杜比 Native EDR 模式新增一键切至 libmpv 启用完整字幕；\n· 播放内核与容错全面升级：修复本地代理将 DASH .mpd 误判为 HLS 报 502；新增网盘/CDN 直链过期自动无感刷新并续播原进度、点播（VOD）打开失败自动顺延下一条可用线路；音频放开 130% 音量增益、音画同步偏移（±0.1s）与 2.0/自动声道切换；\n· 追剧与五端操控体验补齐：新增按剧记忆片头/片尾自动跳过、MKV 章节菜单、下一集 5 秒可取消倒计时与静默预解析；手机端补齐长按 2x 倍速与屏幕锁防误触，桌面补全倍速/字幕微调/切轨快捷键，TV 端支持左右长按加速快进与直播数字键换台；进度条拖动与续播改用精确定位，播放器实时展示硬解/软解状态并接入 Android 来电/音频焦点自动暂停。",
+          "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.32/CupO-X-v1.0.32-ios-unsigned.ipa",
+          "size": 16990294,
+          "buildVersion": "1.0.32",
+          "minOSVersion": "15.0",
+          "sha256": "f70a74d568ca4694a06a4b7b6b6cd993660207b95a26279e7f66a9da67af302d"
+        }
+      ]
+    },
+    {
+      "name": "WQ Files",
+      "bundleIdentifier": "cz.kolbi.wqfiles",
+      "developerName": "kolbicz",
+      "subtitle": "File browser, app data manager and cache cleaner for iOS 1…",
+      "localizedDescription": "File browser, app data manager and cache cleaner for iOS 15 to 27 (worse_query and hotd0g sandbox escapes, no jailbreak)",
+      "iconURL": "https://github.com/kolbicz.png",
+      "tintColor": "#0EA5E9",
+      "category": "utilities",
+      "screenshots": [],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "0.9.93",
+      "buildVersion": "0.9.93",
+      "versionDate": "2026-12-25T22:20:46Z",
+      "versionDescription": "> Requires: iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> hotd0g needs: no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install WQFiles-trollstore.tipa, not WQFiles.ipa. On iOS 18 and later it needs a FileProvider carrier, which WQ Files now sets up by itself. See Signing: hotd0g.\nWorse Query Files 0.9.93\n\nhotd0g no longer depends on finding a suitable folder on your device, so you shouldn't have to choose one in Local Setup any more. On iOS 26, WQ Files recognizes almost all app extensions. Full-screen pictures no longer have a ✕ over them. The text editor has line numbers, and you can create new files.\nNew\n· Line numbers (#148): the text editor shows the number of each line on the left, also for plists opened as text. A long line that wraps has one number. The numbers aren't part of the text, so they are never copied or saved.…",
+      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.93/WQFiles.ipa",
+      "size": 4409193,
+      "versions": [
+        {
+          "version": "0.9.93",
+          "date": "2026-12-25T22:20:46Z",
+          "localizedDescription": "> Requires: iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> hotd0g needs: no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install WQFiles-trollstore.tipa, not WQFiles.ipa. On iOS 18 and later it needs a FileProvider carrier, which WQ Files now sets up by itself. See Signing: hotd0g.\nWorse Query Files 0.9.93\n\nhotd0g no longer depends on finding a suitable folder on your device, so you shouldn't have to choose one in Local Setup any more. On iOS 26, WQ Files recognizes almost all app extensions. Full-screen pictures no longer have a ✕ over them. The text editor has line numbers, and you can create new files.\nNew\n· Line numbers (#148): the text editor shows the number of each line on the left, also for plists opened as text. A long line that wraps has one number. The numbers aren't part of the text, so they are never copied or saved.…",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.93/WQFiles.ipa",
+          "size": 4409193,
+          "buildVersion": "0.9.93",
+          "minOSVersion": "15.0",
+          "sha256": "7df95e65ebc7ce622a78abff561f760453ddf7dfc3d18d497c3dba3a1f329e32"
+        },
+        {
+          "version": "0.9.92",
+          "date": "2026-12-24T13:22:11Z",
+          "localizedDescription": "> Requires: iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> hotd0g needs: no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install WQFiles-trollstore.tipa, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See Signing: hotd0g.\nWorse Query Files 0.9.92\n\nPictures and videos open in full screen, and you can zoom into pictures. Files and whole folders can go to the Files app without a ZIP. When you move a file with a very long name, Cancel stays within reach. The Apps list no longer flickers during a scan.\nNew\n· Zoom for pictures (#140): pinch or double-tap to zoom in, and drag to move around.\n· Save to Files… (#143): hands files and folders to the Files app as they are, without a ZIP. Choose a folder on the device, in iCloud Drive or on a connected drive.\n· It's in the touch and hold menu, also in search results. To save several items at once, tap Select and then the Share button.…",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.92/WQFiles.ipa",
+          "size": 4390961,
+          "buildVersion": "0.9.92",
+          "minOSVersion": "15.0",
+          "sha256": "f56f04d6a9b323842715ba13f2ce81736861d8ec843c017c04d4117d8aed59ca"
+        },
+        {
+          "version": "0.9.91",
+          "date": "2026-12-23T14:59:39Z",
+          "localizedDescription": "> Requires: iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> hotd0g needs: no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install WQFiles-trollstore.tipa, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See Signing: hotd0g.\nWorse Query Files 0.9.91\n\nZIPs and shared backups can be larger than 4 GB. Moving a folder can merge it into one with the same name. You can lock a file so nothing changes it, delete files without keeping a copy, search in plist files, and give backups and Favorites your own names.\nNew\n· Merge folders when moving (#134): when a folder with the same name is already there, Move Here now asks. Before, it refused the move.\n· Merge and Replace works as in Import Folder: new files are added, files with the same name are replaced, and everything else stays.\n· Replaced files are backed up first, together in one backup.…",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.91/WQFiles.ipa",
+          "size": 4370774,
+          "buildVersion": "0.9.91",
+          "minOSVersion": "15.0",
+          "sha256": "10d678ca6abefae0c0b6591a73ea2c2e4e179846b62710c03edd136a5ae90759"
+        }
+      ]
+    },
+    {
+      "name": "HGhub",
+      "bundleIdentifier": "com.hghub.player",
+      "developerName": "Minireel",
+      "subtitle": "Plug-in media player",
+      "localizedDescription": "Plug-in media player",
+      "iconURL": "https://github.com/Minireel.png",
+      "tintColor": "#0EA5E9",
+      "category": "entertainment",
+      "screenshots": [],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "0.0.11",
+      "buildVersion": "0.0.11",
+      "versionDate": "2026-12-14T10:22:32Z",
+      "versionDescription": "本次更新\n· Android 播放画面延伸到屏幕顶部，移除状态栏灰边和标题栏多余留白。切集或退出横屏时保持沉浸播放。\n· 移动端横屏播放时，进度条与播放按钮排在同一行。控件闲置后自动隐藏，轻触画面即可唤回。\n· 修复拖动进度条后，上游停止发送数据导致播放器一直等待的问题。\n· Linux 调整 H.264 解码器优先级，减少拖动后解码失败，并保留用户自定义的解码器排名。\n初期版本说明\nHGhub 目前处于初期开发阶段，功能和插件接口仍在完善，使用过程中可能遇到问题，欢迎反馈。\n\niOS、macOS 安装包尚未验证可用性。提供构建产物仅供尝试，不代表已完成安装、启动或播放验证。\n下载说明\n· Windows：安装版 .exe 或便携版 _portable.zip。\n· Android：根据设备架构选择签名 .apk。\n· macOS（可用性未验证）：选择 arm64、x64 或 universal 的 .dmg / .app.tar.gz。\n· iOS（可用性未验证）：_ios.ipa 为未签名包，需要通过 TrollStore 或自行签名安装。\n· Linux：.deb 或 .AppImage。\n\nmacOS 构建未经过 Apple 开发者证书签名及公证；若系统拦截，请确认来源后执行：\n\nsudo xattr -rd com.apple.quarantine /Applications/HGhub.app\n\nWhat's Changed\n· fix(media): 上游静默时结束传输，修复拖动进度条后永久卡住 by @lotusroot13 in https://github.com/Minireel/HGhub/pull/159\n· fix(linux): 拖动进度条后不再解码失败，优先使用 OpenH264 by @lotusroot13 in https://github.com/Minireel/HGhub/pull/160\n· fix(mobile): 横屏全屏播放时自动隐藏控件，减少进度条遮挡 by @wendaining in https://github.com/Minireel/HGhub/pull/163\nNew Contributors\n· @lotusroot13 made their first contribution in https://github.com/Minireel/HGhub/pull/159\n· @wendaining made their first contribution in https://github.com/Minireel/HGhub/pull/163…",
+      "downloadURL": "https://github.com/Minireel/HGhub/releases/download/v0.0.11/HGhub_0.0.11_ios.ipa",
+      "size": 5922618,
+      "versions": [
+        {
+          "version": "0.0.11",
+          "date": "2026-12-14T10:22:32Z",
+          "localizedDescription": "本次更新\n· Android 播放画面延伸到屏幕顶部，移除状态栏灰边和标题栏多余留白。切集或退出横屏时保持沉浸播放。\n· 移动端横屏播放时，进度条与播放按钮排在同一行。控件闲置后自动隐藏，轻触画面即可唤回。\n· 修复拖动进度条后，上游停止发送数据导致播放器一直等待的问题。\n· Linux 调整 H.264 解码器优先级，减少拖动后解码失败，并保留用户自定义的解码器排名。\n初期版本说明\nHGhub 目前处于初期开发阶段，功能和插件接口仍在完善，使用过程中可能遇到问题，欢迎反馈。\n\niOS、macOS 安装包尚未验证可用性。提供构建产物仅供尝试，不代表已完成安装、启动或播放验证。\n下载说明\n· Windows：安装版 .exe 或便携版 _portable.zip。\n· Android：根据设备架构选择签名 .apk。\n· macOS（可用性未验证）：选择 arm64、x64 或 universal 的 .dmg / .app.tar.gz。\n· iOS（可用性未验证）：_ios.ipa 为未签名包，需要通过 TrollStore 或自行签名安装。\n· Linux：.deb 或 .AppImage。\n\nmacOS 构建未经过 Apple 开发者证书签名及公证；若系统拦截，请确认来源后执行：\n\nsudo xattr -rd com.apple.quarantine /Applications/HGhub.app\n\nWhat's Changed\n· fix(media): 上游静默时结束传输，修复拖动进度条后永久卡住 by @lotusroot13 in https://github.com/Minireel/HGhub/pull/159\n· fix(linux): 拖动进度条后不再解码失败，优先使用 OpenH264 by @lotusroot13 in https://github.com/Minireel/HGhub/pull/160\n· fix(mobile): 横屏全屏播放时自动隐藏控件，减少进度条遮挡 by @wendaining in https://github.com/Minireel/HGhub/pull/163\nNew Contributors\n· @lotusroot13 made their first contribution in https://github.com/Minireel/HGhub/pull/159\n· @wendaining made their first contribution in https://github.com/Minireel/HGhub/pull/163…",
+          "downloadURL": "https://github.com/Minireel/HGhub/releases/download/v0.0.11/HGhub_0.0.11_ios.ipa",
+          "size": 5922618,
+          "buildVersion": "0.0.11",
+          "minOSVersion": "15.0",
+          "sha256": "ea0322e733f0a71e8fb9082a1b712b1bd4397c9435eab8e93c42df99cee78181"
+        },
+        {
+          "version": "0.0.10",
+          "date": "2026-12-13T02:33:10Z",
+          "localizedDescription": "Android 重发（2026-12-13） 三个 APK 已更新至 7eb7be5。进入播放页即隐藏状态栏和导航栏，无需点击全屏按钮。已安装旧版 v0.0.10 的用户请重新下载对应架构的 APK 覆盖安装。其他平台和源码标签保持不变。\n初期版本说明\nHGhub 目前处于初期开发阶段，功能和插件接口仍在完善，使用过程中可能遇到问题，欢迎反馈。\n\niOS、macOS 安装包尚未验证可用性。提供构建产物仅供尝试，不代表已完成安装、启动或播放验证。\n下载说明\n· Windows：安装版 .exe 或便携版 _portable.zip。\n· Android：根据设备架构选择签名 .apk。\n· macOS（可用性未验证）：选择 arm64、x64 或 universal 的 .dmg / .app.tar.gz。\n· iOS（可用性未验证）：_ios.ipa 为未签名包，需要通过 TrollStore 或自行签名安装。\n· Linux：.deb 或 .AppImage。\n\nmacOS 构建未经过 Apple 开发者证书签名及公证；若系统拦截，请确认来源后执行：\n\nsudo xattr -rd com.apple.quarantine /Applications/HGhub.app\n\n\nWhat's Changed\n· fix(plugins): storeMetadata 写入不取消同键在途刷新并补充单测 by @zpf2234 in https://github.com/Minireel/HGhub/pull/149\n· fix(app): 输入法组字期间忽略全局快捷键 by @zpf2234 in https://github.com/Minireel/HGhub/pull/150\n· refactor(plugins): 抽取插件排序纯函数并补充键盘与拖动排序单测 by @zpf2234 in https://github.com/Minireel/HGhub/pull/151\n· fix(library): 过滤标准模式下隐藏的成人条目计数与空状态 by @zpf2234 in https://github.com/Minireel/HGhub/pull/152\n· fix(desktop): 修复标题栏异步卸载时的 onResized 监听泄漏 by @zpf2234 in https://github.com/Minireel/HGhub/pull/153\n· fix(plugins): 订阅刷新预选更新时改用 SemVer 版本比较 by @zpf2234 in https://github.com/Minireel/HGhub/pull/154…",
+          "downloadURL": "https://github.com/Minireel/HGhub/releases/download/v0.0.10/HGhub_0.0.10_ios.ipa",
+          "size": 5920154,
+          "buildVersion": "0.0.10",
+          "minOSVersion": "15.0",
+          "sha256": "ae80d4c0ec1a27e4aa501ffa20da343290868bcbc3d888873316ce6593bd17bd"
+        },
+        {
+          "version": "0.0.9",
+          "date": "2026-12-11T03:16:54Z",
+          "localizedDescription": "HGhub v0.0.9\n\n本次更新集中收拢了 v0.0.8 之后合并的播放、片库、插件和快捷键改进，并修复 Android 底部导航在无三键栏设备上留下大片空白的问题。\n新增与优化\n· 观看状态：浏览、搜索和选集卡片显示观看进度与状态，续播时能识别播放列表改名、首页直接入口和更新后的本地进度。\n· 播放更顺：HTTP/2 连接复用、HLS 多清晰度预取和可见性恢复减少重复等待；插件运行时改为事件驱动并按需启动，降低冷启动和空闲开销。\n· 播放器键盘操作：倍速菜单支持更完整的键盘导航和焦点提示；播放时的自定义快捷键不会被全局快捷键覆盖，返回键处理也会继续交给下一层。\n· 插件与更新体验：插件缓存保持 LRU 顺序并取消被替换的请求，插件中心排序方向修正；GitHub 限流时显示预计等待时间。\n修复\n· Android 底部栏适配：只有系统实际报告底部导航栏或手势区 inset 时才避让；无三键栏设备不再额外保留底部空白，同时保留文字模式 40px、图标模式 50px 的极窄沉浸底栏。旧 WebView 也同步取消 Android 的固定 16px 留白。\n· 修复播放中切换线路后残留旧解析器服务器的问题。\n· 修复插件元数据并发刷新时旧请求覆盖新结果的问题。\n· 修复 HPP URL 修改 host / port 时端口处理不符合 WHATWG 语义的问题。\n验证范围\n· pnpm build：类型检查、单元测试和前端构建通过。\n· Android x86_64 Debug APK 已在 127.0.0.1:5555 的 MuMu 模拟器安装启动；无三键栏状态下实测底栏贴住 WebView 底部，无额外空白。\n· Windows 端已启动验证正常。Android 三键栏设备仍需后续实机或可切换系统导航模式的模拟器补测。\n\n完整变更：https://github.com/Minireel/HGhub/compare/v0.0.8...v0.0.9",
+          "downloadURL": "https://github.com/Minireel/HGhub/releases/download/v0.0.9/HGhub_0.0.9_ios.ipa",
+          "size": 5917863,
+          "buildVersion": "0.0.9",
+          "minOSVersion": "15.0",
+          "sha256": "877b1964ce982c74d229c0181e130b149988114d1aa5ac26ee9cd921d1c6adea"
+        }
+      ]
+    },
+    {
+      "name": "GuoApp",
+      "bundleIdentifier": "com.yingshib.xg",
+      "developerName": "Xanerix",
+      "subtitle": "Flutter 多端独立影视应用",
+      "localizedDescription": "Flutter 多端独立影视应用",
+      "iconURL": "https://github.com/Xanerix.png",
+      "tintColor": "#0EA5E9",
+      "category": "entertainment",
+      "screenshots": [],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "2.0.7",
+      "buildVersion": "119",
+      "versionDate": "2026-12-02T17:48:08Z",
+      "versionDescription": "相对正式版 app-v2.0.6-118 的近期提交：\n· ddadf1c fix(desktop): 恢复浏览页键盘滚动并避免鼠标误触追剧（#373）\n· 046a98b docs(changelog): 合并 2.0.7 已验证的 UI 更新说明\n· 84d86e0 fix(explore): 隔离分类预加载请求并保留推荐页加载\n· 9840142 fix(ui): 分类顶栏高亮与居中滚动同步跟随页面滑动\n· c5d8c15 feat(ui): 补齐手机和平板模式下二级页面的打开与返回动画\n· 219c320 fix(pad): 统一下载页头与模块页样式，下载和合并任务宽窗双列显示\n· 2a016f5 feat(pad): 设置页宽窗双列、窄窗单列\n· 8d30b6e feat(pad): 设置页采用单栏并保留导航，模块卡片自适应分列\n· 84e6a80 feat(ui): 补齐页面动效，优化列表增删补位与 TV 焦点接续\n· de5e7f9 feat(ui): 统一各端导航与播放器动效，适配 Windows 系统动画设置\n· 1bce068 fix(ui): 统一各端控件、播放器和焦点框的超椭圆圆角\n· 92a10e4 fix(ui): 切换界面模式时重载应用界面并返回首页\n· 28bfd57 fix(pad): 统一详情页分季与选集样式，剧集资料布局与桌面版对齐\n· 17c25c2 fix(pad): 调整侧栏比例与标题对齐，放大发现页横幅按钮\n· e64ac2f feat(pad): 优化平板导航与海报布局，调整手机和平板详情页选集分页\n· 164f4c6 fix(desktop): 侧栏行高随可用高度收紧，避免最小窗口下下载图标被裁切\n· 39cf578 fix(desktop): 窗口宽度低于 1080 时侧栏自动收起\n· 25c7a61 fix(windows): 补上 960×640 最小窗口限制，宽屏调窗时临时放宽\n· 3e6d3ab fix(tv): 发现页改用紧凑续看条并统一为 6 列海报网格\n· 765adc5 fix(desktop): 禁止桌面版 UI 使用焦点，移除焦点导航与焦点边框\n· 6e9a851 feat(moduletool): 新增搜索、详情与播放试读命令，持久化数据目录并支持请求抓包\n· 0adafa9 feat(ui): 为详情页到播放页添加影院纵深转场、分层入场及选集栏推拉动效\n· d9a9071 feat(ui): 为首页与详情页添加海报共享元素飞行、交错入场及无缝封面保底\n· 6fea572 feat(ui): 为侧栏与设置弹窗添加弹性指示条、交错入场及菜单开关动效\n· 0bcb71b feat(ui): 为各主栏接入交错入场与骨架揭示动效，优化搜索页站源切换衔接…",
+      "downloadURL": "https://github.com/Xanerix/guoapp/releases/download/app-pre-release/guoapp-2.0.7%2B119-pre.20261226.ddadf1c-ios-unsigned.ipa",
+      "size": 55902146,
+      "versions": [
+        {
+          "version": "2.0.7",
+          "date": "2026-12-02T17:48:08Z",
+          "localizedDescription": "相对正式版 app-v2.0.6-118 的近期提交：\n· ddadf1c fix(desktop): 恢复浏览页键盘滚动并避免鼠标误触追剧（#373）\n· 046a98b docs(changelog): 合并 2.0.7 已验证的 UI 更新说明\n· 84d86e0 fix(explore): 隔离分类预加载请求并保留推荐页加载\n· 9840142 fix(ui): 分类顶栏高亮与居中滚动同步跟随页面滑动\n· c5d8c15 feat(ui): 补齐手机和平板模式下二级页面的打开与返回动画\n· 219c320 fix(pad): 统一下载页头与模块页样式，下载和合并任务宽窗双列显示\n· 2a016f5 feat(pad): 设置页宽窗双列、窄窗单列\n· 8d30b6e feat(pad): 设置页采用单栏并保留导航，模块卡片自适应分列\n· 84e6a80 feat(ui): 补齐页面动效，优化列表增删补位与 TV 焦点接续\n· de5e7f9 feat(ui): 统一各端导航与播放器动效，适配 Windows 系统动画设置\n· 1bce068 fix(ui): 统一各端控件、播放器和焦点框的超椭圆圆角\n· 92a10e4 fix(ui): 切换界面模式时重载应用界面并返回首页\n· 28bfd57 fix(pad): 统一详情页分季与选集样式，剧集资料布局与桌面版对齐\n· 17c25c2 fix(pad): 调整侧栏比例与标题对齐，放大发现页横幅按钮\n· e64ac2f feat(pad): 优化平板导航与海报布局，调整手机和平板详情页选集分页\n· 164f4c6 fix(desktop): 侧栏行高随可用高度收紧，避免最小窗口下下载图标被裁切\n· 39cf578 fix(desktop): 窗口宽度低于 1080 时侧栏自动收起\n· 25c7a61 fix(windows): 补上 960×640 最小窗口限制，宽屏调窗时临时放宽\n· 3e6d3ab fix(tv): 发现页改用紧凑续看条并统一为 6 列海报网格\n· 765adc5 fix(desktop): 禁止桌面版 UI 使用焦点，移除焦点导航与焦点边框\n· 6e9a851 feat(moduletool): 新增搜索、详情与播放试读命令，持久化数据目录并支持请求抓包\n· 0adafa9 feat(ui): 为详情页到播放页添加影院纵深转场、分层入场及选集栏推拉动效\n· d9a9071 feat(ui): 为首页与详情页添加海报共享元素飞行、交错入场及无缝封面保底\n· 6fea572 feat(ui): 为侧栏与设置弹窗添加弹性指示条、交错入场及菜单开关动效\n· 0bcb71b feat(ui): 为各主栏接入交错入场与骨架揭示动效，优化搜索页站源切换衔接…",
+          "downloadURL": "https://github.com/Xanerix/guoapp/releases/download/app-pre-release/guoapp-2.0.7%2B119-pre.20261226.ddadf1c-ios-unsigned.ipa",
+          "size": 55902146,
+          "buildVersion": "119",
+          "minOSVersion": "15.5",
+          "sha256": "547ec6ff70d0e02e71817339195cbfe74dd8e649910d5c5975f0aa0fb490cf4d"
+        },
+        {
+          "version": "2.0.6",
+          "date": "2026-12-02T03:56:28Z",
+          "localizedDescription": "更新内容：\n· 修复 Android 使用 ExoPlayer 播放视频时自动息屏的问题。\n· 修复 Android ExoPlayer 在部分设备上将视频误判为纯音频仅显示封面、视频轨无法解码或未渲染画面时未自动回退 mpv，以及软解竖屏视频右侧出现绿边的问题（#292）。\n· Android 与 iOS 英文界面下新增「翻译站源内容」开关，使用 ML Kit 设备端翻译在标题和简介下方显示英文，iOS 最低版本升至 15.5（#291，iOS 为开发快照，需在 iOS 实机验证）。\n· 修复英文界面列表分隔符、站源安装失败信息冒号和备份恢复说明句间缺少空格（#291）。\n\n版本 2.0.6+118。安装包内置红果站源，其余站源在 设置 › 站源 › 模块管理 的模块商店安装。\n\nAndroid：\n· *-arm64-v8a.apk：适用于较新的安卓设备\n· *-armeabi-v7a.apk：适用于较老的安卓设备，电视推荐使用此版本\n· *-x86_64.apk：适用于模拟器\n\niOS：\n· *-ios-unsigned.ipa：未签名 IPA，可用相关工具安装\n\nWindows：\n· *-windows-x64-setup.exe：安装包，默认安装到当前用户，无需管理员权限；安装时可改为所有用户\n· *-windows-x64.zip：便携版，解压后运行 guoapp.exe；设置、记录、海报缓存和默认下载都保存在程序旁的 userdata 目录，升级时把旧版的 userdata 目录复制过来即可\n\nmacOS：\n· *-macos-universal.dmg：适用于 macOS 12 及以上的 Apple 芯片和 Intel 电脑，打开后拖入 Applications；未经公证，首次打开前在终端执行 xattr -dr com.apple.quarantine /Applications/小果影视.app\n\nLinux：\n· *-linux-x86_64.AppImage：适用于 x86_64 Linux 桌面（glibc 2.35 及以上），赋予执行权限（chmod +x）后运行\n\nAndroid 签名证书 SHA-256：39ead05821dda5e60c820919eadac0f396edfd4bbf81f764f1d4a12bca889207",
+          "downloadURL": "https://github.com/Xanerix/guoapp/releases/download/app-v2.0.6-118/guoapp-2.0.6%2B118-ios-unsigned.ipa",
+          "size": 49682434,
+          "buildVersion": "118",
+          "minOSVersion": "15.5",
+          "sha256": "01847b326afe3a51fc07436e7db231076c40de4f85cc594081e752a7e9ddf08b"
+        }
+      ]
+    },
+    {
+      "name": "XMGO",
+      "bundleIdentifier": "com.xmgo.player",
+      "developerName": "juzinailao",
+      "subtitle": "XMGO ios 第三方喜马拉雅免费听书 app，跳过广告过程，直接听书",
+      "localizedDescription": "XMGO ios 第三方喜马拉雅免费听书 app，跳过广告过程，直接听书",
+      "iconURL": "https://github.com/juzinailao.png",
+      "tintColor": "#0EA5E9",
+      "category": "entertainment",
+      "screenshots": [],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "0.1.2",
+      "buildVersion": "0.1.2",
+      "versionDate": "2026-12-23T02:31:24Z",
+      "versionDescription": "本次更新修复了登录后选集或连续播放时仍提示导入登录信息的问题。\n播放与账号\n· 从游客状态登录后，选集、接播、历史续播和预加载会使用已登录账号。指定账号的队列保留原有归属。\n· 单次 HTTP 403 只提示本次访问受限。登录失效时，账号页和侧栏会及时更新状态，提供重新登录入口。\n· 重新登录原账号后，可继续播放被打断的章节，保留队列和进度。手动暂停或清空队列后不会自动播放。\n安装与校验\n\n适用于 iOS 15.0 及以上版本。请下载 XMGO.ipa。安装包由本机 Xcode 构建，未签名，安装前需自行签名。\n\n本地静态分析通过，265 项自动化测试全部通过。账号相关测试使用模拟数据，未进行真实账号的真机验证。\n\nXMGO.ipa.sha256 可用于核对下载文件。IPA 的 SHA-256 为\n\nfb106a46e8a3a6df11751d9110149209deb19d900c39df81e3fec7e2cb2233ae",
+      "downloadURL": "https://github.com/juzinailao/XMGO/releases/download/v0.1.2/XMGO.ipa",
+      "size": 29114638,
+      "versions": [
+        {
+          "version": "0.1.2",
+          "date": "2026-12-23T02:31:24Z",
+          "localizedDescription": "本次更新修复了登录后选集或连续播放时仍提示导入登录信息的问题。\n播放与账号\n· 从游客状态登录后，选集、接播、历史续播和预加载会使用已登录账号。指定账号的队列保留原有归属。\n· 单次 HTTP 403 只提示本次访问受限。登录失效时，账号页和侧栏会及时更新状态，提供重新登录入口。\n· 重新登录原账号后，可继续播放被打断的章节，保留队列和进度。手动暂停或清空队列后不会自动播放。\n安装与校验\n\n适用于 iOS 15.0 及以上版本。请下载 XMGO.ipa。安装包由本机 Xcode 构建，未签名，安装前需自行签名。\n\n本地静态分析通过，265 项自动化测试全部通过。账号相关测试使用模拟数据，未进行真实账号的真机验证。\n\nXMGO.ipa.sha256 可用于核对下载文件。IPA 的 SHA-256 为\n\nfb106a46e8a3a6df11751d9110149209deb19d900c39df81e3fec7e2cb2233ae",
+          "downloadURL": "https://github.com/juzinailao/XMGO/releases/download/v0.1.2/XMGO.ipa",
+          "size": 29114638,
+          "buildVersion": "0.1.2",
+          "minOSVersion": "15.0",
+          "sha256": "fb106a46e8a3a6df11751d9110149209deb19d900c39df81e3fec7e2cb2233ae"
+        },
+        {
+          "version": "0.1.1",
+          "date": "2026-12-19T12:01:39Z",
+          "localizedDescription": "本次更新\n· 修复游客登录后从播放队列选集时仍提示导入登录信息的问题。\n· 改进连续播放和音频中断后的重试，保留续播位置，移除出错章节后清除旧提示。\n· 统一播放倍速步长为 0.05 倍。调整片头、片尾和快进后退秒数时，加减按钮使用刚输入的数字。\n· 修复播放设置滚动跳动和下载设置自动保存时输入框失去焦点的问题。\n· 优化 iPad 分栏、账号页面和专辑标签。恢复备份时可选择是否替换播放队列。\n· 在「关于」页显示当前安装的版本号和构建号。\n下载与安装\n· 适用于 iOS 15.0 及以上版本。下载 XMGO.ipa 后需自行签名安装。\n· 校验文件为 XMGO.ipa.sha256。在 macOS 下将两个文件放在同一目录中，运行 shasum -a 256 -c XMGO.ipa.sha256。\n· 安装后可在侧边栏的「关于」页查看版本 0.1.1（Build 11）。\n\n历史版本",
+          "downloadURL": "https://github.com/juzinailao/XMGO/releases/download/v0.1.1/XMGO.ipa",
+          "size": 29110128,
+          "buildVersion": "0.1.1",
+          "minOSVersion": "15.0",
+          "sha256": "aa4b050ac3c5c793ccc547334122749037da492b096a01ffb39e1ab7e813ccea"
+        },
+        {
+          "version": "0.1.0",
+          "date": "2026-12-08T01:51:22Z",
+          "localizedDescription": "XMGO 0.1.0（Build 7）\n\nXMGO 是一个独立的 iOS 音频客户端，基于 XMPlus 开源源码。提供内容发现、搜索、书架、收听历史和离线下载。\n· iOS 26 支持原生 Liquid Glass，较早系统使用兼容材质。支持亮色、暗色及跟随系统。\n· 底部导航保留首页、搜索和书架。点击首页头像可打开个人侧栏，页面随横向拖动联动。\n· 统一榜单、分类、播放器、下载、偏好设置和弹层的视觉样式。\n下载与安装\n\n下载 XMGO.ipa。此为 arm64 真机版，最低支持 iOS 15.0。IPA 未包含开发者签名，安装时请使用支持 IPA 自签的工具及你自己的签名。XMGO.ipa.sha256 用于核对下载完整性。\n\n源码采用 AGPL-3.0-or-later，第三方内容保留各自的许可。应用内可通过「关于 → 开源许可证」查看署名。",
+          "downloadURL": "https://github.com/juzinailao/XMGO/releases/download/v0.1.0/XMGO.ipa",
+          "size": 27988910,
+          "buildVersion": "0.1.0",
+          "minOSVersion": "15.0",
+          "sha256": "90bcd74a72e872da6ea5664f6970927c796bf65a9d8ccb7e6e926e0d2eb5fbde"
+        }
+      ]
+    },
+    {
+      "name": "BattLab",
+      "bundleIdentifier": "com.huami.battlab",
+      "developerName": "huami1314",
+      "subtitle": "手机端电池底层遥测体检，纯只读分析系统日志",
+      "localizedDescription": "手机端电池底层遥测体检，纯只读分析系统日志",
+      "iconURL": "https://github.com/huami1314.png",
+      "tintColor": "#0EA5E9",
+      "category": "utilities",
+      "screenshots": [],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "0.1.2",
+      "buildVersion": "0.1.2",
+      "versionDate": "2026-12-16T08:41:41Z",
+      "versionDescription": "BattLab v0.1.2",
+      "downloadURL": "https://github.com/huami1314/BattLab/releases/download/v0.1.2/BattLab_0.1.2.ipa",
+      "size": 269082,
+      "versions": [
+        {
+          "version": "0.1.2",
+          "date": "2026-12-16T08:41:41Z",
+          "localizedDescription": "BattLab v0.1.2",
+          "downloadURL": "https://github.com/huami1314/BattLab/releases/download/v0.1.2/BattLab_0.1.2.ipa",
+          "size": 269082,
+          "buildVersion": "0.1.2",
           "minOSVersion": "16.0",
-          "sha256": "77c4fd56bbd82d91c320b9d7335c63a39c571a773416b270898389d661eb33a3"
+          "sha256": "cddee2876d40a5f727d708b9cd42a0e19362e26cd66160d4dbcab312c01cca4c"
+        },
+        {
+          "version": "0.1.1",
+          "date": "2026-12-16T08:34:03Z",
+          "localizedDescription": "BattLab v0.1.1",
+          "downloadURL": "https://github.com/huami1314/BattLab/releases/download/v0.1.1/BattLab_0.1.1.ipa",
+          "size": 268676,
+          "buildVersion": "0.1.1",
+          "minOSVersion": "16.0",
+          "sha256": "bd3b7ffa7d7aa2ff28ad96d7310633cc7db77f8bf49b6bac8fc966e7b27ed37f"
         }
       ]
     },
     {
-      "name": "UTM",
-      "bundleIdentifier": "com.utmapp.UTM",
-      "developerName": "utmapp",
-      "subtitle": "iOS 上的完整虚拟机（QEMU / 免费版）",
-      "localizedDescription": "基于 QEMU 的 iOS / iPadOS 虚拟机宿主。",
-      "iconURL": "https://github.com/utmapp.png",
-      "tintColor": "#4C6EF5",
+      "name": "Facet",
+      "bundleIdentifier": "com.huami.facet",
+      "developerName": "huami1314",
+      "subtitle": "iOS Wallet card face, status bar & system customization ut…",
+      "localizedDescription": "iOS Wallet card face, status bar & system customization utility (iOS 26.0–27.4 beta & TrollStore)",
+      "iconURL": "https://github.com/huami1314.png",
+      "tintColor": "#0EA5E9",
       "category": "utilities",
       "screenshots": [],
       "appPermissions": {
         "entitlements": [],
         "privacy": {}
       },
-      "version": "5.0.9-2",
-      "buildVersion": "",
-      "versionDate": "2026-11-18T09:03:04Z",
-      "versionDescription": "Highlights\n· (macOS) DirectX graphics support for Windows: Modern accelerated graphics for Windows 11 is now available on UTM for the first time. The driver is still experimental and games compatibility is currently limited.\n· Vulkan 1.3 graphics support for Linux: Vulkan 1.3 is now supported on Linux guests with VirtIO Venus drivers in Mesa. Additionally, OpenGL 4.1 is supported with the new Apple Core OpenGL backend (macOS only).\n· Snapshots: Save your VM at any point and go back to it later from the new Snapshots tab. Works with QEMU VMs on macOS and iOS 26, and with Apple Virtualization VMs on macOS 27.\n· (macOS) Apple Virtualization on macOS 27: Pass USB devices through to your VM, turn on Secure Boot for Linux, run a VM without saving changes, and let VMs talk to each other with new networking modes.\n· (macOS) Smoother displays: VMs now follow your display's refresh rate, so motion is fluid at up to 120 Hz on ProMotion displays.\n· More reliable USB: Fast external SSDs can now be shared with a VM, and disconnecting a drive no longer freezes UTM. On macOS, drives are safely unmounted before they are handed to a VM.…",
-      "downloadURL": "https://github.com/utmapp/UTM/releases/download/v5.0.9-2/UTM.ipa",
-      "size": 150730029,
+      "version": "0.2.6",
+      "buildVersion": "0.2.6",
+      "versionDate": "2026-12-20T17:15:54Z",
+      "versionDescription": "English | 简体中文\nSwitch Operation & Verification Guide (PDF)\n· English: Facet_Switches_Verification_Guide_EN.pdf\n· 简体中文: Facet_Switches_Verification_Guide_ZH.pdf\nAdded\n· AirDrop Permanent “Everyone” Mode (Tools → AirDrop): removes the 10-minute automatic revert back to “Contacts Only” across all regions (including Mainland China models). Applies immediately without rebooting or respringing, with optional direct “Everyone” switch and one-tap restore.\n· Apple Watch Cross-Version Pairing (Tools → Watch Pairing): unlocks NanoRegistry compatibility bounds and retired chip-ID restrictions so lower-iOS iPhones can pair newer watchOS watches without updating iOS, and newer iOS can pair older Apple Watch models (existing paired Watch data is preserved).\n· Liquid Glass Customization (Tools → Liquid Glass): live preview card; applies on Refresh SpringBoard:\n· Hide iOS 27 black drop shadows under clear Liquid Glass: removes the dark shadows beneath transparent Liquid Glass controls and bars for a cleaner appearance (verify with Home Screen icons set to Clear mode).…",
+      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.6/Facet_0.2.6.ipa",
+      "size": 2621336,
       "versions": [
         {
-          "version": "5.0.9-2",
-          "date": "2026-11-18T09:03:04Z",
-          "localizedDescription": "Highlights\n· (macOS) DirectX graphics support for Windows: Modern accelerated graphics for Windows 11 is now available on UTM for the first time. The driver is still experimental and games compatibility is currently limited.\n· Vulkan 1.3 graphics support for Linux: Vulkan 1.3 is now supported on Linux guests with VirtIO Venus drivers in Mesa. Additionally, OpenGL 4.1 is supported with the new Apple Core OpenGL backend (macOS only).\n· Snapshots: Save your VM at any point and go back to it later from the new Snapshots tab. Works with QEMU VMs on macOS and iOS 26, and with Apple Virtualization VMs on macOS 27.\n· (macOS) Apple Virtualization on macOS 27: Pass USB devices through to your VM, turn on Secure Boot for Linux, run a VM without saving changes, and let VMs talk to each other with new networking modes.\n· (macOS) Smoother displays: VMs now follow your display's refresh rate, so motion is fluid at up to 120 Hz on ProMotion displays.\n· More reliable USB: Fast external SSDs can now be shared with a VM, and disconnecting a drive no longer freezes UTM. On macOS, drives are safely unmounted before they are handed to a VM.…",
-          "downloadURL": "https://github.com/utmapp/UTM/releases/download/v5.0.9-2/UTM.ipa",
-          "size": 150730029,
-          "minOSVersion": "15.0",
-          "sha256": "81a01267b5785e10e868e6ad8a471efa66e267fb8f189fd971c6511a48bcc0c5"
+          "version": "0.2.6",
+          "date": "2026-12-20T17:15:54Z",
+          "localizedDescription": "English | 简体中文\nSwitch Operation & Verification Guide (PDF)\n· English: Facet_Switches_Verification_Guide_EN.pdf\n· 简体中文: Facet_Switches_Verification_Guide_ZH.pdf\nAdded\n· AirDrop Permanent “Everyone” Mode (Tools → AirDrop): removes the 10-minute automatic revert back to “Contacts Only” across all regions (including Mainland China models). Applies immediately without rebooting or respringing, with optional direct “Everyone” switch and one-tap restore.\n· Apple Watch Cross-Version Pairing (Tools → Watch Pairing): unlocks NanoRegistry compatibility bounds and retired chip-ID restrictions so lower-iOS iPhones can pair newer watchOS watches without updating iOS, and newer iOS can pair older Apple Watch models (existing paired Watch data is preserved).\n· Liquid Glass Customization (Tools → Liquid Glass): live preview card; applies on Refresh SpringBoard:\n· Hide iOS 27 black drop shadows under clear Liquid Glass: removes the dark shadows beneath transparent Liquid Glass controls and bars for a cleaner appearance (verify with Home Screen icons set to Clear mode).…",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.6/Facet_0.2.6.ipa",
+          "size": 2621336,
+          "buildVersion": "0.2.6",
+          "minOSVersion": "16.0",
+          "sha256": "fb7641b3f4991f6e57b71028038d2dbed7369de3f883cabe1bdca7362c3e0978"
         },
         {
-          "version": "5.0.9",
-          "date": "2026-11-16T19:46:15Z",
-          "localizedDescription": "Highlights\n· (macOS) DirectX graphics support for Windows: Modern accelerated graphics for Windows 11 is now available on UTM for the first time. The driver is still experimental and games compatibility is currently limited.\n· Vulkan 1.3 graphics support for Linux: Vulkan 1.3 is now supported on Linux guests with VirtIO Venus drivers in Mesa. Additionally, OpenGL 4.1 is supported with the new Apple Core OpenGL backend (macOS only).\n· Snapshots: Save your VM at any point and go back to it later from the new Snapshots tab. Works with QEMU VMs on macOS and iOS 26, and with Apple Virtualization VMs on macOS 27.\n· (macOS) Apple Virtualization on macOS 27: Pass USB devices through to your VM, turn on Secure Boot for Linux, run a VM without saving changes, and let VMs talk to each other with new networking modes.\n· (macOS) Smoother displays: VMs now follow your display's refresh rate, so motion is fluid at up to 120 Hz on ProMotion displays.\n· More reliable USB: Fast external SSDs can now be shared with a VM, and disconnecting a drive no longer freezes UTM. On macOS, drives are safely unmounted before they are handed to a VM.…",
-          "downloadURL": "https://github.com/utmapp/UTM/releases/download/v5.0.9/UTM.ipa",
-          "size": 150730050,
-          "minOSVersion": "15.0",
-          "sha256": "fd7c704dfc1b748b3d5ef05657eea06a34a775f83bd645594a8952ed6f71a7b5"
+          "version": "0.2.5",
+          "date": "2026-12-16T08:44:08Z",
+          "localizedDescription": "English | 简体中文\nImproved\n· Auto-activate Sandbox Token: Opening About → Sandbox Token (blobswap) now automatically activates and refreshes the transferable sandbox-extension token in the background once per session (without overwriting your clipboard or showing a popup), so you don't need to tap Activate every time you revisit the page.",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.5/Facet_0.2.5.ipa",
+          "size": 1621341,
+          "buildVersion": "0.2.5",
+          "minOSVersion": "16.0",
+          "sha256": "c16697ec012288ae296ffea6f661157a5c0ff274eb9c72f4e66cd51a9eea7b6f"
         },
         {
-          "version": "5.0.8",
-          "date": "2026-10-17T02:44:56Z",
-          "localizedDescription": "Highlights\n· (macOS) DirectX graphics support for Windows: Modern accelerated graphics for Windows 11 is now available on UTM for the first time. The driver is still experimental and games compatibility is currently limited.\n· Vulkan 1.3 graphics support for Linux: Vulkan 1.3 is now supported on Linux guests with VirtIO Venus drivers in Mesa. Additionally, OpenGL 4.1 is supported with the new Apple Core OpenGL backend (macOS only).\n· Snapshots: Save your VM at any point and go back to it later from the new Snapshots tab. Works with QEMU VMs on macOS and iOS 26, and with Apple Virtualization VMs on macOS 27.\n· (macOS) Apple Virtualization on macOS 27: Pass USB devices through to your VM, turn on Secure Boot for Linux, run a VM without saving changes, and let VMs talk to each other with new networking modes.\n· (iOS) Better touch controls: Gestures respond immediately, with new middle-click and right-drag actions and a new drag-to-scroll touch mode.\n· (iOS) iPhone Duo: Fold your iPhone Duo like a laptop, and the bottom half becomes a keyboard or touchpad for your VM.\nNotes…",
-          "downloadURL": "https://github.com/utmapp/UTM/releases/download/v5.0.8/UTM.ipa",
-          "size": 150556413,
-          "minOSVersion": "15.0",
-          "sha256": "4875a1ec869278fb173b37467388ea627bfa6d95f1d64501bc41bb86dd7d53b2"
+          "version": "0.2.4",
+          "date": "2026-12-16T08:26:25Z",
+          "localizedDescription": "English | 简体中文\nAdded\n· Built-in Activation Helper (Generate & Copy Sandbox Token): Facet can now grant and issue transferable read-write sandbox-extension tokens (Containers/Data/Application, Media, Library) directly from About → Sandbox Token (blobswap) and copy them to the clipboard, so other Bundle IDs (another Facet build or other hotd0g tools) can paste and run without an explicit App ID match.\nImproved\n· Clearer XPC / Bundle ID mismatch error message guiding users to match the Bundle ID to the signing certificate's App ID or sign via SideStore / AltStore / LiveContainer / a wildcard certificate.\n· Fixed isUnsandboxed detection so importing a /private/var/mobile/Media sandbox token can no longer falsely classify a sandboxed build as TrollStore unsandboxed.",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.4/Facet_0.2.4.ipa",
+          "size": 1620319,
+          "buildVersion": "0.2.4",
+          "minOSVersion": "16.0",
+          "sha256": "f6abc9b64a8e41369ed8594cc058d26c6ade65da47f6d14949c0b856e48dd16f"
         }
       ]
     },
     {
-      "name": "Camlo",
-      "bundleIdentifier": "com.kianuni.Camlo",
-      "developerName": "Kianuni",
-      "subtitle": "设备端动态锁屏与壁纸工坊",
-      "localizedDescription": "设备端动态锁屏工坊，可把相册视频与实况照片做成动态锁屏。",
-      "iconURL": "https://github.com/Kianuni.png",
-      "tintColor": "#CF7D46",
-      "category": "utilities",
+      "name": "Kazumi",
+      "bundleIdentifier": "com.example.kazumi",
+      "developerName": "Predidit",
+      "subtitle": "基于自定义规则的番剧采集APP，支持流媒体在线观看，支持弹幕，支持实时超分辨率。",
+      "localizedDescription": "基于自定义规则的番剧采集APP，支持流媒体在线观看，支持弹幕，支持实时超分辨率。",
+      "iconURL": "https://github.com/Predidit.png",
+      "tintColor": "#0EA5E9",
+      "category": "entertainment",
       "screenshots": [],
       "appPermissions": {
         "entitlements": [],
         "privacy": {}
       },
-      "version": "1.3.5",
-      "buildVersion": "",
-      "versionDate": "2026-12-12T13:40:42Z",
-      "versionDescription": "Camlo v1.3.5 (Build 28)\n修复真机锁屏「昼夜双生」不随系统深色模式切换 (#10)\n· 重构为同包 Light / Dark 原生状态树 (特别感谢 @skyblue-girl 在 #10 提供的真机对照排查与补丁参考)：针对 PosterBoard / CollectionsPoster 在真机锁屏上不按描述符 dark 字段切换独立 7401 副包的机制，现将标准动画通道（LayeredAnimation）下的日间与夜间图层树合并编译进同一套 7400 .ca 包内，由  Light /  Dark 原生状态驱动系统深浅色切换；同时在非当前外观下自动将隐藏侧 CAEmitterLayer 的粒子 birthRate 归零以降低锁屏待机功耗。\n· 明确 3D 陀螺仪（ParameterizedCA）与昼夜自动切换的通道边界：因 ParameterizedCA 底层由 （v_sleep / v_lock / v_home）驱动，系统侧无深浅色状态维度，工坊内「昼夜双生」与「3D 陀螺仪视差」现已设为自动二选一互斥并展示明确说明，同时移除无效重复的 7401 / wallpaper_dark.ca 副包，避免壁纸包体积无谓翻倍。\n· 修复工坊「对调」按钮与升级 120Hz 实时舞台 / X-Ray：修复变身工坊点击锁屏/解锁「对调」按钮时未同步交换夜间底图与夜间抠图的问题；升级金库 120Hz 实时预览舞台（同包 Light / Dark 状态平滑过渡不重载）与 X-Ray 透视面板的状态识别。\n\nFix On-Device Day/Night Lock Screen Switching & Studio Swap (#10)…",
-      "downloadURL": "https://github.com/Kianuni/Camlo/releases/download/v1.3.5/Camlo_v1.3.5_Bilingual.ipa",
-      "size": 9566762,
+      "version": "2.5.1",
+      "buildVersion": "2.5.1",
+      "versionDate": "2026-12-21T12:39:03Z",
+      "versionDescription": "· 为低功耗设备新增仅锐化超分辨率支持 (@StevenKxy)\n· 新增超分辨率着色器缓存支持 (@Predidit)\n· 改善 webdav 兼容性 (#2952) (@billet-doux-j)\n· 修复部分 Linux 设备上视频解析器可能导致主线程冻结的问题 (#2964) (@lhfchym)\n· 优化 macOS/iOS 播放器性能 (@tanyaoting)",
+      "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.5.1/Kazumi_ios_2.5.1_no_sign.ipa",
+      "size": 31561544,
       "versions": [
         {
-          "version": "1.3.5",
-          "date": "2026-12-12T13:40:42Z",
-          "localizedDescription": "Camlo v1.3.5 (Build 28)\n修复真机锁屏「昼夜双生」不随系统深色模式切换 (#10)\n· 重构为同包 Light / Dark 原生状态树 (特别感谢 @skyblue-girl 在 #10 提供的真机对照排查与补丁参考)：针对 PosterBoard / CollectionsPoster 在真机锁屏上不按描述符 dark 字段切换独立 7401 副包的机制，现将标准动画通道（LayeredAnimation）下的日间与夜间图层树合并编译进同一套 7400 .ca 包内，由  Light /  Dark 原生状态驱动系统深浅色切换；同时在非当前外观下自动将隐藏侧 CAEmitterLayer 的粒子 birthRate 归零以降低锁屏待机功耗。\n· 明确 3D 陀螺仪（ParameterizedCA）与昼夜自动切换的通道边界：因 ParameterizedCA 底层由 （v_sleep / v_lock / v_home）驱动，系统侧无深浅色状态维度，工坊内「昼夜双生」与「3D 陀螺仪视差」现已设为自动二选一互斥并展示明确说明，同时移除无效重复的 7401 / wallpaper_dark.ca 副包，避免壁纸包体积无谓翻倍。\n· 修复工坊「对调」按钮与升级 120Hz 实时舞台 / X-Ray：修复变身工坊点击锁屏/解锁「对调」按钮时未同步交换夜间底图与夜间抠图的问题；升级金库 120Hz 实时预览舞台（同包 Light / Dark 状态平滑过渡不重载）与 X-Ray 透视面板的状态识别。\n\nFix On-Device Day/Night Lock Screen Switching & Studio Swap (#10)…",
-          "downloadURL": "https://github.com/Kianuni/Camlo/releases/download/v1.3.5/Camlo_v1.3.5_Bilingual.ipa",
-          "size": 9566762,
-          "sha256": "69f656eb821b6387cc74fb533edd2467156e787effd35bc406c7984fda608c8d"
+          "version": "2.5.1",
+          "date": "2026-12-21T12:39:03Z",
+          "localizedDescription": "· 为低功耗设备新增仅锐化超分辨率支持 (@StevenKxy)\n· 新增超分辨率着色器缓存支持 (@Predidit)\n· 改善 webdav 兼容性 (#2952) (@billet-doux-j)\n· 修复部分 Linux 设备上视频解析器可能导致主线程冻结的问题 (#2964) (@lhfchym)\n· 优化 macOS/iOS 播放器性能 (@tanyaoting)",
+          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.5.1/Kazumi_ios_2.5.1_no_sign.ipa",
+          "size": 31561544,
+          "buildVersion": "2.5.1",
+          "minOSVersion": "15.0",
+          "sha256": "560790465e81765785c78e56dd8ee5aa2837e9c28037c5dc964137a10e884479"
         },
         {
-          "version": "1.3.4",
-          "date": "2026-11-20T07:44:48Z",
-          "localizedDescription": "Camlo v1.3.4 (Build 27)\n彻底修复 iOS 真机锁屏景深破框不触发 (#7, #3)\n· 定位并满足 WallpaperKit 原生景深白名单校验：通过逆向 iOS WallpaperKit.framework (supportsDepthEffect)，确认系统会在切换真机锁屏前强制检查路径中是否包含 Clownfish 标记（ParameterizedCA 检查 wallpaper.ca 所在 .wallpaper 路径；LayeredAnimation 检查 floatingAnimationFileNameKey 指向的 Floating.ca 路径）；若不满足，系统即记录 Depth not supported, collapsing floating view into foreground view 并将前景层降级压到系统时间之后（导致在 Camlo App 内能遮挡 09:41，回到系统真机锁屏却总是时间压人物）。\n· 双引擎与历史壁纸自动原地自愈：现已全面升级 3D ParameterizedCA（7920.Camlo_Clownfish_3D-...wallpaper）与滑动变身/实况 LayeredAnimation（7400.Clownfish_WWDC_2022-...wallpaper / 7400.WWDC_2022_Clownfish_Floating-...ca）；已保存在金库或外部导入的旧版 .tendies 壁纸在升级至 v1.3.4 后会自动原地自愈迁移，无需重新创作。\n重塑 3D 陀螺仪 (ParameterizedCA) 立体视差与消重影 (#3)\n· 消除主体背后「双重轮廓重影」：将背景 (BG) 与前景抠图 (FG) 的静止超采样倍率对齐为严格 1:1（1.065x），彻底解决旧版 1.104x 与 1.052x 尺寸不一致导致静止或晃动时人物头部、剑柄外侧露出一圈较大残影的问题。\n· 自动背景遮挡补全 (Occlusion Inpainting)：在编译 3D 陀螺仪壁纸及金库自愈旧包时，自动对被前景抠图遮住的背景区域执行多尺度金字塔与水平扫线上下文补全，晃动手机错位时背后露出自然衔接的天空/云海/背景纹理，不再出现克隆人影。\n· 增加 sublayerTransform 3D 透视与立体倾斜：收窄合理平移幅度并加入 transform.rotation.x / transform.rotation.y 空间倾角变换，还原接近原生的立体视差体验。\n· 云端全部 76 套官方 .tendies 同步升级：涵盖「次元 3D」「海岸海报 3D」「iPhone Duo」「馆藏名画」共 76 套官方云端包已全部重新编译并通过 CAPackage 与 SHA-256 校验。…",
-          "downloadURL": "https://github.com/Kianuni/Camlo/releases/download/v1.3.4/Camlo_v1.3.4_Bilingual.ipa",
-          "size": 9563095,
-          "sha256": "963b83163a5c0b2c336b63728dfd4c61350d5641ccccd35ec1449fbd82f537cd"
+          "version": "2.5.0",
+          "date": "2026-12-13T11:51:25Z",
+          "localizedDescription": "· 现在追番页优先显示个人评分 (#2928) (@mority398)\n· 现在 windows 便携版支持自动更新 (#2437 #2744 #2881) (@liaman-li)\n· 新增 brotli 与 zstd 压缩流支持 (@Predidit)\n· 修复 Linux 平台的托盘功能 (@Predidit)\n· 修复倍速播放时弹幕缺失或重复的问题 (@Predidit)\n· 修复 Linux 平台部分视频源解析超时的问题 (@Predidit)\n· 修复部分使用站内代理地址的视频源无法播放的问题 (@koolcandy)",
+          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.5.0/Kazumi_ios_2.5.0_no_sign.ipa",
+          "size": 30666036,
+          "buildVersion": "2.5.0",
+          "minOSVersion": "15.0",
+          "sha256": "4bd9e1d9fb8c02c8c79d823469b0be10d77764cb3da47a9e1e668c61d3324255"
         },
         {
-          "version": "1.3.3",
-          "date": "2026-11-19T00:45:24Z",
-          "localizedDescription": "Camlo v1.3.3 (Build 26)\n修复 SideStore / AltStore 个人免费 Apple ID 安装失败 (#6)\n· 修复 appIdName 非法字符报错：感谢 @linszx 的精准定位！此前主 Info.plist 顶层 CFBundleDisplayName 设为 \"开幕 Camlo\"，导致 SideStore / AltStore（底层 SideSign / AltSign）在向苹果开发者接口 addAppId 注册 App ID 时因包含中文及空格而触发 An invalid value '开幕 Camlo' was provided for the parameter 'appIdName' 安装失败。\n· 纯 ASCII 顶层名称 + 原生 InfoPlist.strings 本地化：现已将主 Info.plist 顶层 CFBundleDisplayName 与 apps.json name 统一改为纯 ASCII 的 \"Camlo\"，同时启用 LSHasLocalizedDisplayName 并通过 InfoPlist.xcstrings 生成 zh-Hans.lproj/InfoPlist.strings 与 en.lproj/InfoPlist.strings——SideStore / AltStore 个人免费签可顺利完成 App ID 注册并保留 App Group 权限，简体中文桌面图标仍优雅显示为 「开幕 Camlo」。\n· 完整继承 v1.3.2 对 iPhone Duo 折叠屏 retinaMultiplier 与内屏偏移的修复、10 套原创「次元 3D」二次元交互云端包与金库旧包自动原地自愈。\nFix SideStore / AltStore Free Apple ID Installation Failure (#6)\n· Fixed appIdName Validation Error: Thanks to @linszx for the detailed root-cause report! SideStore / AltStore pass the top-level Info.plist CFBundleDisplayName directly to Apple's addAppId Developer Portal API, which rejects non-ASCII characters (\"开幕 Camlo\").…",
-          "downloadURL": "https://github.com/Kianuni/Camlo/releases/download/v1.3.3/Camlo_v1.3.3_Bilingual.ipa",
-          "size": 9541240,
-          "sha256": "654f86282601b28d2883149bb419ccfc46c51d408045c7d92c94ec6874cdf9b5"
+          "version": "2.4.9",
+          "date": "2026-12-07T13:44:44Z",
+          "localizedDescription": "· 新增 android 平台计算着色器支持以加速超分辨率计算\n· 优化视频解析器",
+          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.4.9/Kazumi_ios_2.4.9_no_sign.ipa",
+          "size": 30514267,
+          "buildVersion": "2.4.9",
+          "minOSVersion": "15.0",
+          "sha256": "bd45d0354b263db649fb6845db7c3bbc18f2dc513a5f966c6ee5c7a0bb99053a"
+        }
+      ]
+    },
+    {
+      "name": "PiPixiv",
+      "bundleIdentifier": "com.mrl.pixiv.PiPixiv",
+      "developerName": "darriousliu",
+      "subtitle": "Cross-platform Pixiv client (Compose Multiplatform)",
+      "localizedDescription": "Cross-platform Pixiv client (Compose Multiplatform) | 全平台第三方 Pixiv 客户端，支持免代理直连、AI 翻译小说与动图导出",
+      "iconURL": "https://github.com/darriousliu.png",
+      "tintColor": "#0EA5E9",
+      "category": "social",
+      "screenshots": [],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "2.9.2",
+      "buildVersion": "2.9.2",
+      "versionDate": "2026-12-20T07:38:24Z",
+      "versionDescription": "✨ 新功能\n· 📊 个人浏览统计。 在「我的」页新增浏览统计，按近 7 天、当月、全部展示浏览概览、趋势曲线及常看画师和标签。\n· 🖼️ 漫画详情页原图翻译开关。 新增「详情页使用原图翻译」选项，关闭时跟随浏览画质设置。\n· 🖥️ 宽屏与多栏布局适配。 优化平板和桌面端各主要页面的宽屏布局、双栏选中高亮与表单滚动条。\n🐛 问题修复与体验优化\n· 修复 Android 端 Toast 退出时触摸或滚动页面可能崩溃的问题。\n· 修复深层页面导航后后台切回或重建时可能触发 TransactionTooLargeException 崩溃的问题。\n· 修复 Linux 桌面端打开文件选择器时可能崩溃的问题。\n· 统一补齐 Material 3 Expressive 组件按压形变与加载指示器样式，优化桌面端缺少系统 WebView 时的登录提示。\n🔧 依赖与构建\n· 升级 MMKV 2.5.0、mmkv-kotlin 1.6.0、Ktor 3.6.3、Nucleus 3.0.9 等多项依赖。\n📥 下载\n\n| 平台 | 下载 |\n| --- | --- |\n| Android Default | PiPixiv-v2.9.2-android-default.apk |\n| Android FOSS | PiPixiv-v2.9.2-android-foss.apk |\n| iOS | PiPixiv-v2.9.2-ios.ipa |\n| Windows x86_64 | PiPixiv-v2.9.2-windows-x86_64.msi |\n| macOS Apple Silicon | PiPixiv-v2.9.2-macos-arm64.dmg |\n| Linux x86_64 AppImage | PiPixiv-v2.9.2-x86_64.AppImage |\n| Linux x86_64 deb | PiPixiv-v2.9.2-linux-x86_64.deb |\n\n> iOS IPA 安装前需自行签名，可使用 SideStore、LiveContainer、AltStore 或 Sideloadly；推荐添加软件源实现自动更新：官网动态源 / GitHub 静态源。\n> 桌面端最低系统：Windows 10、macOS 12、Ubuntu 22.04 / Debian 12 或同期发行版。…",
+      "downloadURL": "https://github.com/darriousliu/PiPixiv/releases/download/v2.9.2/PiPixiv-v2.9.2-ios.ipa",
+      "size": 24707986,
+      "versions": [
+        {
+          "version": "2.9.2",
+          "date": "2026-12-20T07:38:24Z",
+          "localizedDescription": "✨ 新功能\n· 📊 个人浏览统计。 在「我的」页新增浏览统计，按近 7 天、当月、全部展示浏览概览、趋势曲线及常看画师和标签。\n· 🖼️ 漫画详情页原图翻译开关。 新增「详情页使用原图翻译」选项，关闭时跟随浏览画质设置。\n· 🖥️ 宽屏与多栏布局适配。 优化平板和桌面端各主要页面的宽屏布局、双栏选中高亮与表单滚动条。\n🐛 问题修复与体验优化\n· 修复 Android 端 Toast 退出时触摸或滚动页面可能崩溃的问题。\n· 修复深层页面导航后后台切回或重建时可能触发 TransactionTooLargeException 崩溃的问题。\n· 修复 Linux 桌面端打开文件选择器时可能崩溃的问题。\n· 统一补齐 Material 3 Expressive 组件按压形变与加载指示器样式，优化桌面端缺少系统 WebView 时的登录提示。\n🔧 依赖与构建\n· 升级 MMKV 2.5.0、mmkv-kotlin 1.6.0、Ktor 3.6.3、Nucleus 3.0.9 等多项依赖。\n📥 下载\n\n| 平台 | 下载 |\n| --- | --- |\n| Android Default | PiPixiv-v2.9.2-android-default.apk |\n| Android FOSS | PiPixiv-v2.9.2-android-foss.apk |\n| iOS | PiPixiv-v2.9.2-ios.ipa |\n| Windows x86_64 | PiPixiv-v2.9.2-windows-x86_64.msi |\n| macOS Apple Silicon | PiPixiv-v2.9.2-macos-arm64.dmg |\n| Linux x86_64 AppImage | PiPixiv-v2.9.2-x86_64.AppImage |\n| Linux x86_64 deb | PiPixiv-v2.9.2-linux-x86_64.deb |\n\n> iOS IPA 安装前需自行签名，可使用 SideStore、LiveContainer、AltStore 或 Sideloadly；推荐添加软件源实现自动更新：官网动态源 / GitHub 静态源。\n> 桌面端最低系统：Windows 10、macOS 12、Ubuntu 22.04 / Debian 12 或同期发行版。…",
+          "downloadURL": "https://github.com/darriousliu/PiPixiv/releases/download/v2.9.2/PiPixiv-v2.9.2-ios.ipa",
+          "size": 24707986,
+          "buildVersion": "2.9.2",
+          "minOSVersion": "18.0",
+          "sha256": "e7e3b9ffa9cbc3d8db324f3334fb3e46cb838ba99f6a4e201aeb634e34dcced7"
+        },
+        {
+          "version": "2.9.1",
+          "date": "2026-12-15T02:51:51Z",
+          "localizedDescription": "🐛 问题修复与体验优化\n· 修复桌面端进入作品详情页时可能崩溃的问题。\n· 修复批量下载及动图保存时可能触发内存溢出（OOM）崩溃循环与取消残留问题。\n· 优化 iOS 26+ 漫画竖排识别与本地 OCR 状态判断，iOS 18 及以下改用双专用识别模型；统一漫画翻译模式命名为「文字翻译 / 识图翻译」。\n· 移除图片预览页滑动关闭手势，避免浏览缩放时误触退出。\n📥 下载\n\n| 平台 | 下载 |\n| --- | --- |\n| Android Default | PiPixiv-v2.9.1-android-default.apk |\n| Android FOSS | PiPixiv-v2.9.1-android-foss.apk |\n| iOS | PiPixiv-v2.9.1-ios.ipa |\n| Windows x86_64 | PiPixiv-v2.9.1-windows-x86_64.msi |\n| macOS Apple Silicon | PiPixiv-v2.9.1-macos-arm64.dmg |\n| Linux x86_64 AppImage | PiPixiv-v2.9.1-x86_64.AppImage |\n| Linux x86_64 deb | PiPixiv-v2.9.1-linux-x86_64.deb |\n\n> iOS IPA 安装前需自行签名，可使用 SideStore、LiveContainer、AltStore 或 Sideloadly；推荐添加软件源实现自动更新：官网动态源 / GitHub 静态源。\n> 桌面端最低系统：Windows 10、macOS 12、Ubuntu 22.04 / Debian 12 或同期发行版。…",
+          "downloadURL": "https://github.com/darriousliu/PiPixiv/releases/download/v2.9.1/PiPixiv-v2.9.1-ios.ipa",
+          "size": 24234251,
+          "buildVersion": "2.9.1",
+          "minOSVersion": "18.0",
+          "sha256": "e90bf42c844372c33b3e3e5a01dd465eef771cf7220ca3bb3662961edf35e625"
+        },
+        {
+          "version": "2.9.0",
+          "date": "2026-12-14T07:27:07Z",
+          "localizedDescription": "✨ 新功能\n· 💬 AI 漫画翻译。 支持本地 OCR + 在线翻译与在线识图两种模式，提供气泡叠加层、译文列表、长条漫切片、整部批量翻译与译图导出，并支持在设置中管理本地识别模型。\n· 📖 轻小说阅读器重构。 宽屏改为独占全屏，新增 5 套护眼主题、浮动工具栏、更多排版选项、双视图目录、下一话预载、翻译术语表及独立阅读设置页。\n· 🔌 AI 服务预设与局域网发现。 重构服务预设弹层，支持扫描局域网模型网关与本地服务空 API Key 选项。\n· 📊 翻译数据与 AI 用量统计。 新增本地译文缓存管理与本机 Token / 模型用量统计。\n· 🌐 ECH 优化与中国大陆默认启用。 中国大陆全新安装默认启用 ECH，账号登录与默认图片源纳入 ECH 连接。\n· 🔍 桌面端整体界面缩放。 支持 75%–200% 缩放调节与 Ctrl / Cmd + + / - / 0 快捷键。 #183\n· 📲 iOS 侧载软件源。 新增 SideStore / LiveContainer / AltStore 自动更新软件源及官网一键添加入口。\n🐛 问题修复与体验优化\n· 优化宽屏自适应双栏架构，修复双栏返回停顿与拖拽分隔条重绘问题。\n· 改进 AI 翻译拒答识别与错误态清理，小说拒答支持换模型重译，切换服务自动隔离旧密钥。\n· 精简设置项命名并统一危险操作样式；Token / Cookie 输入框改用安全密码样式。\n· 修复 Android 登录退场 WebView 崩溃，改进 Windows / Linux WebView 运行时检测与桌面端启动错误提示。\n· 修复搜索结果页滚动崩溃，离开搜索页前自动清除焦点并收起键盘。\n· 修复 Linux AppImage 兼容性与元数据校验，最低系统要求降至 Ubuntu 22.04 / Debian 12。\n✅ Issue 处理情况\n\n| 状态 | Issue | 说明 |\n| --- | --- | --- |\n| ✅ 已实现 | #183 | 桌面端支持 75%–200% 界面缩放与快捷键调节 |\n🔧 依赖与构建\n· 升级 Gradle 9.9.4、Coil 3.7.0、Nucleus 3.0.6（迁移至 Nucleus WebView）、Firebase BOM 35.3.0 等依赖，接入精简 ONNX Runtime。\n· Android 收敛为 arm64-v8a，启用原生库压缩与 13 语言裁剪；调试版增加 .debug 后缀。\n· Linux 构建基线调整为 Ubuntu 22.04，AppImage 命名为 PiPixiv-v2.9.0-x86_64.AppImage。\n📥 下载…",
+          "downloadURL": "https://github.com/darriousliu/PiPixiv/releases/download/v2.9.0/PiPixiv-v2.9.0-ios.ipa",
+          "size": 24165195,
+          "buildVersion": "2.9.0",
+          "minOSVersion": "18.0",
+          "sha256": "3724062a6c04a9a238297c092dc979c9c4c76f8d93445af733c46cb011a95850"
         }
       ]
     }

@@ -1,0 +1,58 @@
+{
+  "name": "BattLab · 第三方更新源",
+  "identifier": "com.hhbluestar.battlab.repo",
+  "subtitle": "",
+  "description": "",
+  "iconURL": "https://github.com/huami1314.png",
+  "website": "https://github.com/huami1314/BattLab",
+  "tintColor": "#0EA5E9",
+  "featuredApps": [
+    "com.huami.battlab"
+  ],
+  "apps": [
+    {
+      "name": "BattLab",
+      "bundleIdentifier": "com.huami.battlab",
+      "developerName": "huami1314",
+      "subtitle": "手机端电池底层遥测体检，纯只读分析系统日志",
+      "localizedDescription": "手机端电池底层遥测体检，纯只读分析系统日志",
+      "iconURL": "https://github.com/huami1314.png",
+      "tintColor": "#0EA5E9",
+      "category": "utilities",
+      "screenshots": [],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "0.1.2",
+      "buildVersion": "0.1.2",
+      "versionDate": "2026-12-16T08:41:41Z",
+      "versionDescription": "BattLab v0.1.2",
+      "downloadURL": "https://github.com/huami1314/BattLab/releases/download/v0.1.2/BattLab_0.1.2.ipa",
+      "size": 269082,
+      "versions": [
+        {
+          "version": "0.1.2",
+          "date": "2026-12-16T08:41:41Z",
+          "localizedDescription": "BattLab v0.1.2",
+          "downloadURL": "https://github.com/huami1314/BattLab/releases/download/v0.1.2/BattLab_0.1.2.ipa",
+          "size": 269082,
+          "buildVersion": "0.1.2",
+          "minOSVersion": "16.0",
+          "sha256": "cddee2876d40a5f727d708b9cd42a0e19362e26cd66160d4dbcab312c01cca4c"
+        },
+        {
+          "version": "0.1.1",
+          "date": "2026-12-16T08:34:03Z",
+          "localizedDescription": "BattLab v0.1.1",
+          "downloadURL": "https://github.com/huami1314/BattLab/releases/download/v0.1.1/BattLab_0.1.1.ipa",
+          "size": 268676,
+          "buildVersion": "0.1.1",
+          "minOSVersion": "16.0",
+          "sha256": "bd3b7ffa7d7aa2ff28ad96d7310633cc7db77f8bf49b6bac8fc966e7b27ed37f"
+        }
+      ]
+    }
+  ],
+  "news": []
+}

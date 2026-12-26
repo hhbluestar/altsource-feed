@@ -1,0 +1,68 @@
+{
+  "name": "Facet · 第三方更新源",
+  "identifier": "com.hhbluestar.facet.repo",
+  "subtitle": "",
+  "description": "",
+  "iconURL": "https://github.com/huami1314.png",
+  "website": "https://github.com/huami1314/Facet",
+  "tintColor": "#0EA5E9",
+  "featuredApps": [
+    "com.huami.facet"
+  ],
+  "apps": [
+    {
+      "name": "Facet",
+      "bundleIdentifier": "com.huami.facet",
+      "developerName": "huami1314",
+      "subtitle": "iOS Wallet card face, status bar & system customization ut…",
+      "localizedDescription": "iOS Wallet card face, status bar & system customization utility (iOS 26.0–27.4 beta & TrollStore)",
+      "iconURL": "https://github.com/huami1314.png",
+      "tintColor": "#0EA5E9",
+      "category": "utilities",
+      "screenshots": [],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "0.2.6",
+      "buildVersion": "0.2.6",
+      "versionDate": "2026-12-20T17:15:54Z",
+      "versionDescription": "English | 简体中文\nSwitch Operation & Verification Guide (PDF)\n· English: Facet_Switches_Verification_Guide_EN.pdf\n· 简体中文: Facet_Switches_Verification_Guide_ZH.pdf\nAdded\n· AirDrop Permanent “Everyone” Mode (Tools → AirDrop): removes the 10-minute automatic revert back to “Contacts Only” across all regions (including Mainland China models). Applies immediately without rebooting or respringing, with optional direct “Everyone” switch and one-tap restore.\n· Apple Watch Cross-Version Pairing (Tools → Watch Pairing): unlocks NanoRegistry compatibility bounds and retired chip-ID restrictions so lower-iOS iPhones can pair newer watchOS watches without updating iOS, and newer iOS can pair older Apple Watch models (existing paired Watch data is preserved).\n· Liquid Glass Customization (Tools → Liquid Glass): live preview card; applies on Refresh SpringBoard:\n· Hide iOS 27 black drop shadows under clear Liquid Glass: removes the dark shadows beneath transparent Liquid Glass controls and bars for a cleaner appearance (verify with Home Screen icons set to Clear mode).…",
+      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.6/Facet_0.2.6.ipa",
+      "size": 2621336,
+      "versions": [
+        {
+          "version": "0.2.6",
+          "date": "2026-12-20T17:15:54Z",
+          "localizedDescription": "English | 简体中文\nSwitch Operation & Verification Guide (PDF)\n· English: Facet_Switches_Verification_Guide_EN.pdf\n· 简体中文: Facet_Switches_Verification_Guide_ZH.pdf\nAdded\n· AirDrop Permanent “Everyone” Mode (Tools → AirDrop): removes the 10-minute automatic revert back to “Contacts Only” across all regions (including Mainland China models). Applies immediately without rebooting or respringing, with optional direct “Everyone” switch and one-tap restore.\n· Apple Watch Cross-Version Pairing (Tools → Watch Pairing): unlocks NanoRegistry compatibility bounds and retired chip-ID restrictions so lower-iOS iPhones can pair newer watchOS watches without updating iOS, and newer iOS can pair older Apple Watch models (existing paired Watch data is preserved).\n· Liquid Glass Customization (Tools → Liquid Glass): live preview card; applies on Refresh SpringBoard:\n· Hide iOS 27 black drop shadows under clear Liquid Glass: removes the dark shadows beneath transparent Liquid Glass controls and bars for a cleaner appearance (verify with Home Screen icons set to Clear mode).…",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.6/Facet_0.2.6.ipa",
+          "size": 2621336,
+          "buildVersion": "0.2.6",
+          "minOSVersion": "16.0",
+          "sha256": "fb7641b3f4991f6e57b71028038d2dbed7369de3f883cabe1bdca7362c3e0978"
+        },
+        {
+          "version": "0.2.5",
+          "date": "2026-12-16T08:44:08Z",
+          "localizedDescription": "English | 简体中文\nImproved\n· Auto-activate Sandbox Token: Opening About → Sandbox Token (blobswap) now automatically activates and refreshes the transferable sandbox-extension token in the background once per session (without overwriting your clipboard or showing a popup), so you don't need to tap Activate every time you revisit the page.",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.5/Facet_0.2.5.ipa",
+          "size": 1621341,
+          "buildVersion": "0.2.5",
+          "minOSVersion": "16.0",
+          "sha256": "c16697ec012288ae296ffea6f661157a5c0ff274eb9c72f4e66cd51a9eea7b6f"
+        },
+        {
+          "version": "0.2.4",
+          "date": "2026-12-16T08:26:25Z",
+          "localizedDescription": "English | 简体中文\nAdded\n· Built-in Activation Helper (Generate & Copy Sandbox Token): Facet can now grant and issue transferable read-write sandbox-extension tokens (Containers/Data/Application, Media, Library) directly from About → Sandbox Token (blobswap) and copy them to the clipboard, so other Bundle IDs (another Facet build or other hotd0g tools) can paste and run without an explicit App ID match.\nImproved\n· Clearer XPC / Bundle ID mismatch error message guiding users to match the Bundle ID to the signing certificate's App ID or sign via SideStore / AltStore / LiveContainer / a wildcard certificate.\n· Fixed isUnsandboxed detection so importing a /private/var/mobile/Media sandbox token can no longer falsely classify a sandboxed build as TrollStore unsandboxed.",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.4/Facet_0.2.4.ipa",
+          "size": 1620319,
+          "buildVersion": "0.2.4",
+          "minOSVersion": "16.0",
+          "sha256": "f6abc9b64a8e41369ed8594cc058d26c6ade65da47f6d14949c0b856e48dd16f"
+        }
+      ]
+    }
+  ],
+  "news": []
+}

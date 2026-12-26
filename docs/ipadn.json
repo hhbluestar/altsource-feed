@@ -1,0 +1,68 @@
+{
+  "name": "iPadn · 第三方更新源",
+  "identifier": "com.hhbluestar.ipadn.repo",
+  "subtitle": "",
+  "description": "",
+  "iconURL": "https://github.com/mengangs.png",
+  "website": "https://github.com/mengangs/ipadn",
+  "tintColor": "#0EA5E9",
+  "featuredApps": [
+    "app.local.iPadn"
+  ],
+  "apps": [
+    {
+      "name": "iPadn",
+      "bundleIdentifier": "app.local.iPadn",
+      "developerName": "mengangs",
+      "subtitle": "iOS App Store IPA downloader & installer (GPL-2.0). Public…",
+      "localizedDescription": "iOS App Store IPA downloader & installer (GPL-2.0). Public repo archived at v2.3.5; v2.3.6+ updates & source via Afdian (afdian.com/a/mengangs) & @ipadn_bot; announcements: t.me/ipadn_official",
+      "iconURL": "https://github.com/mengangs.png",
+      "tintColor": "#0EA5E9",
+      "category": "utilities",
+      "screenshots": [],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "2.3.5",
+      "buildVersion": "2.3.5",
+      "versionDate": "2026-11-23T15:22:43Z",
+      "versionDescription": "iPadn 2.3.5\n\n目录 / Contents：简体中文 · TestFlight 说明与免责 · English · TestFlight Notice\n\n本次为 v2.3.5 稳定性修复与体验升级版：根治 iOS 16.0–16.2 强链接符号闪退、iOS 27.2 beta 2 历史版本加载闪退 与 iPadOS 全屏/专业模式导航栏异常；TestFlight 现支持切换下载 Apple TV 等多平台测试包并统一展示单色客户端标识，同时修复大型/多变体游戏误报「产物校验失败，已清理」及详情页顶部虚化异常；在「设置 › 外观与图标」开放自定义全部 177 个 Apple 商店地区（支持搜索筛选、勾选、拖拽排序与国旗展示）；并修复 FairPlay 高熵插件误拒、登录 5020/2FA 提示、未购免费应用首次获取旧版报错与「应用包」批量导入打断问题。安装包均未签名，请使用自用签名工具签名后安装。\n🔧 核心修复与优化\n· 修复 iOS 16/27 闪退与 iPadOS 专业模式导航异常\n· 移除强链接 iOS 17+/18+ 的 UnevenRoundedRectangle 与全部 .onGeometryChange 调用，改用向后兼容路径与几何读取实现，根治 iOS 16.0 / 16.0.2 / 16.2 打开界面或卡片时因动态符号缺失导致的闪退。\n· 修复 iOS 27.2 beta 2 在应用详情页加载历史版本时偶发崩溃的问题（修正版本行布局优先级与骨架屏几何回调防抖阈值）。\n· 修复 iPadOS 全屏及开启「专业模式」后导航栏切换错乱、标题丢失与工具栏按钮跨标签泄露的问题，改为按当前活动标签隔离独立导航栈。\n· TestFlight 支持 Apple TV 多平台下载、校验修复与顶部优化\n· TestFlight 详情页新增多平台切换（如 iOS / Apple TV），支持直接下载 Apple TV（tvOS）测试包，并与同一应用的 iOS 测试包独立索引、互不覆盖。\n· 在「下载」「应用包」「存储空间」「包体详情」「解密详情」等全应用页面为 Apple TV 等非 iPhone 包并列展示单色客户端图标（紧邻单色 TestFlight 图标）；点击 TestFlight 任务与安装包详情均可查看来源、客户端与对应最低系统版本（如 tvOS）；Apple TV 测试包下载后与常规商店包一致不显示「安装」按钮且不触发自动安装。\n· 修复 TestFlight 下载大型/多变体游戏（如多架构或超大二进制包）误报「产物校验失败，已清理」的问题：改用流式读取 Mach-O 头部前缀并兼容 FAT 32/64 位架构 cryptid 校验，修正替换 SINF 计数与完整变体（packages.full）筛选逻辑。…",
+      "downloadURL": "https://github.com/mengangs/ipadn/releases/download/v2.3.5/iPadn-2.3.5-unsigned.ipa",
+      "size": 50052300,
+      "versions": [
+        {
+          "version": "2.3.5",
+          "date": "2026-11-23T15:22:43Z",
+          "localizedDescription": "iPadn 2.3.5\n\n目录 / Contents：简体中文 · TestFlight 说明与免责 · English · TestFlight Notice\n\n本次为 v2.3.5 稳定性修复与体验升级版：根治 iOS 16.0–16.2 强链接符号闪退、iOS 27.2 beta 2 历史版本加载闪退 与 iPadOS 全屏/专业模式导航栏异常；TestFlight 现支持切换下载 Apple TV 等多平台测试包并统一展示单色客户端标识，同时修复大型/多变体游戏误报「产物校验失败，已清理」及详情页顶部虚化异常；在「设置 › 外观与图标」开放自定义全部 177 个 Apple 商店地区（支持搜索筛选、勾选、拖拽排序与国旗展示）；并修复 FairPlay 高熵插件误拒、登录 5020/2FA 提示、未购免费应用首次获取旧版报错与「应用包」批量导入打断问题。安装包均未签名，请使用自用签名工具签名后安装。\n🔧 核心修复与优化\n· 修复 iOS 16/27 闪退与 iPadOS 专业模式导航异常\n· 移除强链接 iOS 17+/18+ 的 UnevenRoundedRectangle 与全部 .onGeometryChange 调用，改用向后兼容路径与几何读取实现，根治 iOS 16.0 / 16.0.2 / 16.2 打开界面或卡片时因动态符号缺失导致的闪退。\n· 修复 iOS 27.2 beta 2 在应用详情页加载历史版本时偶发崩溃的问题（修正版本行布局优先级与骨架屏几何回调防抖阈值）。\n· 修复 iPadOS 全屏及开启「专业模式」后导航栏切换错乱、标题丢失与工具栏按钮跨标签泄露的问题，改为按当前活动标签隔离独立导航栈。\n· TestFlight 支持 Apple TV 多平台下载、校验修复与顶部优化\n· TestFlight 详情页新增多平台切换（如 iOS / Apple TV），支持直接下载 Apple TV（tvOS）测试包，并与同一应用的 iOS 测试包独立索引、互不覆盖。\n· 在「下载」「应用包」「存储空间」「包体详情」「解密详情」等全应用页面为 Apple TV 等非 iPhone 包并列展示单色客户端图标（紧邻单色 TestFlight 图标）；点击 TestFlight 任务与安装包详情均可查看来源、客户端与对应最低系统版本（如 tvOS）；Apple TV 测试包下载后与常规商店包一致不显示「安装」按钮且不触发自动安装。\n· 修复 TestFlight 下载大型/多变体游戏（如多架构或超大二进制包）误报「产物校验失败，已清理」的问题：改用流式读取 Mach-O 头部前缀并兼容 FAT 32/64 位架构 cryptid 校验，修正替换 SINF 计数与完整变体（packages.full）筛选逻辑。…",
+          "downloadURL": "https://github.com/mengangs/ipadn/releases/download/v2.3.5/iPadn-2.3.5-unsigned.ipa",
+          "size": 50052300,
+          "buildVersion": "2.3.5",
+          "minOSVersion": "16.0",
+          "sha256": "87fbae3a85be6a9dfea945e6697a19de87c18cb73f04aa2bad358986bdb9d7a3"
+        },
+        {
+          "version": "2.3.4",
+          "date": "2026-11-22T05:56:54Z",
+          "localizedDescription": "iPadn 2.3.4\n\n目录 / Contents：简体中文 · TestFlight 说明与免责 · English · TestFlight Notice\n\n本次为 v2.3.4 体验与稳定性全面升级版：全面打通 TestFlight 实时同步下载、后台断点续传、统一自动安装与灵动岛进度同步；取消下载页与「应用包」冗余分组并在全应用（含「已解密」「Wi‑Fi 传输」「存储空间」）统一极简单色 TestFlight 图标；重构下载与 TestFlight 暂停/继续及全状态切换弹性形变动效；根治多账号切换反复触发验证码、多手机号 2FA 与 0 应用账号卡顿；统一「应用包」5 秒侧滑撤销与全应用原生居中弹窗、优化本机配对引导，并补齐 App Store 账单/条款报错引导及原生安装 iOS 17.4+ 与局域网防护。安装包均未签名，请使用自用签名工具签名后安装。\n🔧 核心修复与优化\n· TestFlight 同步下载、后台续传、自动安装与灵动岛同步\n· TestFlight 任务在元数据就绪并实际开始下载后，实时同步显示在「下载」页顶部（准备阶段不提前占位）并联动底部「下载」标签角标，下载过程进度环与常规 App Store 下载体验保持一致。\n· 接入后台传输与前台回退保活，支持真暂停/断点续传（resumeData 保存、续传不消耗重试次数、CDN 签名过期自动刷新链接）、实时网速/ETA 估算，并联动「全部暂停 / 全部继续」。\n· TestFlight 同步接入「下载完成后自动安装」与统一安装弹窗，移除会话级「已安装」标签与按钮变色残留，安装行为与常规 IPA 完全一致。\n· TestFlight 与普通下载统一接入灵动岛与锁屏实时活动，启用高频实时活动更新与后台保活同步，彻底修复退回后台后灵动岛百分比停滞不同步的问题（完成或暂停自动收起）。\n· 全应用统一列表/单色 TestFlight 图标与状态切换动效\n· 「下载」页与「应用包 › 原始 IPA」取消单独的 TestFlight 分组，与普通 IPA 合并排序展示；全应用统一在版本信息行前置极简单色 TestFlight 图标，移除旧蓝色 TF 胶囊。\n· 补齐所有关联页面的统一展示与数据联动：「应用包 › 已解密」、解密详情、处理记录、正在处理卡片、原始 IPA 详情、安装页、「Wi‑Fi 传输」以及「设置 › 备份与维护 › 存储空间」（计入总容量、按大小排序并支持侧滑删除）；DecryptRecord 持久记录来源标识，删除原始 TF 包后解密产物与记录仍保留 TestFlight 图标。…",
+          "downloadURL": "https://github.com/mengangs/ipadn/releases/download/v2.3.4/iPadn-2.3.4-unsigned.ipa",
+          "size": 49929497,
+          "buildVersion": "2.3.4",
+          "minOSVersion": "16.0",
+          "sha256": "9e03156799f0f8f7b69d2c3927d93f5cca4f87feab5786008cdf7a60602688e6"
+        },
+        {
+          "version": "2.3.3",
+          "date": "2026-11-21T14:14:24Z",
+          "localizedDescription": "iPadn 2.3.3\n\n目录 / Contents：简体中文 · TestFlight 说明与免责 · English · TestFlight Notice\n\n本次为 v2.3.3 全面加固与体验升级版：重点修复下载/领许可时偶发「Apple 暂时无法完成该操作」的协议盲区（补齐 1008 会话过期刷新、-128 地区自动纠偏、新版条款提示与 HTTP 200 诊断日志）；升级「下载」页多选与统一撤销删除，新增安装包构建 SDK / Xcode 版本速查，修复「应用包」左滑变灰遮罩，并完成一轮覆盖安全脱敏、滚动性能、深浅色对比度与 11 语言本地化的全面审计优化。安装包均未签名，请使用自用签名工具签名后安装。\n🔧 核心修复与优化\n· 修复 Apple 下载/获取报错「暂时无法完成该操作」与诊断盲区\n· 补齐 1008（设备验证/会话过期）在下载、历史版本票据、领免费许可及 Mac 包路径中的自动刷新与重新登录处理；补充密码已更改（Your password has changed.）与账号停用（Your account is disabled.）的明确引导。\n· 新增 -128（MZCommerce.CountryMismatch）自动纠偏：安全校验 Apple 返回的 resetAndRedirect?dsf= 商店代码，自动更新账号真实地区并重试，避免 +86 手机号或转区账号卡在地区错配。\n· 新增 buyProductFailure 新版 App Store 条款（termsPage）检测与严格 purchaseSuccess 判定，并补全 buyProduct 请求参数与 pod 路由。\n· 消除诊断盲区：Apple HTTP 200 plist 业务失败现自动写入严格脱敏的 RequestFailureLog（仅记录错误码、文档与弹窗标识，零隐私泄露），未知数字错误码亦会附带在提示末尾便于一眼定位。\n· 「下载」页多选体验升级与统一撤销删除\n· 「下载」页多选改为与「应用包」一致的就地勾选交互，同时纳入 TestFlight 任务支持全选与批量删除。\n· 常规下载与 TestFlight 删除（单条左滑或批量多选）统一接入 5 秒撤销倒计时栈，点击撤销可一次性恢复全部已删任务与文件。\n· 安装包构建 SDK / Xcode 版本速查与交互修复\n· 下载详情、应用包与 TestFlight 详情新增构建 SDK 与 Xcode 版本快捷查看（自动结合 Info.plist 与 Mach-O LC_BUILD_VERSION 解析）。\n· 修复专业模式「应用包」与「解密记录」列表左滑操作时整行变灰/出现半透明遮罩的问题。\n· 安全、性能与多语言体验全面加固…",
+          "downloadURL": "https://github.com/mengangs/ipadn/releases/download/v2.3.3/iPadn-2.3.3-unsigned.ipa",
+          "size": 49810722,
+          "buildVersion": "2.3.3",
+          "minOSVersion": "16.0",
+          "sha256": "edcc810ae3360bab13744c53496c5f7cb7a4f5f3283f9d0c33736533cdc56f74"
+        }
+      ]
+    }
+  ],
+  "news": []
+}

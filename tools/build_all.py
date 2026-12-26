@@ -61,7 +61,8 @@ def run_one(proj, out_dir):
             cmd.append(flag)
             cmd.extend(str(x) for x in v)
         else:
-            cmd.extend([flag, str(v)])
+            # 用 --flag=value 形式，避免取值以 "-" 开头时被 argparse 当成选项
+            cmd.append(f"{flag}={v}")
     print(f"\n# {proj['repo']}", file=sys.stderr)
     subprocess.run(cmd, check=True)
     with open(os.path.join(out_dir, proj["out"]), encoding="utf-8") as f:

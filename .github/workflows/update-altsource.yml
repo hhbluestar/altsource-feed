@@ -47,7 +47,8 @@ jobs:
       - name: Purge jsDelivr cache
         if: steps.commit.outputs.changed == 'true'
         run: |
-          for f in all-in-one iduanju utm camlo; do
-            curl -sS "https://purge.jsdelivr.net/gh/${{ github.repository }}@main/docs/$f.json" || true
-            echo
+          # 按 docs 目录实际文件枚举，新增/删除项目时不用改这里
+          for f in docs/*.json; do
+            curl -sS "https://purge.jsdelivr.net/gh/${{ github.repository }}@main/$f" > /dev/null || true
+            echo "purged $f"
           done

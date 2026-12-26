@@ -2,78 +2,319 @@
   "output_dir": "../docs",
   "merge": {
     "enabled": true,
-    "identifier": "com.mynameisalan.selfhosted.repo",
-    "name": "自建源 · 多项目合集",
-    "subtitle": "由官方 Release 自动生成的第三方源合集",
-    "description": "本源的每个 App 都直接指向对应项目的官方 GitHub Release 原始安装包，不做二次修改或重新签名。",
-    "icon": "https://github.com/my-name-is-alan.png",
-    "tint": "#E8590C",
-    "website": "https://github.com/my-name-is-alan/iDuanJu",
+    "identifier": "com.hhbluestar.altsource.repo",
+    "name": "自建源 · 16 个开源项目",
+    "subtitle": "全部指向项目官方 GitHub Release，自动跟版",
+    "description": "清单由各项目官方 Release 自动生成，不含任何二次修改的安装包；每 6 小时刷新一次。",
+    "icon": "https://github.com/hhbluestar.png",
+    "tint": "#0E7490",
+    "website": "https://github.com/hhbluestar/altsource-feed",
     "out": "all-in-one.json"
   },
   "projects": [
     {
       "repo": "my-name-is-alan/iDuanJu",
-      "identifier": "com.mynameisalan.iduanju.repo",
+      "identifier": "com.hhbluestar.iduanju.repo",
       "name": "i短剧 · 第三方更新源",
       "out": "iduanju.json",
       "args": {
-        "subtitle": "i短剧 自动更新源 · 非官方整理（GPL-3.0，禁止付费分发）",
-        "description": "由 my-name-is-alan/iDuanJu 官方 GitHub Release 自动生成的第三方更新源，直接指向官方原始未签名安装包。",
         "bundle-id": "com.local.STV",
         "app-name": "i短剧",
         "developer": "my-name-is-alan",
-        "app-subtitle": "多源短剧 / 视频 / 漫画聚合播放器",
-        "app-description": "基于 SwiftUI + QuickJS 插件沙箱的短剧聚合播放器。官方发布未签名 IPA，安装需自行签名（SideStore / AltStore / Feather 等）。内容来源由用户添加的插件决定，请自行确认所用来源的授权情况。",
+        "app-subtitle": "i短剧：免费开源的 iOS 多源短剧/视频/漫画/Telegram 聚合播放器（SwiftUI + QuickJS …",
+        "app-description": "i短剧：免费开源的 iOS 多源短剧/视频/漫画/Telegram 聚合播放器（SwiftUI + QuickJS 插件沙箱）。GPL-3.0，禁止付费分发。",
         "category": "entertainment",
-        "tint": "#E8590C",
-        "asset-regex": "STV-.*\\.ipa$",
-        "min-os": "16.0",
-        "limit": "5",
-        "sums-asset": "SHA256SUMS.txt",
+        "asset-regex": "^STV-.*-unsigned\\.ipa$",
+        "limit": "3",
+        "digest-cache": "tools/digests.json",
         "build-pattern": "b(\\d+)-unsigned",
-        "digest-cache": "tools/digests.json"
+        "sums-asset": "SHA256SUMS.txt",
+        "min-os": "16.0"
       }
     },
     {
-      "repo": "utmapp/UTM",
-      "identifier": "com.utmapp.utm.repo",
-      "name": "UTM · 第三方更新源",
-      "out": "utm.json",
+      "repo": "twobirdsfly/Hentai-Park",
+      "identifier": "com.hhbluestar.hentaipark.repo",
+      "name": "HentaiPark · 第三方更新源",
+      "out": "hentaipark.json",
       "args": {
-        "subtitle": "UTM 虚拟机（免费版）自动更新源 · 非官方整理",
-        "description": "由 utmapp/UTM 官方 GitHub Release 自动生成的第三方更新源，指向官方原始安装包。",
-        "bundle-id": "com.utmapp.UTM",
-        "app-name": "UTM",
-        "developer": "utmapp",
-        "app-subtitle": "iOS 上的完整虚拟机（QEMU / 免费版）",
-        "app-description": "基于 QEMU 的 iOS / iPadOS 虚拟机宿主。",
-        "category": "utilities",
-        "tint": "#4C6EF5",
-        "asset-regex": "^UTM\\.ipa$",
-        "min-os": "15.0",
+        "bundle-id": "com.hentaipark.hentaiPark",
+        "app-name": "HentaiPark",
+        "developer": "twobirdsfly",
+        "app-subtitle": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护",
+        "app-description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+        "category": "entertainment",
+        "asset-regex": "^HentaiPark-.*-ios-arm64-unsigned\\.ipa$",
         "limit": "3",
-        "digest-cache": "tools/digests.json"
+        "digest-cache": "tools/digests.json",
+        "build-pattern": "-(\\d+)-ios-arm64",
+        "min-os": "15.0"
       }
     },
     {
-      "repo": "Kianuni/Camlo",
-      "identifier": "com.kianuni.Camlo.repo",
-      "name": "Camlo · 第三方更新源",
-      "out": "camlo.json",
+      "repo": "iiranlin/CatLoc",
+      "identifier": "com.hhbluestar.catloc.repo",
+      "name": "CatLoc · 第三方更新源",
+      "out": "catloc.json",
       "args": {
-        "subtitle": "Camlo 动态锁屏工坊自动更新源 · 非官方整理",
-        "description": "由 Kianuni/Camlo 官方 GitHub Release 自动生成的第三方更新源。",
-        "bundle-id": "com.kianuni.Camlo",
-        "app-name": "Camlo",
+        "bundle-id": "dev.catloc.ios",
+        "app-name": "CatLoc",
+        "developer": "iiranlin",
+        "app-subtitle": "iphone 虚拟定位+外设硬件定位+内置隧道版本，testflight 商店直接安装试用",
+        "app-description": "iphone 虚拟定位+外设硬件定位+内置隧道版本，testflight 商店直接安装试用",
+        "category": "utilities",
+        "asset-regex": "^CatLoc-[0-9][\\d.\\-]*-unsigned\\.ipa$",
+        "limit": "3",
+        "digest-cache": "tools/digests.json",
+        "version-pattern": "^v?(\\d+\\.\\d+)",
+        "build-pattern": "-(\\d+)-unsigned",
+        "min-os": "18.0"
+      }
+    },
+    {
+      "repo": "Kianuni/WQGuard",
+      "identifier": "com.hhbluestar.wqguard.repo",
+      "name": "WQGuard · 第三方更新源",
+      "out": "wqguard.json",
+      "args": {
+        "bundle-id": "com.wqguard.app",
+        "app-name": "WQGuard",
         "developer": "Kianuni",
-        "app-subtitle": "设备端动态锁屏与壁纸工坊",
-        "app-description": "设备端动态锁屏工坊，可把相册视频与实况照片做成动态锁屏。",
+        "app-subtitle": "🛡️ 面向 iOS 26.2+/27.x 的 100% 只读开源沙盒越权检测、侧载 IPA 审查与固件 CVE 防护工具",
+        "app-description": "🛡️ 面向 iOS 26.2+/27.x 的 100% 只读开源沙盒越权检测、侧载 IPA 审查与固件 CVE 防护工具 | 100% Read-Only iOS Sandbox Escape Scanner, IPA Auditor & Firmware CVE Guard",
         "category": "utilities",
-        "tint": "#CF7D46",
-        "asset-regex": "^Camlo_.*\\.ipa$",
+        "asset-regex": "^WQGuard_v[\\d.]+\\.ipa$",
         "limit": "3",
-        "digest-cache": "tools/digests.json"
+        "digest-cache": "tools/digests.json",
+        "min-os": "16.0"
+      }
+    },
+    {
+      "repo": "copymuse/iReloc",
+      "identifier": "com.hhbluestar.ireloc.repo",
+      "name": "iReloc · 第三方更新源",
+      "out": "ireloc.json",
+      "args": {
+        "bundle-id": "com.ireloc.ios",
+        "app-name": "iReloc",
+        "developer": "copymuse",
+        "app-subtitle": "iOS accessory-level location simulator(Virtual Accessory G…",
+        "app-description": "iOS accessory-level location simulator(Virtual Accessory GPS)",
+        "category": "utilities",
+        "asset-regex": "^iReloc-v[\\d.]+\\.ipa$",
+        "limit": "3",
+        "digest-cache": "tools/digests.json",
+        "min-os": "16.0"
+      }
+    },
+    {
+      "repo": "mengangs/ipadn",
+      "identifier": "com.hhbluestar.ipadn.repo",
+      "name": "iPadn · 第三方更新源",
+      "out": "ipadn.json",
+      "args": {
+        "bundle-id": "app.local.iPadn",
+        "app-name": "iPadn",
+        "developer": "mengangs",
+        "app-subtitle": "iOS App Store IPA downloader & installer (GPL-2.0). Public…",
+        "app-description": "iOS App Store IPA downloader & installer (GPL-2.0). Public repo archived at v2.3.5; v2.3.6+ updates & source via Afdian (afdian.com/a/mengangs) & @ipadn_bot; announcements: t.me/ipadn_official",
+        "category": "utilities",
+        "asset-regex": "^iPadn-[0-9.]+-unsigned\\.ipa$",
+        "limit": "3",
+        "digest-cache": "tools/digests.json",
+        "min-os": "16.0"
+      }
+    },
+    {
+      "repo": "Sle2p/AniCh",
+      "identifier": "com.hhbluestar.anich.repo",
+      "name": "AniCh · 第三方更新源",
+      "out": "anich.json",
+      "args": {
+        "bundle-id": "app.anich",
+        "app-name": "AniCh",
+        "developer": "Sle2p",
+        "app-subtitle": "一个支持超分辨率的在线动漫弹幕APP。多平台，多番剧源，多弹幕，高清无广告。追番看番必备软件。",
+        "app-description": "一个支持超分辨率的在线动漫弹幕APP。多平台，多番剧源，多弹幕，高清无广告。追番看番必备软件。",
+        "category": "entertainment",
+        "asset-regex": "^anich-ios-no_sign-[\\d.]+\\.ipa$",
+        "limit": "3",
+        "digest-cache": "tools/digests.json",
+        "version-pattern": "anich-ios-no_sign-([\\d.]+)\\.ipa",
+        "min-os": "12.0",
+        "version-from": "filename"
+      }
+    },
+    {
+      "repo": "kbykb/CupO-X",
+      "identifier": "com.hhbluestar.cupox.repo",
+      "name": "CupO-X · 第三方更新源",
+      "out": "cupox.json",
+      "args": {
+        "bundle-id": "com.cupo.x",
+        "app-name": "CupO-X",
+        "developer": "kbykb",
+        "app-subtitle": "为 macOS · Windows · iOS · Android · Android TV 打造的全平台极简影院端…",
+        "app-description": "为 macOS · Windows · iOS · Android · Android TV 打造的全平台极简影院端 · Cross-platform minimalist cinema client",
+        "category": "entertainment",
+        "asset-regex": "^CupO-X-v[\\d.]+-ios-unsigned\\.ipa$",
+        "limit": "3",
+        "digest-cache": "tools/digests.json",
+        "version-pattern": "CupO-X-v([\\d.]+)-ios",
+        "min-os": "15.0",
+        "version-from": "filename"
+      }
+    },
+    {
+      "repo": "kolbicz/WQFiles",
+      "identifier": "com.hhbluestar.wqfiles.repo",
+      "name": "WQ Files · 第三方更新源",
+      "out": "wqfiles.json",
+      "args": {
+        "bundle-id": "cz.kolbi.wqfiles",
+        "app-name": "WQ Files",
+        "developer": "kolbicz",
+        "app-subtitle": "File browser, app data manager and cache cleaner for iOS 1…",
+        "app-description": "File browser, app data manager and cache cleaner for iOS 15 to 27 (worse_query and hotd0g sandbox escapes, no jailbreak)",
+        "category": "utilities",
+        "asset-regex": "^WQFiles\\.ipa$",
+        "limit": "3",
+        "digest-cache": "tools/digests.json",
+        "min-os": "15.0"
+      }
+    },
+    {
+      "repo": "Minireel/HGhub",
+      "identifier": "com.hhbluestar.hghub.repo",
+      "name": "HGhub · 第三方更新源",
+      "out": "hghub.json",
+      "args": {
+        "bundle-id": "com.hghub.player",
+        "app-name": "HGhub",
+        "developer": "Minireel",
+        "app-subtitle": "Plug-in media player",
+        "app-description": "Plug-in media player",
+        "category": "entertainment",
+        "asset-regex": "^HGhub_[\\d.]+_ios\\.ipa$",
+        "limit": "3",
+        "digest-cache": "tools/digests.json",
+        "min-os": "15.0"
+      }
+    },
+    {
+      "repo": "Xanerix/guoapp",
+      "identifier": "com.hhbluestar.guoapp.repo",
+      "name": "GuoApp · 第三方更新源",
+      "out": "guoapp.json",
+      "args": {
+        "bundle-id": "com.yingshib.xg",
+        "app-name": "GuoApp",
+        "developer": "Xanerix",
+        "app-subtitle": "Flutter 多端独立影视应用",
+        "app-description": "Flutter 多端独立影视应用",
+        "category": "entertainment",
+        "asset-regex": "^guoapp-.*-ios-unsigned\\.ipa$",
+        "limit": "3",
+        "digest-cache": "tools/digests.json",
+        "version-pattern": "guoapp-(\\d+\\.\\d+\\.\\d+)\\+",
+        "build-pattern": "\\+(\\d+)-",
+        "include-prerelease": true,
+        "min-os": "15.5",
+        "version-from": "filename"
+      }
+    },
+    {
+      "repo": "juzinailao/XMGO",
+      "identifier": "com.hhbluestar.xmgo.repo",
+      "name": "XMGO · 第三方更新源",
+      "out": "xmgo.json",
+      "args": {
+        "bundle-id": "com.xmgo.player",
+        "app-name": "XMGO",
+        "developer": "juzinailao",
+        "app-subtitle": "XMGO ios 第三方喜马拉雅免费听书 app，跳过广告过程，直接听书",
+        "app-description": "XMGO ios 第三方喜马拉雅免费听书 app，跳过广告过程，直接听书",
+        "category": "entertainment",
+        "asset-regex": "^XMGO\\.ipa$",
+        "limit": "3",
+        "digest-cache": "tools/digests.json",
+        "min-os": "15.0"
+      }
+    },
+    {
+      "repo": "huami1314/BattLab",
+      "identifier": "com.hhbluestar.battlab.repo",
+      "name": "BattLab · 第三方更新源",
+      "out": "battlab.json",
+      "args": {
+        "bundle-id": "com.huami.battlab",
+        "app-name": "BattLab",
+        "developer": "huami1314",
+        "app-subtitle": "手机端电池底层遥测体检，纯只读分析系统日志",
+        "app-description": "手机端电池底层遥测体检，纯只读分析系统日志",
+        "category": "utilities",
+        "asset-regex": "^BattLab_[\\d.]+\\.ipa$",
+        "limit": "3",
+        "digest-cache": "tools/digests.json",
+        "min-os": "16.0"
+      }
+    },
+    {
+      "repo": "huami1314/Facet",
+      "identifier": "com.hhbluestar.facet.repo",
+      "name": "Facet · 第三方更新源",
+      "out": "facet.json",
+      "args": {
+        "bundle-id": "com.huami.facet",
+        "app-name": "Facet",
+        "developer": "huami1314",
+        "app-subtitle": "iOS Wallet card face, status bar & system customization ut…",
+        "app-description": "iOS Wallet card face, status bar & system customization utility (iOS 26.0–27.4 beta & TrollStore)",
+        "category": "utilities",
+        "asset-regex": "^Facet_[\\d.]+\\.ipa$",
+        "limit": "3",
+        "digest-cache": "tools/digests.json",
+        "min-os": "16.0"
+      }
+    },
+    {
+      "repo": "Predidit/Kazumi",
+      "identifier": "com.hhbluestar.kazumi.repo",
+      "name": "Kazumi · 第三方更新源",
+      "out": "kazumi.json",
+      "args": {
+        "bundle-id": "com.example.kazumi",
+        "app-name": "Kazumi",
+        "developer": "Predidit",
+        "app-subtitle": "基于自定义规则的番剧采集APP，支持流媒体在线观看，支持弹幕，支持实时超分辨率。",
+        "app-description": "基于自定义规则的番剧采集APP，支持流媒体在线观看，支持弹幕，支持实时超分辨率。",
+        "category": "entertainment",
+        "asset-regex": "^Kazumi_ios_.*_no_sign\\.ipa$",
+        "limit": "3",
+        "digest-cache": "tools/digests.json",
+        "version-pattern": "Kazumi_ios_([\\d.]+)_no_sign",
+        "min-os": "15.0",
+        "version-from": "filename"
+      }
+    },
+    {
+      "repo": "darriousliu/PiPixiv",
+      "identifier": "com.hhbluestar.pipixiv.repo",
+      "name": "PiPixiv · 第三方更新源",
+      "out": "pipixiv.json",
+      "args": {
+        "bundle-id": "com.mrl.pixiv.PiPixiv",
+        "app-name": "PiPixiv",
+        "developer": "darriousliu",
+        "app-subtitle": "Cross-platform Pixiv client (Compose Multiplatform)",
+        "app-description": "Cross-platform Pixiv client (Compose Multiplatform) | 全平台第三方 Pixiv 客户端，支持免代理直连、AI 翻译小说与动图导出",
+        "category": "social",
+        "asset-regex": "^PiPixiv-v[0-9.]+(-ios)?\\.ipa$",
+        "limit": "3",
+        "digest-cache": "tools/digests.json",
+        "version-pattern": "PiPixiv-v([\\d.]+)",
+        "min-os": "18.0",
+        "version-from": "filename"
       }
     }
   ]

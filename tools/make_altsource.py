@@ -198,6 +198,18 @@ def clean_version(tag, pattern=""):
     return v
 
 
+def version_of(rel, asset, args):
+    """版本号来源：默认取 tag；--version-from filename 时取资产文件名。
+
+    有些项目 tag 是滚动标签（如 guoapp 的 app-pre-release），版本只出现在文件名里。
+    """
+    if args.version_from == "filename":
+        m = re.search(args.version_pattern, asset["name"]) if args.version_pattern else None
+        if m:
+            return m.group(1) if m.groups() else m.group(0)
+    return clean_version(rel["tag_name"], args.version_pattern)
+
+
 def demarkdown(t):
     """把 Release 正文的 Markdown 压成纯文本。
 
@@ -278,7 +290,7 @@ def build(args):
     for rel, asset in picked:
         first = not versions
         entry = {
-            "version": (meta.get("version") if first else "") or clean_version(rel["tag_name"], args.version_pattern),
+            "version": (meta.get("version") if first else "") or version_of(rel, asset, args),
             "date": rel["published_at"],
             "localizedDescription": trim(rel.get("body"), args.desc_limit),
             "downloadURL": asset["browser_download_url"],
@@ -289,8 +301,9 @@ def build(args):
             m = re.search(args.build_pattern, asset["name"])
             if m:
                 build_no = m.group(1)
-        if build_no:
-            entry["buildVersion"] = build_no
+        # buildVersion 在 AltStore 规范里是必填项，缺失可能让客户端解析失败；
+        # 文件名里提不到构建号时退化为版本号本身，保证字段始终存在且单调
+        entry["buildVersion"] = build_no or entry["version"]
         min_os = meta.get("min_os", "") if args.min_os == "auto" else args.min_os
         if min_os:
             entry["minOSVersion"] = min_os
@@ -400,7 +413,9 @@ def main():
     p.add_argument("--include-prerelease", action="store_true")
     p.add_argument("--hash-download", action="store_true")
     p.add_argument("--sums-asset", default="", help="Release 内的校验清单文件名，如 SHA256SUMS.txt")
-    p.add_argument("--version-pattern", default="", help="从 tag 提取版本号的正则")
+    p.add_argument("--version-pattern", default="", help="提取版本号的正则（配 --version-from 决定作用对象）")
+    p.add_argument("--version-from", default="tag", choices=["tag", "filename"],
+                   help="版本号取自 tag（默认）还是安装包文件名")
     p.add_argument("--build-pattern", default="", help="从资产名提取构建号的正则，如 b(\\d+)-unsigned")
     p.add_argument("--digest-cache", default="", help="哈希缓存文件，API 限流时复用上次算出的 sha256")
     p.add_argument("--out", required=True)
