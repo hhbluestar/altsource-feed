@@ -95,13 +95,24 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "0.18.5",
-      "buildVersion": "103",
-      "versionDate": "2026-12-27T10:14:04Z",
-      "versionDescription": "中文\n新功能\n· Windows 小说阅读器新增双栏分页，左右两页连续排版，调整窗口大小后会重新分页并保留阅读位置。\n· Android 12 及以上版本可在外观设置中选择跟随系统强调色。Android 11 及以上版本可用生物识别或设备凭据解锁应用。\n· Web 端可按 Ctrl+K、⌘K 或斜杠键聚焦搜索框。\n· Android、Apple、Windows 和 Linux 可在网络设置中手动填写 HTTP 代理，留空则跟随系统。Windows 和 Linux 需要重启应用才能生效。\n改进\n· Android 应用内更新支持断点续传，网络中断后会自动重试。下载失败时会提示检查网络、存储空间或安装包。\n· 再次打开书库或发现页时，已缓存的封面更容易复用。浏览发现页时，后续内容会接着已加载的位置显示。\n· iPhone 各标签页分别保留导航路径，iPad 和 macOS 宽屏支持分栏设置。macOS 新增独立设置窗口和搜索、刷新快捷键。\n· Windows 可用标签页切换工作区。Linux 改进了侧栏导航、主题跟随和下载列表。手机和桌面 Web 现在共用一套主题配色。\n· Android 手机上多选收藏或下载后，批量操作会显示在屏幕底部。\n修复\n· 修复了 Web 与原生端互相恢复备份时，音视频播放进度和小说阅读位置可能出错的问题。已导入的错误进度不会自动更正。\n· 迁移收藏时会区分卷号和小数章节号，找不到唯一匹配的章节时保留原收藏。\n· 修复了 Windows 小说双栏自动翻页速度不准确、提前标记已读的问题。\n· Web 酒馆重新生成回答时，连接中断会保留原回答和已收到的片段。保存失败后可以重试。\n· 修复了 Android 平板切换设置时可能丢失草稿、Apple 端历史记录删除确认范围不准确的问题。\n· 删除下载时如果应用意外退出，下次启动会继续处理未完成的删除任务。Windows 和 Linux 可单独重试失败的任务。\n插件更新\n· 绅士漫画 0.0.11 修复了部分漫画只能阅读前三页的问题。\n· 红迪 0.0.18 支持粘贴 /r/社区名/ 订阅社区，与完整链接共用同一条订阅。\n· SpankBang 0.0.17 和 Hentai ASMR 0.0.7 默认展示热门内容。FC2 0.0.15 移除了原站已取消的类型筛选。\n· Gamcore 0.0.4 和每日大赛 0.0.17 改进了站内搜索。RisuRealm 0.0.8 能识别没有匹配结果的搜索页。谷歌智能镜头 0.0.15 会跳过已失效的出处链接。\n· PixiBB 0.0.13 在个别作品加载失败时仍可显示同页其他作品。PornPics 0.0.14 和 Lush Stories 0.0.11 改进了页面加载。…",
-      "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.18.5/HentaiPark-0.18.5-103-ios-arm64-unsigned.ipa",
-      "size": 21642850,
+      "version": "0.18.6",
+      "buildVersion": "104",
+      "versionDate": "2026-12-27T19:14:19Z",
+      "versionDescription": "中文\n新功能\n· 聚合搜索可按站点语言自动补充译词，同时保留原词。此选项默认关闭，无痕模式下暂停自动翻译。\n· 发现页可开启“优先最新”。有最新列表的站点会优先展示新作品，其他站点保留原来的入口。\n· 支持原站收藏的站点可在书架切换查看本地收藏和原站收藏。部分点播视频可显示原站弹幕。\n· 网络设置新增自定义 DoH。Windows 需重启应用后生效，Web 管理员可通过 WEB_DOH_URL 配置。\n改进\n· 聚合搜索优先显示精确匹配的作品，再显示标题或标签包含关键词的作品。已隐藏的结果不参与排序。\n· Android 首页预览会沿用对应频道保存的筛选条件，支持记住日期范围和部分目录多选项。\n· Apple 端可从直播详情封面直接播放。Android 横屏打开部分旧版网页游戏时，画面会按屏幕大小缩放。\n· Android 和 Apple 端导入 Cookie 后会显示导入状态，格式错误和保存失败分别提示。\n修复\n· 修复了 iPhone 和 iPad 在全屏、画中画与页面内播放之间切换时可能丢失画面的问题。\n· 修复了 Android 小说阅读时段落间距过大和复制时换行异常的问题。翻译失败时会区分限额和保存错误。\n· 视频下载续传时，同一线路仅更新播放列表签名或过期时间后，仍可复用校验通过的分片。\n插件更新\n· 每日大赛 0.0.18 适配新版发布页的轮换线路。MissAV 0.0.19 改进登录状态识别。\n· Hanime1 0.0.16 改进标签、日期和时长筛选。Iwara 0.0.9 更新列表、分级筛选和预览图。\n· 91短剧 0.0.15、黄豆短剧 0.0.15 和黄果短剧 0.0.18 改进了线路切换。\n· CamwhoresBay 亚洲录播 0.0.7、Eporner 0.0.14、Pornhub 0.0.19、Rule34Video 0.0.15、XVideos 0.0.15 和 PornPics 0.0.15 增加了榜单或排序选项。\n· EroASMR 0.0.6 新增百强榜，色文网 0.0.14 和 Gamcore 0.0.5 增加了排序选项，itch.io 0.0.6 新增 HTML5 游戏目录。\nEnglish\nNew\n· Aggregate search can add translated terms for each site's language while keeping your original query. This option is off by default and pauses in incognito mode.…",
+      "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.18.6/HentaiPark-0.18.6-104-ios-arm64-unsigned.ipa",
+      "size": 21905095,
       "versions": [
+        {
+          "version": "0.18.6",
+          "date": "2026-12-27T19:14:19Z",
+          "localizedDescription": "中文\n新功能\n· 聚合搜索可按站点语言自动补充译词，同时保留原词。此选项默认关闭，无痕模式下暂停自动翻译。\n· 发现页可开启“优先最新”。有最新列表的站点会优先展示新作品，其他站点保留原来的入口。\n· 支持原站收藏的站点可在书架切换查看本地收藏和原站收藏。部分点播视频可显示原站弹幕。\n· 网络设置新增自定义 DoH。Windows 需重启应用后生效，Web 管理员可通过 WEB_DOH_URL 配置。\n改进\n· 聚合搜索优先显示精确匹配的作品，再显示标题或标签包含关键词的作品。已隐藏的结果不参与排序。\n· Android 首页预览会沿用对应频道保存的筛选条件，支持记住日期范围和部分目录多选项。\n· Apple 端可从直播详情封面直接播放。Android 横屏打开部分旧版网页游戏时，画面会按屏幕大小缩放。\n· Android 和 Apple 端导入 Cookie 后会显示导入状态，格式错误和保存失败分别提示。\n修复\n· 修复了 iPhone 和 iPad 在全屏、画中画与页面内播放之间切换时可能丢失画面的问题。\n· 修复了 Android 小说阅读时段落间距过大和复制时换行异常的问题。翻译失败时会区分限额和保存错误。\n· 视频下载续传时，同一线路仅更新播放列表签名或过期时间后，仍可复用校验通过的分片。\n插件更新\n· 每日大赛 0.0.18 适配新版发布页的轮换线路。MissAV 0.0.19 改进登录状态识别。\n· Hanime1 0.0.16 改进标签、日期和时长筛选。Iwara 0.0.9 更新列表、分级筛选和预览图。\n· 91短剧 0.0.15、黄豆短剧 0.0.15 和黄果短剧 0.0.18 改进了线路切换。\n· CamwhoresBay 亚洲录播 0.0.7、Eporner 0.0.14、Pornhub 0.0.19、Rule34Video 0.0.15、XVideos 0.0.15 和 PornPics 0.0.15 增加了榜单或排序选项。\n· EroASMR 0.0.6 新增百强榜，色文网 0.0.14 和 Gamcore 0.0.5 增加了排序选项，itch.io 0.0.6 新增 HTML5 游戏目录。\nEnglish\nNew\n· Aggregate search can add translated terms for each site's language while keeping your original query. This option is off by default and pauses in incognito mode.…",
+          "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.18.6/HentaiPark-0.18.6-104-ios-arm64-unsigned.ipa",
+          "size": 21905095,
+          "buildVersion": "104",
+          "buildNumber": "104",
+          "minOSVersion": "15.0",
+          "sha256": "3ee1e81c51d3fad6c36bf99319fbea797e462be6c07250e94167f8e4b276f953"
+        },
         {
           "version": "0.18.5",
           "date": "2026-12-27T10:14:04Z",
@@ -123,17 +134,6 @@
           "buildNumber": "102",
           "minOSVersion": "15.0",
           "sha256": "3fed10aab9678bf5101fd6c3b6fa8a4a5d0243814d7b98ad27a5c0f453464cb4"
-        },
-        {
-          "version": "0.18.3",
-          "date": "2026-12-26T19:10:25Z",
-          "localizedDescription": "中文\n新功能\n· 站点频道可直接列出分类，或从作品列表打开分类目录。查找分类和搜索作品各有入口，返回目录时保留查找词和勾选。\n· Web 端可以在下载前逐集选择视频线路和清晰度。部分集数失败时，可只重试失败的集数。\n· Web 端导入游戏存档前会显示存档归属、条目数和覆盖范围，可先导出当前存档再确认。\n改进\n· 收藏、历史和下载的批量操作会随筛选结果更新，选择时可查看已选数量和可用操作。\n· 聚合搜索显示实际参与的站点。切换列表和网格时保留已加载的作品和浏览位置。\n· 音声筛选分为站点条件和当前结果，调整本地筛选无需重新加载。更多作品标题、正文和标签支持翻译。\n· Android 播放器拖动时可预览进度。Web 端可在阅读页收藏作品、查看下载状态和保存媒体。\n· Windows 缺少 WebView2 时会显示安装提示和官方下载入口。\n修复\n· 修复筛选后仍能批量操作隐藏项目、无痕模式下仍能手动修改已读状态的问题。Web 端删除历史前会核对记录是否已变化。\n· 修复 Android 自定义翻译服务设置无法保存，以及部分设备无法打开网页播放器或在线游戏的问题。\n· 修复 Web 端保存一组设置时误提交其他草稿的问题。编辑酒馆消息遇到版本冲突时可先查看新版。\n插件更新\n· 推特（X）0.0.29 适配新版推荐、搜索、详情和评论。\n· 每日大赛 0.0.16 支持分类目录和长按详情标签订阅。\n· Hentai ASMR 0.0.6、EroASMR 0.0.5、黑料网 0.0.16、51吃瓜网 0.0.16、PixiBB 0.0.11、秀人网 0.0.11 支持分类目录。\n· PornPics 0.0.13、CosplayTele 0.0.8、NudeCosplay 0.0.8、E-Hentai 0.0.28、禁漫天堂 0.0.24、nhentai 0.0.15 支持分类目录。\n· 绅士漫画 0.0.10、哔咔漫画 0.0.18、Hanime1 0.0.15、Rule34Video 0.0.14、MissAV 0.0.17、JableTV 0.0.12 支持分类目录。\n· 123AV 0.0.17、SupJav 0.0.14、Pornhub 0.0.17、XVideos 0.0.14、91视频 0.0.18、SpankBang 0.0.16 支持分类目录。\n· Eporner 0.0.13、Thumbzilla 0.0.13、iXXX 0.0.22、TubeSafari 0.0.12、肉视频 0.0.5、Fyptt 0.0.9 支持分类目录。\n· RedGifs 0.0.8、黄豆短剧 0.0.14、91短剧 0.0.14、黄果短剧 0.0.17、肉视频短剧 0.0.5、XloveCam 0.0.10 支持分类目录。…",
-          "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.18.3/HentaiPark-0.18.3-101-ios-arm64-unsigned.ipa",
-          "size": 21463912,
-          "buildVersion": "101",
-          "buildNumber": "101",
-          "minOSVersion": "15.0",
-          "sha256": "a56345a402133fa74f5990197183d518505854aca8af9edd8b9a12097a419379"
         }
       ]
     },
@@ -454,13 +454,24 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "0.9.93",
-      "buildVersion": "0.9.93",
-      "versionDate": "2026-12-25T22:20:46Z",
-      "versionDescription": "> Requires: iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> hotd0g needs: no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install WQFiles-trollstore.tipa, not WQFiles.ipa. On iOS 18 and later it needs a FileProvider carrier, which WQ Files now sets up by itself. See Signing: hotd0g.\nWorse Query Files 0.9.93\n\nhotd0g no longer depends on finding a suitable folder on your device, so you shouldn't have to choose one in Local Setup any more. On iOS 26, WQ Files recognizes almost all app extensions. Full-screen pictures no longer have a ✕ over them. The text editor has line numbers, and you can create new files.\nNew\n· Line numbers (#148): the text editor shows the number of each line on the left, also for plists opened as text. A long line that wraps has one number. The numbers aren't part of the text, so they are never copied or saved.…",
-      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.93/WQFiles.ipa",
-      "size": 4409193,
+      "version": "0.9.94",
+      "buildVersion": "0.9.94",
+      "versionDate": "2026-12-27T15:44:10Z",
+      "versionDescription": "> Requires: iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> hotd0g needs: no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install WQFiles-trollstore.tipa, not WQFiles.ipa. On iOS 18 and later it needs a FileProvider carrier, which WQ Files now sets up by itself. See Signing: hotd0g.\nWorse Query Files 0.9.94\n\nYour photo, music and ringtone folders are better protected. You can delete photos and videos through the Photos library, so no thumbnail stays behind. Videos open without controls over them, and hotd0g Local Setup is now a simple check.\nNew\n· Delete from Photos (#149): when you delete photos or videos in DCIM, you can now choose Delete from Photos. It deletes them through the Photos library, so no thumbnail stays behind.\n· iOS asks for access to your photos the first time and confirms each delete.\n· The item moves to Recently Deleted in the Photos app, and iOS removes its file about 30 days later.…",
+      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.94/WQFiles.ipa",
+      "size": 4429123,
       "versions": [
+        {
+          "version": "0.9.94",
+          "date": "2026-12-27T15:44:10Z",
+          "localizedDescription": "> Requires: iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> hotd0g needs: no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install WQFiles-trollstore.tipa, not WQFiles.ipa. On iOS 18 and later it needs a FileProvider carrier, which WQ Files now sets up by itself. See Signing: hotd0g.\nWorse Query Files 0.9.94\n\nYour photo, music and ringtone folders are better protected. You can delete photos and videos through the Photos library, so no thumbnail stays behind. Videos open without controls over them, and hotd0g Local Setup is now a simple check.\nNew\n· Delete from Photos (#149): when you delete photos or videos in DCIM, you can now choose Delete from Photos. It deletes them through the Photos library, so no thumbnail stays behind.\n· iOS asks for access to your photos the first time and confirms each delete.\n· The item moves to Recently Deleted in the Photos app, and iOS removes its file about 30 days later.…",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.94/WQFiles.ipa",
+          "size": 4429123,
+          "buildVersion": "0.9.94",
+          "buildNumber": "0.9.94",
+          "minOSVersion": "15.0",
+          "sha256": "b3c331800829c81fc09d4e453878c91ff2ed198006dc55b06fa91b532cb87d37"
+        },
         {
           "version": "0.9.93",
           "date": "2026-12-25T22:20:46Z",
@@ -482,17 +493,6 @@
           "buildNumber": "0.9.92",
           "minOSVersion": "15.0",
           "sha256": "f56f04d6a9b323842715ba13f2ce81736861d8ec843c017c04d4117d8aed59ca"
-        },
-        {
-          "version": "0.9.91",
-          "date": "2026-12-23T14:59:39Z",
-          "localizedDescription": "> Requires: iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> hotd0g needs: no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install WQFiles-trollstore.tipa, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See Signing: hotd0g.\nWorse Query Files 0.9.91\n\nZIPs and shared backups can be larger than 4 GB. Moving a folder can merge it into one with the same name. You can lock a file so nothing changes it, delete files without keeping a copy, search in plist files, and give backups and Favorites your own names.\nNew\n· Merge folders when moving (#134): when a folder with the same name is already there, Move Here now asks. Before, it refused the move.\n· Merge and Replace works as in Import Folder: new files are added, files with the same name are replaced, and everything else stays.\n· Replaced files are backed up first, together in one backup.…",
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.91/WQFiles.ipa",
-          "size": 4370774,
-          "buildVersion": "0.9.91",
-          "buildNumber": "0.9.91",
-          "minOSVersion": "15.0",
-          "sha256": "10d678ca6abefae0c0b6591a73ea2c2e4e179846b62710c03edd136a5ae90759"
         }
       ]
     },
@@ -569,20 +569,20 @@
       "version": "2.0.7",
       "buildVersion": "119",
       "versionDate": "2026-12-02T17:48:08Z",
-      "versionDescription": "相对正式版 app-v2.0.6-118 的近期提交：\n· 96041b0 fix(search): 保留详情标签，区分标点并补查同站源分类缓存（#362）\n· ddadf1c fix(desktop): 恢复浏览页键盘滚动并避免鼠标误触追剧（#373）\n· 046a98b docs(changelog): 合并 2.0.7 已验证的 UI 更新说明\n· 84d86e0 fix(explore): 隔离分类预加载请求并保留推荐页加载\n· 9840142 fix(ui): 分类顶栏高亮与居中滚动同步跟随页面滑动\n· c5d8c15 feat(ui): 补齐手机和平板模式下二级页面的打开与返回动画\n· 219c320 fix(pad): 统一下载页头与模块页样式，下载和合并任务宽窗双列显示\n· 2a016f5 feat(pad): 设置页宽窗双列、窄窗单列\n· 8d30b6e feat(pad): 设置页采用单栏并保留导航，模块卡片自适应分列\n· 84e6a80 feat(ui): 补齐页面动效，优化列表增删补位与 TV 焦点接续\n· de5e7f9 feat(ui): 统一各端导航与播放器动效，适配 Windows 系统动画设置\n· 1bce068 fix(ui): 统一各端控件、播放器和焦点框的超椭圆圆角\n· 92a10e4 fix(ui): 切换界面模式时重载应用界面并返回首页\n· 28bfd57 fix(pad): 统一详情页分季与选集样式，剧集资料布局与桌面版对齐\n· 17c25c2 fix(pad): 调整侧栏比例与标题对齐，放大发现页横幅按钮\n· e64ac2f feat(pad): 优化平板导航与海报布局，调整手机和平板详情页选集分页\n· 164f4c6 fix(desktop): 侧栏行高随可用高度收紧，避免最小窗口下下载图标被裁切\n· 39cf578 fix(desktop): 窗口宽度低于 1080 时侧栏自动收起\n· 25c7a61 fix(windows): 补上 960×640 最小窗口限制，宽屏调窗时临时放宽\n· 3e6d3ab fix(tv): 发现页改用紧凑续看条并统一为 6 列海报网格\n· 765adc5 fix(desktop): 禁止桌面版 UI 使用焦点，移除焦点导航与焦点边框\n· 6e9a851 feat(moduletool): 新增搜索、详情与播放试读命令，持久化数据目录并支持请求抓包\n· 0adafa9 feat(ui): 为详情页到播放页添加影院纵深转场、分层入场及选集栏推拉动效\n· d9a9071 feat(ui): 为首页与详情页添加海报共享元素飞行、交错入场及无缝封面保底\n· 6fea572 feat(ui): 为侧栏与设置弹窗添加弹性指示条、交错入场及菜单开关动效…",
-      "downloadURL": "https://github.com/Xanerix/guoapp/releases/download/app-pre-release/guoapp-2.0.7%2B119-pre.20261227.96041b0-ios-unsigned.ipa",
-      "size": 55905647,
+      "versionDescription": "相对正式版 app-v2.0.6-118 的近期提交：\n· 9160519 feat(android): 在外观设置中支持调整界面缩放（#375）\n· dd63e40 fix(android): 改善车机列表拖动和平板播放手势，增加持续刷新选项（#376）\n· e84329d feat(hls): 支持站源模块声明 PNG 包装的清单与分片处理规则（#366、#378）\n· 750ca62 fix(i18n): 统一各平台界面与弹幕字体并补全英文翻译（#358）\n· 626fad5 fix(network): 及时同步 Android 系统代理并在备用地址连接失败后重试原始域名（#363）\n· 5d449b2 fix(modules): 为内置站源云更新增加失败重试、重装复查和手动检查（#369）\n· 4b204cd fix(desktop): 设置窗口响应纯黑开关并突出主题色选中态（#384）\n· e6a8d2c fix(playback): 丢弃失效的预开结果并在切集未起播时刷新地址（#368）\n· f064493 fix(webdav): 保护同步中断时的云端文件并在桌面退出时等待同步（#372）\n· e7b3c48 perf: 优化 Android 起播与切集、剧库缓存和本地数据读写\n· 96041b0 fix(search): 保留详情标签，区分标点并补查同站源分类缓存（#362）\n· ddadf1c fix(desktop): 恢复浏览页键盘滚动并避免鼠标误触追剧（#373）\n· 046a98b docs(changelog): 合并 2.0.7 已验证的 UI 更新说明\n· 84d86e0 fix(explore): 隔离分类预加载请求并保留推荐页加载\n· 9840142 fix(ui): 分类顶栏高亮与居中滚动同步跟随页面滑动\n· c5d8c15 feat(ui): 补齐手机和平板模式下二级页面的打开与返回动画\n· 219c320 fix(pad): 统一下载页头与模块页样式，下载和合并任务宽窗双列显示\n· 2a016f5 feat(pad): 设置页宽窗双列、窄窗单列\n· 8d30b6e feat(pad): 设置页采用单栏并保留导航，模块卡片自适应分列\n· 84e6a80 feat(ui): 补齐页面动效，优化列表增删补位与 TV 焦点接续\n· de5e7f9 feat(ui): 统一各端导航与播放器动效，适配 Windows 系统动画设置\n· 1bce068 fix(ui): 统一各端控件、播放器和焦点框的超椭圆圆角\n· 92a10e4 fix(ui): 切换界面模式时重载应用界面并返回首页\n· 28bfd57 fix(pad): 统一详情页分季与选集样式，剧集资料布局与桌面版对齐…",
+      "downloadURL": "https://github.com/Xanerix/guoapp/releases/download/app-pre-release/guoapp-2.0.7%2B119-pre.20261228.9160519-ios-unsigned.ipa",
+      "size": 56021949,
       "versions": [
         {
           "version": "2.0.7",
           "date": "2026-12-02T17:48:08Z",
-          "localizedDescription": "相对正式版 app-v2.0.6-118 的近期提交：\n· 96041b0 fix(search): 保留详情标签，区分标点并补查同站源分类缓存（#362）\n· ddadf1c fix(desktop): 恢复浏览页键盘滚动并避免鼠标误触追剧（#373）\n· 046a98b docs(changelog): 合并 2.0.7 已验证的 UI 更新说明\n· 84d86e0 fix(explore): 隔离分类预加载请求并保留推荐页加载\n· 9840142 fix(ui): 分类顶栏高亮与居中滚动同步跟随页面滑动\n· c5d8c15 feat(ui): 补齐手机和平板模式下二级页面的打开与返回动画\n· 219c320 fix(pad): 统一下载页头与模块页样式，下载和合并任务宽窗双列显示\n· 2a016f5 feat(pad): 设置页宽窗双列、窄窗单列\n· 8d30b6e feat(pad): 设置页采用单栏并保留导航，模块卡片自适应分列\n· 84e6a80 feat(ui): 补齐页面动效，优化列表增删补位与 TV 焦点接续\n· de5e7f9 feat(ui): 统一各端导航与播放器动效，适配 Windows 系统动画设置\n· 1bce068 fix(ui): 统一各端控件、播放器和焦点框的超椭圆圆角\n· 92a10e4 fix(ui): 切换界面模式时重载应用界面并返回首页\n· 28bfd57 fix(pad): 统一详情页分季与选集样式，剧集资料布局与桌面版对齐\n· 17c25c2 fix(pad): 调整侧栏比例与标题对齐，放大发现页横幅按钮\n· e64ac2f feat(pad): 优化平板导航与海报布局，调整手机和平板详情页选集分页\n· 164f4c6 fix(desktop): 侧栏行高随可用高度收紧，避免最小窗口下下载图标被裁切\n· 39cf578 fix(desktop): 窗口宽度低于 1080 时侧栏自动收起\n· 25c7a61 fix(windows): 补上 960×640 最小窗口限制，宽屏调窗时临时放宽\n· 3e6d3ab fix(tv): 发现页改用紧凑续看条并统一为 6 列海报网格\n· 765adc5 fix(desktop): 禁止桌面版 UI 使用焦点，移除焦点导航与焦点边框\n· 6e9a851 feat(moduletool): 新增搜索、详情与播放试读命令，持久化数据目录并支持请求抓包\n· 0adafa9 feat(ui): 为详情页到播放页添加影院纵深转场、分层入场及选集栏推拉动效\n· d9a9071 feat(ui): 为首页与详情页添加海报共享元素飞行、交错入场及无缝封面保底\n· 6fea572 feat(ui): 为侧栏与设置弹窗添加弹性指示条、交错入场及菜单开关动效…",
-          "downloadURL": "https://github.com/Xanerix/guoapp/releases/download/app-pre-release/guoapp-2.0.7%2B119-pre.20261227.96041b0-ios-unsigned.ipa",
-          "size": 55905647,
+          "localizedDescription": "相对正式版 app-v2.0.6-118 的近期提交：\n· 9160519 feat(android): 在外观设置中支持调整界面缩放（#375）\n· dd63e40 fix(android): 改善车机列表拖动和平板播放手势，增加持续刷新选项（#376）\n· e84329d feat(hls): 支持站源模块声明 PNG 包装的清单与分片处理规则（#366、#378）\n· 750ca62 fix(i18n): 统一各平台界面与弹幕字体并补全英文翻译（#358）\n· 626fad5 fix(network): 及时同步 Android 系统代理并在备用地址连接失败后重试原始域名（#363）\n· 5d449b2 fix(modules): 为内置站源云更新增加失败重试、重装复查和手动检查（#369）\n· 4b204cd fix(desktop): 设置窗口响应纯黑开关并突出主题色选中态（#384）\n· e6a8d2c fix(playback): 丢弃失效的预开结果并在切集未起播时刷新地址（#368）\n· f064493 fix(webdav): 保护同步中断时的云端文件并在桌面退出时等待同步（#372）\n· e7b3c48 perf: 优化 Android 起播与切集、剧库缓存和本地数据读写\n· 96041b0 fix(search): 保留详情标签，区分标点并补查同站源分类缓存（#362）\n· ddadf1c fix(desktop): 恢复浏览页键盘滚动并避免鼠标误触追剧（#373）\n· 046a98b docs(changelog): 合并 2.0.7 已验证的 UI 更新说明\n· 84d86e0 fix(explore): 隔离分类预加载请求并保留推荐页加载\n· 9840142 fix(ui): 分类顶栏高亮与居中滚动同步跟随页面滑动\n· c5d8c15 feat(ui): 补齐手机和平板模式下二级页面的打开与返回动画\n· 219c320 fix(pad): 统一下载页头与模块页样式，下载和合并任务宽窗双列显示\n· 2a016f5 feat(pad): 设置页宽窗双列、窄窗单列\n· 8d30b6e feat(pad): 设置页采用单栏并保留导航，模块卡片自适应分列\n· 84e6a80 feat(ui): 补齐页面动效，优化列表增删补位与 TV 焦点接续\n· de5e7f9 feat(ui): 统一各端导航与播放器动效，适配 Windows 系统动画设置\n· 1bce068 fix(ui): 统一各端控件、播放器和焦点框的超椭圆圆角\n· 92a10e4 fix(ui): 切换界面模式时重载应用界面并返回首页\n· 28bfd57 fix(pad): 统一详情页分季与选集样式，剧集资料布局与桌面版对齐…",
+          "downloadURL": "https://github.com/Xanerix/guoapp/releases/download/app-pre-release/guoapp-2.0.7%2B119-pre.20261228.9160519-ios-unsigned.ipa",
+          "size": 56021949,
           "buildVersion": "119",
           "buildNumber": "119",
           "minOSVersion": "15.5",
-          "sha256": "49f6c0a6402f6c3edaa1e84ddd44ce44230abf7bf1cf1777446a7f96ed136959"
+          "sha256": "f4e4248f60fa5e0bcb53ec0312b1238b936e176a4afa613de33a2a6434653761"
         },
         {
           "version": "2.0.6",

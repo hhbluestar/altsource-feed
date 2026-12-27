@@ -13,6 +13,7 @@
  "https://github.com/Sle2p/AniCh/releases/download/1.5.32/anich-ios-no_sign-1.5.32.ipa": "8b53edf9e817a23e4c0007747b5a348b93ad2629cf54080e91150b4178c95efb",
  "https://github.com/Xanerix/guoapp/releases/download/app-pre-release/guoapp-2.0.7%2B119-pre.20261226.ddadf1c-ios-unsigned.ipa": "547ec6ff70d0e02e71817339195cbfe74dd8e649910d5c5975f0aa0fb490cf4d",
  "https://github.com/Xanerix/guoapp/releases/download/app-pre-release/guoapp-2.0.7%2B119-pre.20261227.96041b0-ios-unsigned.ipa": "49f6c0a6402f6c3edaa1e84ddd44ce44230abf7bf1cf1777446a7f96ed136959",
+ "https://github.com/Xanerix/guoapp/releases/download/app-pre-release/guoapp-2.0.7%2B119-pre.20261228.9160519-ios-unsigned.ipa": "f4e4248f60fa5e0bcb53ec0312b1238b936e176a4afa613de33a2a6434653761",
  "https://github.com/Xanerix/guoapp/releases/download/app-pre-release/guoapp-2.0.7+119-pre.20261226.ddadf1c-ios-unsigned.ipa": "39ead05821dda5e60c820919eadac0f396edfd4bbf81f764f1d4a12bca889207",
  "https://github.com/Xanerix/guoapp/releases/download/app-v2.0.5-117/guoapp-2.0.5+117-ios-unsigned.ipa": "39ead05821dda5e60c820919eadac0f396edfd4bbf81f764f1d4a12bca889207",
  "https://github.com/Xanerix/guoapp/releases/download/app-v2.0.6-118/guoapp-2.0.6%2B118-ios-unsigned.ipa": "01847b326afe3a51fc07436e7db231076c40de4f85cc594081e752a7e9ddf08b",
@@ -38,6 +39,7 @@
  "https://github.com/kolbicz/WQFiles/releases/download/v0.9.91/WQFiles.ipa": "10d678ca6abefae0c0b6591a73ea2c2e4e179846b62710c03edd136a5ae90759",
  "https://github.com/kolbicz/WQFiles/releases/download/v0.9.92/WQFiles.ipa": "f56f04d6a9b323842715ba13f2ce81736861d8ec843c017c04d4117d8aed59ca",
  "https://github.com/kolbicz/WQFiles/releases/download/v0.9.93/WQFiles.ipa": "7df95e65ebc7ce622a78abff561f760453ddf7dfc3d18d497c3dba3a1f329e32",
+ "https://github.com/kolbicz/WQFiles/releases/download/v0.9.94/WQFiles.ipa": "b3c331800829c81fc09d4e453878c91ff2ed198006dc55b06fa91b532cb87d37",
  "https://github.com/mengangs/ipadn/releases/download/v2.3.3/iPadn-2.3.3-unsigned.ipa": "edcc810ae3360bab13744c53496c5f7cb7a4f5f3283f9d0c33736533cdc56f74",
  "https://github.com/mengangs/ipadn/releases/download/v2.3.4/iPadn-2.3.4-unsigned.ipa": "9e03156799f0f8f7b69d2c3927d93f5cca4f87feab5786008cdf7a60602688e6",
  "https://github.com/mengangs/ipadn/releases/download/v2.3.5/iPadn-2.3.5-unsigned.ipa": "87fbae3a85be6a9dfea945e6697a19de87c18cb73f04aa2bad358986bdb9d7a3",
@@ -51,5 +53,6 @@
  "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.18.2/HentaiPark-0.18.2-100-ios-arm64-unsigned.ipa": "caac04fc3da7a7b928bf6a3a898dc2c6a785478c924ac845e3a2f8e742c9ec97",
  "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.18.3/HentaiPark-0.18.3-101-ios-arm64-unsigned.ipa": "a56345a402133fa74f5990197183d518505854aca8af9edd8b9a12097a419379",
  "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.18.4/HentaiPark-0.18.4-102-ios-arm64-unsigned.ipa": "3fed10aab9678bf5101fd6c3b6fa8a4a5d0243814d7b98ad27a5c0f453464cb4",
- "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.18.5/HentaiPark-0.18.5-103-ios-arm64-unsigned.ipa": "12225165e73828e672ff32b27bf5ab323475dd8d4181fe3b6898144a8b373925"
+ "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.18.5/HentaiPark-0.18.5-103-ios-arm64-unsigned.ipa": "12225165e73828e672ff32b27bf5ab323475dd8d4181fe3b6898144a8b373925",
+ "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.18.6/HentaiPark-0.18.6-104-ios-arm64-unsigned.ipa": "3ee1e81c51d3fad6c36bf99319fbea797e462be6c07250e94167f8e4b276f953"
 }
