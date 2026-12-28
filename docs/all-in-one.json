@@ -398,13 +398,35 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "1.0.35",
-      "buildVersion": "1.0.35",
-      "versionDate": "2026-12-26T16:57:53Z",
-      "versionDescription": "更新亮点\n· 彻底修复 Android TV 与 Android 平板播放 4K 原画卡顿掉帧：Android 端硬解切换为零拷贝直出（hwdec=mediacodec,mediacodec-copy）并启用轻量化渲染参数（bilinear + framedrop=vo），告别每帧拷贝回内存的瓶颈，保留画面比例与字幕显示，遇到不支持编码自动无感回退。\n· 修复 Android 端多路下载加速偶发退化为 1 路的问题：优化本地代理在 Android 起播二次定位时的旧会话缓冲回收机制，避免旧会话占满缓冲饿死新播放流；高内存 Android 平板与手机放宽至 64 MB 代理缓冲（低内存电视维持 32 MB 防 OOM 护栏），右上角徽章清晰区分「已缓冲」与实时多路下载状态。\n\n完整变更对比：https://github.com/kbykb/CupO-X/compare/v1.0.34...v1.0.35",
-      "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.35/CupO-X-v1.0.35-ios-unsigned.ipa",
-      "size": 17035161,
+      "version": "1.0.37",
+      "buildVersion": "1.0.37",
+      "versionDate": "2026-12-28T08:01:49Z",
+      "versionDescription": "更新亮点\n· 修复 iOS 自签版 DLNA 投屏无法自动发现设备：当系统限制局域网组播（如未申请苹果特批组播权限的自签 iOS 包）时，自动无缝回退为标准 UPnP 1.1 局域网单播扫描，直接发现同 Wi-Fi 下的电视与投影仪。\n· 大幅提升手动输入 IP 投屏成功率：输入投影仪或电视 IP 时优先直接向 :1900 发送单播 UPnP 问询获取真实随机端口与描述路径，并补全常见国内投屏端口兜底。\n· 优化投屏弹窗提示：清晰展示连接状态，并明确提示电视/投影仅需开启自带投屏或乐播/当贝等 DLNA 服务即可接收，无需安装 CupO-X。\n\n完整变更对比：https://github.com/kbykb/CupO-X/compare/v1.0.36...v1.0.37",
+      "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.37/CupO-X-v1.0.37-ios-unsigned.ipa",
+      "size": 17045685,
       "versions": [
+        {
+          "version": "1.0.37",
+          "date": "2026-12-28T08:01:49Z",
+          "localizedDescription": "更新亮点\n· 修复 iOS 自签版 DLNA 投屏无法自动发现设备：当系统限制局域网组播（如未申请苹果特批组播权限的自签 iOS 包）时，自动无缝回退为标准 UPnP 1.1 局域网单播扫描，直接发现同 Wi-Fi 下的电视与投影仪。\n· 大幅提升手动输入 IP 投屏成功率：输入投影仪或电视 IP 时优先直接向 :1900 发送单播 UPnP 问询获取真实随机端口与描述路径，并补全常见国内投屏端口兜底。\n· 优化投屏弹窗提示：清晰展示连接状态，并明确提示电视/投影仅需开启自带投屏或乐播/当贝等 DLNA 服务即可接收，无需安装 CupO-X。\n\n完整变更对比：https://github.com/kbykb/CupO-X/compare/v1.0.36...v1.0.37",
+          "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.37/CupO-X-v1.0.37-ios-unsigned.ipa",
+          "size": 17045685,
+          "buildVersion": "1.0.37",
+          "buildNumber": "1.0.37",
+          "minOSVersion": "15.0",
+          "sha256": "d8978683021b6b57e2f2851bbd3ac42f6ceef82e4c50ae5c0dbc06bdb1be80ac"
+        },
+        {
+          "version": "1.0.36",
+          "date": "2026-12-28T05:52:08Z",
+          "localizedDescription": "更新亮点\n· Android 新增「视频渲染模式」设置（解决部分投影仪 / 电视有声音字幕但黑屏）：设置页支持在默认 GPU 渲染 (vo=gpu) 与 硬件直出 (vo=mediacodec_embed) 间一键切换；遇部分投影仪或电视 OpenGL ES 驱动黑屏时切至硬件直出，即可绕开 GL 渲染通道并保留字幕与播控界面。\n· 软解渲染真正生效：Android 端在 GPU 渲染下关闭硬件解码时同步启用 gpu-dumb-mode=yes，跳过复杂着色器管线提供真实软解兜底。\n· 本地崩溃诊断黑匣子增强：记录播放首帧渲染快照（vo / hwdec / 视频参数）及 mpv 渲染层脱敏告警，方便快速定位跨设备播放兼容问题。\n\n完整变更对比：https://github.com/kbykb/CupO-X/compare/v1.0.35...v1.0.36",
+          "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.36/CupO-X-v1.0.36-ios-unsigned.ipa",
+          "size": 17039623,
+          "buildVersion": "1.0.36",
+          "buildNumber": "1.0.36",
+          "minOSVersion": "15.0",
+          "sha256": "8d13675d120b98190b661ad58cd8b82be0d2bb2e8c6332dbc1082109ce6d8085"
+        },
         {
           "version": "1.0.35",
           "date": "2026-12-26T16:57:53Z",
@@ -415,28 +437,6 @@
           "buildNumber": "1.0.35",
           "minOSVersion": "15.0",
           "sha256": "0545c84bbeadedb93936f0ddd3ebccb41ded431961aa4227a2348eeaaa389c47"
-        },
-        {
-          "version": "1.0.34",
-          "date": "2026-12-24T11:05:18Z",
-          "localizedDescription": "更新亮点\n· 彻底修复直播页面退出死循环：固定 CupoShell 导航页面状态，防止手机横竖屏切换跨越 840dp 断点时重建 LivePage 进而再次触发自动进入直播。\n· 彻底修复播放页无法返回与自锁：顶部返回按钮直接退出播放页、不再被控制栏焦点拦截；移动端系统返回手势与 iOS 侧滑返回恢复畅通，并补齐直播遥控器 goBack 键路由。\n· 优化横竖屏方向管理：手机退出播放器后自动恢复竖屏、不再卡死横屏，同时新增手机端横竖屏切换按钮，并排除平板与非标 Android TV 盒子以避免误触发强制转屏。\n\n完整变更对比：https://github.com/kbykb/CupO-X/compare/v1.0.33...v1.0.34",
-          "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.34/CupO-X-v1.0.34-ios-unsigned.ipa",
-          "size": 17035032,
-          "buildVersion": "1.0.34",
-          "buildNumber": "1.0.34",
-          "minOSVersion": "15.0",
-          "sha256": "8a6a9909aa9e8e48900aa924975cc6e6b1baecf300ba35a13abbbc1ec781d66b"
-        },
-        {
-          "version": "1.0.33",
-          "date": "2026-12-24T08:13:35Z",
-          "localizedDescription": "更新亮点\n· 新增纯 Dart 零依赖 DLNA 投屏（手机 / 平板 / 桌面均可用）：自动局域网 SSDP 发现智能电视与电视盒子（兼容酒店/民宿电视，支持手动输入 IP 兜底）；播放页遥控模式支持播放/暂停、进度拖动、音量调节、选集、切换画质/转码流，以及无缝切回本机续播。\n· 智能直连 / 局域网中转双模式与清晰状态提示：普通公网直链由电视独立拉流（页面绿标提示可放心锁屏或退出）；网盘及防盗链片源自动按需开启临时局域网中转端口（页面琥珀标明确提示需保持本页在前台并防息屏，停投即关端口、零 Cookie 泄露）。\n· TV 遥控器全功能 D-Pad 播控导航（修复 #10）：点播模式下遥控器按方向键 / 菜单键即可流畅进入底部播控栏操作「下一集、选集、换源、画质、音轨/字幕、倍速、画面比例、片头片尾」等全部功能，支持频道上下键直接切集、返回键先收起控制栏再退出，并保留左右长按加速快进。\n\n完整变更对比：https://github.com/kbykb/CupO-X/compare/v1.0.32...v1.0.33",
-          "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.33/CupO-X-v1.0.33-ios-unsigned.ipa",
-          "size": 17032975,
-          "buildVersion": "1.0.33",
-          "buildNumber": "1.0.33",
-          "minOSVersion": "15.0",
-          "sha256": "e370fe5d544be7726f251b151bd2de4413a4e747fa6930e28549cb3bac8cd1c1"
         }
       ]
     },
@@ -611,13 +611,24 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "0.1.2",
-      "buildVersion": "0.1.2",
-      "versionDate": "2026-12-23T02:31:24Z",
-      "versionDescription": "本次更新修复了登录后选集或连续播放时仍提示导入登录信息的问题。\n播放与账号\n· 从游客状态登录后，选集、接播、历史续播和预加载会使用已登录账号。指定账号的队列保留原有归属。\n· 单次 HTTP 403 只提示本次访问受限。登录失效时，账号页和侧栏会及时更新状态，提供重新登录入口。\n· 重新登录原账号后，可继续播放被打断的章节，保留队列和进度。手动暂停或清空队列后不会自动播放。\n安装与校验\n\n适用于 iOS 15.0 及以上版本。请下载 XMGO.ipa。安装包由本机 Xcode 构建，未签名，安装前需自行签名。\n\n本地静态分析通过，265 项自动化测试全部通过。账号相关测试使用模拟数据，未进行真实账号的真机验证。\n\nXMGO.ipa.sha256 可用于核对下载文件。IPA 的 SHA-256 为\n\nfb106a46e8a3a6df11751d9110149209deb19d900c39df81e3fec7e2cb2233ae",
-      "downloadURL": "https://github.com/juzinailao/XMGO/releases/download/v0.1.2/XMGO.ipa",
-      "size": 29114638,
+      "version": "0.1.3",
+      "buildVersion": "0.1.3",
+      "versionDate": "2026-12-28T05:56:50Z",
+      "versionDescription": "本次更新\n· 修复部分账号凭据异常导致应用无法启动的问题。保留原账号和收听记录，核对原设备后可用短信恢复登录。同一账号使用不同设备登录时，会先询问是否单独添加。\n· 减少登录失败时记录的网络信息，导出旧日志时过滤敏感字段。请勿直接分享旧版原始日志。\n· 恢复备份前检查下载设置，修复已保存的异常选项。加载失败时可重试，导出前会说明备份范围。\n· iOS 更换应用目录后，重新关联能确认归属的已下载音频。切到后台时及时保存下载偏好。\n· 减少收听历史较多时保存播放进度造成的界面停顿。\n· 修复横屏搜索时键盘遮挡分类的问题，统一分类筛选、登录方式和 iPad 导航的选中样式。\n安装与校验\n\n支持 iOS 15.0 及以上。下载附件 XMGO.ipa 后，请使用自己的签名安装。覆盖安装前建议先导出备份，并沿用原来的应用标识和签名配置。备份不含登录凭据和音频文件。\n\n在 macOS 上，可将 IPA 和 XMGO.ipa.sha256 放在同一目录，运行 shasum -a 256 -c XMGO.ipa.sha256 核对文件。\n\nSHA-256\n\nd252754e447c7c52eed57c923ab8d65c59f5f05176fb5a5c0339313c64b1a4f1",
+      "downloadURL": "https://github.com/juzinailao/XMGO/releases/download/v0.1.3/XMGO.ipa",
+      "size": 29118138,
       "versions": [
+        {
+          "version": "0.1.3",
+          "date": "2026-12-28T05:56:50Z",
+          "localizedDescription": "本次更新\n· 修复部分账号凭据异常导致应用无法启动的问题。保留原账号和收听记录，核对原设备后可用短信恢复登录。同一账号使用不同设备登录时，会先询问是否单独添加。\n· 减少登录失败时记录的网络信息，导出旧日志时过滤敏感字段。请勿直接分享旧版原始日志。\n· 恢复备份前检查下载设置，修复已保存的异常选项。加载失败时可重试，导出前会说明备份范围。\n· iOS 更换应用目录后，重新关联能确认归属的已下载音频。切到后台时及时保存下载偏好。\n· 减少收听历史较多时保存播放进度造成的界面停顿。\n· 修复横屏搜索时键盘遮挡分类的问题，统一分类筛选、登录方式和 iPad 导航的选中样式。\n安装与校验\n\n支持 iOS 15.0 及以上。下载附件 XMGO.ipa 后，请使用自己的签名安装。覆盖安装前建议先导出备份，并沿用原来的应用标识和签名配置。备份不含登录凭据和音频文件。\n\n在 macOS 上，可将 IPA 和 XMGO.ipa.sha256 放在同一目录，运行 shasum -a 256 -c XMGO.ipa.sha256 核对文件。\n\nSHA-256\n\nd252754e447c7c52eed57c923ab8d65c59f5f05176fb5a5c0339313c64b1a4f1",
+          "downloadURL": "https://github.com/juzinailao/XMGO/releases/download/v0.1.3/XMGO.ipa",
+          "size": 29118138,
+          "buildVersion": "0.1.3",
+          "buildNumber": "0.1.3",
+          "minOSVersion": "15.0",
+          "sha256": "d252754e447c7c52eed57c923ab8d65c59f5f05176fb5a5c0339313c64b1a4f1"
+        },
         {
           "version": "0.1.2",
           "date": "2026-12-23T02:31:24Z",
@@ -639,17 +650,6 @@
           "buildNumber": "0.1.1",
           "minOSVersion": "15.0",
           "sha256": "aa4b050ac3c5c793ccc547334122749037da492b096a01ffb39e1ab7e813ccea"
-        },
-        {
-          "version": "0.1.0",
-          "date": "2026-12-08T01:51:22Z",
-          "localizedDescription": "XMGO 0.1.0（Build 7）\n\nXMGO 是一个独立的 iOS 音频客户端，基于 XMPlus 开源源码。提供内容发现、搜索、书架、收听历史和离线下载。\n· iOS 26 支持原生 Liquid Glass，较早系统使用兼容材质。支持亮色、暗色及跟随系统。\n· 底部导航保留首页、搜索和书架。点击首页头像可打开个人侧栏，页面随横向拖动联动。\n· 统一榜单、分类、播放器、下载、偏好设置和弹层的视觉样式。\n下载与安装\n\n下载 XMGO.ipa。此为 arm64 真机版，最低支持 iOS 15.0。IPA 未包含开发者签名，安装时请使用支持 IPA 自签的工具及你自己的签名。XMGO.ipa.sha256 用于核对下载完整性。\n\n源码采用 AGPL-3.0-or-later，第三方内容保留各自的许可。应用内可通过「关于 → 开源许可证」查看署名。",
-          "downloadURL": "https://github.com/juzinailao/XMGO/releases/download/v0.1.0/XMGO.ipa",
-          "size": 27988910,
-          "buildVersion": "0.1.0",
-          "buildNumber": "0.1.0",
-          "minOSVersion": "15.0",
-          "sha256": "90bcd74a72e872da6ea5664f6970927c796bf65a9d8ccb7e6e926e0d2eb5fbde"
         }
       ]
     },
@@ -768,13 +768,24 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "2.5.1",
-      "buildVersion": "2.5.1",
-      "versionDate": "2026-12-21T12:39:03Z",
-      "versionDescription": "· 为低功耗设备新增仅锐化超分辨率支持 (@StevenKxy)\n· 新增超分辨率着色器缓存支持 (@Predidit)\n· 改善 webdav 兼容性 (#2952) (@billet-doux-j)\n· 修复部分 Linux 设备上视频解析器可能导致主线程冻结的问题 (#2964) (@lhfchym)\n· 优化 macOS/iOS 播放器性能 (@tanyaoting)",
-      "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.5.1/Kazumi_ios_2.5.1_no_sign.ipa",
-      "size": 31561544,
+      "version": "2.5.2",
+      "buildVersion": "2.5.2",
+      "versionDate": "2026-12-28T12:51:57Z",
+      "versionDescription": "· 重新设计搜索、下载、规则管理、同步设置与配色方案页面\n· 我的页面新增近 7 天观看统计\n· 修复部分视频源下载后无法播放或没有声音的问题 (#2981)\n· 修复部分 Linux 设备上视频解析超时的问题 (#2977)\n· 修复收起软键盘后再次点击搜索框无法唤起键盘的问题\n· 修复时间表切换季度后未回到顶部的问题",
+      "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.5.2/Kazumi_ios_2.5.2_no_sign.ipa",
+      "size": 31508308,
       "versions": [
+        {
+          "version": "2.5.2",
+          "date": "2026-12-28T12:51:57Z",
+          "localizedDescription": "· 重新设计搜索、下载、规则管理、同步设置与配色方案页面\n· 我的页面新增近 7 天观看统计\n· 修复部分视频源下载后无法播放或没有声音的问题 (#2981)\n· 修复部分 Linux 设备上视频解析超时的问题 (#2977)\n· 修复收起软键盘后再次点击搜索框无法唤起键盘的问题\n· 修复时间表切换季度后未回到顶部的问题",
+          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.5.2/Kazumi_ios_2.5.2_no_sign.ipa",
+          "size": 31508308,
+          "buildVersion": "2.5.2",
+          "buildNumber": "2.5.2",
+          "minOSVersion": "15.0",
+          "sha256": "9ea62906e23bfdacae093a67bb3b28b6faf5245a04c5df97fb56a834e9c9d9b6"
+        },
         {
           "version": "2.5.1",
           "date": "2026-12-21T12:39:03Z",
@@ -796,17 +807,6 @@
           "buildNumber": "2.5.0",
           "minOSVersion": "15.0",
           "sha256": "4bd9e1d9fb8c02c8c79d823469b0be10d77764cb3da47a9e1e668c61d3324255"
-        },
-        {
-          "version": "2.4.9",
-          "date": "2026-12-07T13:44:44Z",
-          "localizedDescription": "· 新增 android 平台计算着色器支持以加速超分辨率计算\n· 优化视频解析器",
-          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.4.9/Kazumi_ios_2.4.9_no_sign.ipa",
-          "size": 30514267,
-          "buildVersion": "2.4.9",
-          "buildNumber": "2.4.9",
-          "minOSVersion": "15.0",
-          "sha256": "bd45d0354b263db649fb6845db7c3bbc18f2dc513a5f966c6ee5c7a0bb99053a"
         }
       ]
     },
