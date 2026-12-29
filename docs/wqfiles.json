@@ -24,13 +24,24 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "0.9.94",
-      "buildVersion": "0.9.94",
-      "versionDate": "2026-12-27T15:44:10Z",
-      "versionDescription": "> Requires: iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> hotd0g needs: no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install WQFiles-trollstore.tipa, not WQFiles.ipa. On iOS 18 and later it needs a FileProvider carrier, which WQ Files now sets up by itself. See Signing: hotd0g.\nWorse Query Files 0.9.94\n\nYour photo, music and ringtone folders are better protected. You can delete photos and videos through the Photos library, so no thumbnail stays behind. Videos open without controls over them, and hotd0g Local Setup is now a simple check.\nNew\n· Delete from Photos (#149): when you delete photos or videos in DCIM, you can now choose Delete from Photos. It deletes them through the Photos library, so no thumbnail stays behind.\n· iOS asks for access to your photos the first time and confirms each delete.\n· The item moves to Recently Deleted in the Photos app, and iOS removes its file about 30 days later.…",
-      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.94/WQFiles.ipa",
-      "size": 4429123,
+      "version": "0.9.95",
+      "buildVersion": "0.9.95",
+      "versionDate": "2026-12-28T20:18:21Z",
+      "versionDescription": "> Requires: iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> hotd0g needs: no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install WQFiles-trollstore.tipa, not WQFiles.ipa. On iOS 18 and later it needs a FileProvider carrier, which WQ Files now sets up by itself. See Signing: hotd0g.\nWorse Query Files 0.9.95\n\nFavorites keep working when an app gets a new folder, the Cache Cleaner can leave out small apps, and WQ Files can open items that their own permissions lock.\nNew\n· Minimum Size in the Cache Cleaner (#155): Select → Minimum Size hides apps with less than 1, 10, 50, 100 or 500 MB to clean. Hidden apps are never cleaned from this screen. Crash Logs and folders you added yourself stay in the list. It is off by default, and shortcuts don't use it.\nImproved…",
+      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.95/WQFiles.ipa",
+      "size": 4448155,
       "versions": [
+        {
+          "version": "0.9.95",
+          "date": "2026-12-28T20:18:21Z",
+          "localizedDescription": "> Requires: iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> hotd0g needs: no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install WQFiles-trollstore.tipa, not WQFiles.ipa. On iOS 18 and later it needs a FileProvider carrier, which WQ Files now sets up by itself. See Signing: hotd0g.\nWorse Query Files 0.9.95\n\nFavorites keep working when an app gets a new folder, the Cache Cleaner can leave out small apps, and WQ Files can open items that their own permissions lock.\nNew\n· Minimum Size in the Cache Cleaner (#155): Select → Minimum Size hides apps with less than 1, 10, 50, 100 or 500 MB to clean. Hidden apps are never cleaned from this screen. Crash Logs and folders you added yourself stay in the list. It is off by default, and shortcuts don't use it.\nImproved…",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.95/WQFiles.ipa",
+          "size": 4448155,
+          "buildVersion": "0.9.95",
+          "buildNumber": "0.9.95",
+          "minOSVersion": "15.0",
+          "sha256": "c177e098789f6c333f48a929fab64077e063db19c89006408602aeeef2a2d509"
+        },
         {
           "version": "0.9.94",
           "date": "2026-12-27T15:44:10Z",
@@ -52,17 +63,6 @@
           "buildNumber": "0.9.93",
           "minOSVersion": "15.0",
           "sha256": "7df95e65ebc7ce622a78abff561f760453ddf7dfc3d18d497c3dba3a1f329e32"
-        },
-        {
-          "version": "0.9.92",
-          "date": "2026-12-24T13:22:11Z",
-          "localizedDescription": "> Requires: iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> hotd0g needs: no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install WQFiles-trollstore.tipa, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See Signing: hotd0g.\nWorse Query Files 0.9.92\n\nPictures and videos open in full screen, and you can zoom into pictures. Files and whole folders can go to the Files app without a ZIP. When you move a file with a very long name, Cancel stays within reach. The Apps list no longer flickers during a scan.\nNew\n· Zoom for pictures (#140): pinch or double-tap to zoom in, and drag to move around.\n· Save to Files… (#143): hands files and folders to the Files app as they are, without a ZIP. Choose a folder on the device, in iCloud Drive or on a connected drive.\n· It's in the touch and hold menu, also in search results. To save several items at once, tap Select and then the Share button.…",
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.92/WQFiles.ipa",
-          "size": 4390961,
-          "buildVersion": "0.9.92",
-          "buildNumber": "0.9.92",
-          "minOSVersion": "15.0",
-          "sha256": "f56f04d6a9b323842715ba13f2ce81736861d8ec843c017c04d4117d8aed59ca"
         }
       ]
     }

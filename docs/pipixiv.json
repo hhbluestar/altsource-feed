@@ -24,13 +24,24 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "2.9.2",
-      "buildVersion": "2.9.2",
-      "versionDate": "2026-12-20T07:38:24Z",
-      "versionDescription": "✨ 新功能\n· 📊 个人浏览统计。 在「我的」页新增浏览统计，按近 7 天、当月、全部展示浏览概览、趋势曲线及常看画师和标签。\n· 🖼️ 漫画详情页原图翻译开关。 新增「详情页使用原图翻译」选项，关闭时跟随浏览画质设置。\n· 🖥️ 宽屏与多栏布局适配。 优化平板和桌面端各主要页面的宽屏布局、双栏选中高亮与表单滚动条。\n🐛 问题修复与体验优化\n· 修复 Android 端 Toast 退出时触摸或滚动页面可能崩溃的问题。\n· 修复深层页面导航后后台切回或重建时可能触发 TransactionTooLargeException 崩溃的问题。\n· 修复 Linux 桌面端打开文件选择器时可能崩溃的问题。\n· 统一补齐 Material 3 Expressive 组件按压形变与加载指示器样式，优化桌面端缺少系统 WebView 时的登录提示。\n🔧 依赖与构建\n· 升级 MMKV 2.5.0、mmkv-kotlin 1.6.0、Ktor 3.6.3、Nucleus 3.0.9 等多项依赖。\n📥 下载\n\n| 平台 | 下载 |\n| --- | --- |\n| Android Default | PiPixiv-v2.9.2-android-default.apk |\n| Android FOSS | PiPixiv-v2.9.2-android-foss.apk |\n| iOS | PiPixiv-v2.9.2-ios.ipa |\n| Windows x86_64 | PiPixiv-v2.9.2-windows-x86_64.msi |\n| macOS Apple Silicon | PiPixiv-v2.9.2-macos-arm64.dmg |\n| Linux x86_64 AppImage | PiPixiv-v2.9.2-x86_64.AppImage |\n| Linux x86_64 deb | PiPixiv-v2.9.2-linux-x86_64.deb |\n\n> iOS IPA 安装前需自行签名，可使用 SideStore、LiveContainer、AltStore 或 Sideloadly；推荐添加软件源实现自动更新：官网动态源 / GitHub 静态源。\n> 桌面端最低系统：Windows 10、macOS 12、Ubuntu 22.04 / Debian 12 或同期发行版。…",
-      "downloadURL": "https://github.com/darriousliu/PiPixiv/releases/download/v2.9.2/PiPixiv-v2.9.2-ios.ipa",
-      "size": 24707986,
+      "version": "2.9.3",
+      "buildVersion": "2.9.3",
+      "versionDate": "2026-12-28T17:53:19Z",
+      "versionDescription": "✨ 新功能\n· ⬇️ 作品多选批量下载。 列表页支持多选批量下载，下载管理按作品分组展示，并新增并行下载数设置。 #197\n· 🖼️ 全屏预览翻页与画质切换。 新增多种翻页方式与桌面缩放交互，支持设置默认全屏画质及顶栏临时切换。\n· 🖥️ 宽屏作品详情三栏布局。 宽屏下支持可拖拽三栏布局，可在浏览设置中切换双栏或三栏。\n🐛 问题修复与体验优化\n· 修复 Cookie 登录粘贴多行或含空白 JSON 解析失败的问题，并支持多行输入。 #206\n· 修复桌面端启动时窗口未居中的问题。 #201\n· 修复 Linux 正式包打开文件选择器可能异常或崩溃的问题。\n· 修复单页下载项与小说追更卡片被大图缩略图撑高的问题。\n· 修复全屏预览画质切换占位、状态恢复降质及 macOS Shift + 滚轮误翻页，并优化漫画自动预译与顶栏排版。\n· 统一桌面端快捷键修饰键判断，精简浏览设置页布局。\n✅ Issue 处理情况\n\n| 状态 | Issue | 说明 |\n| --- | --- | --- |\n| ✅ 已修复 | #206 | 修复 Cookie 登录 JSON 空白解析失败并支持多行输入 |\n| ✅ 已修复 | #201 | 修复桌面端启动窗口未居中的问题 |\n| ✅ 已实现 | #197 | 作品列表支持多选批量下载，下载管理按作品分组 |\n🔧 依赖与构建\n· 升级 kotlinx-datetime 0.9.1、Nucleus 3.0.10、Okio 3.19.0、Ktorfit 2.7.6、BuildKonfig 0.25.0 等多项依赖，并更新官网依赖修复安全告警。\n📥 下载\n\n| 平台 | 下载 |\n| --- | --- |\n| Android Default | PiPixiv-v2.9.3-android-default.apk |\n| Android FOSS | PiPixiv-v2.9.3-android-foss.apk |\n| iOS | PiPixiv-v2.9.3-ios.ipa |\n| Windows x86_64 | PiPixiv-v2.9.3-windows-x86_64.msi |\n| macOS Apple Silicon | PiPixiv-v2.9.3-macos-arm64.dmg |\n| Linux x86_64 AppImage | PiPixiv-v2.9.3-x86_64.AppImage |\n| Linux x86_64 deb | PiPixiv-v2.9.3-linux-x86_64.deb |…",
+      "downloadURL": "https://github.com/darriousliu/PiPixiv/releases/download/v2.9.3/PiPixiv-v2.9.3-ios.ipa",
+      "size": 25208808,
       "versions": [
+        {
+          "version": "2.9.3",
+          "date": "2026-12-28T17:53:19Z",
+          "localizedDescription": "✨ 新功能\n· ⬇️ 作品多选批量下载。 列表页支持多选批量下载，下载管理按作品分组展示，并新增并行下载数设置。 #197\n· 🖼️ 全屏预览翻页与画质切换。 新增多种翻页方式与桌面缩放交互，支持设置默认全屏画质及顶栏临时切换。\n· 🖥️ 宽屏作品详情三栏布局。 宽屏下支持可拖拽三栏布局，可在浏览设置中切换双栏或三栏。\n🐛 问题修复与体验优化\n· 修复 Cookie 登录粘贴多行或含空白 JSON 解析失败的问题，并支持多行输入。 #206\n· 修复桌面端启动时窗口未居中的问题。 #201\n· 修复 Linux 正式包打开文件选择器可能异常或崩溃的问题。\n· 修复单页下载项与小说追更卡片被大图缩略图撑高的问题。\n· 修复全屏预览画质切换占位、状态恢复降质及 macOS Shift + 滚轮误翻页，并优化漫画自动预译与顶栏排版。\n· 统一桌面端快捷键修饰键判断，精简浏览设置页布局。\n✅ Issue 处理情况\n\n| 状态 | Issue | 说明 |\n| --- | --- | --- |\n| ✅ 已修复 | #206 | 修复 Cookie 登录 JSON 空白解析失败并支持多行输入 |\n| ✅ 已修复 | #201 | 修复桌面端启动窗口未居中的问题 |\n| ✅ 已实现 | #197 | 作品列表支持多选批量下载，下载管理按作品分组 |\n🔧 依赖与构建\n· 升级 kotlinx-datetime 0.9.1、Nucleus 3.0.10、Okio 3.19.0、Ktorfit 2.7.6、BuildKonfig 0.25.0 等多项依赖，并更新官网依赖修复安全告警。\n📥 下载\n\n| 平台 | 下载 |\n| --- | --- |\n| Android Default | PiPixiv-v2.9.3-android-default.apk |\n| Android FOSS | PiPixiv-v2.9.3-android-foss.apk |\n| iOS | PiPixiv-v2.9.3-ios.ipa |\n| Windows x86_64 | PiPixiv-v2.9.3-windows-x86_64.msi |\n| macOS Apple Silicon | PiPixiv-v2.9.3-macos-arm64.dmg |\n| Linux x86_64 AppImage | PiPixiv-v2.9.3-x86_64.AppImage |\n| Linux x86_64 deb | PiPixiv-v2.9.3-linux-x86_64.deb |…",
+          "downloadURL": "https://github.com/darriousliu/PiPixiv/releases/download/v2.9.3/PiPixiv-v2.9.3-ios.ipa",
+          "size": 25208808,
+          "buildVersion": "2.9.3",
+          "buildNumber": "2.9.3",
+          "minOSVersion": "18.0",
+          "sha256": "0b4c643c52e85ccfabed450527c35841ff0daf4eafe6a79cc020bc7b15f74b56"
+        },
         {
           "version": "2.9.2",
           "date": "2026-12-20T07:38:24Z",
@@ -52,17 +63,6 @@
           "buildNumber": "2.9.1",
           "minOSVersion": "18.0",
           "sha256": "e90bf42c844372c33b3e3e5a01dd465eef771cf7220ca3bb3662961edf35e625"
-        },
-        {
-          "version": "2.9.0",
-          "date": "2026-12-14T07:27:07Z",
-          "localizedDescription": "✨ 新功能\n· 💬 AI 漫画翻译。 支持本地 OCR + 在线翻译与在线识图两种模式，提供气泡叠加层、译文列表、长条漫切片、整部批量翻译与译图导出，并支持在设置中管理本地识别模型。\n· 📖 轻小说阅读器重构。 宽屏改为独占全屏，新增 5 套护眼主题、浮动工具栏、更多排版选项、双视图目录、下一话预载、翻译术语表及独立阅读设置页。\n· 🔌 AI 服务预设与局域网发现。 重构服务预设弹层，支持扫描局域网模型网关与本地服务空 API Key 选项。\n· 📊 翻译数据与 AI 用量统计。 新增本地译文缓存管理与本机 Token / 模型用量统计。\n· 🌐 ECH 优化与中国大陆默认启用。 中国大陆全新安装默认启用 ECH，账号登录与默认图片源纳入 ECH 连接。\n· 🔍 桌面端整体界面缩放。 支持 75%–200% 缩放调节与 Ctrl / Cmd + + / - / 0 快捷键。 #183\n· 📲 iOS 侧载软件源。 新增 SideStore / LiveContainer / AltStore 自动更新软件源及官网一键添加入口。\n🐛 问题修复与体验优化\n· 优化宽屏自适应双栏架构，修复双栏返回停顿与拖拽分隔条重绘问题。\n· 改进 AI 翻译拒答识别与错误态清理，小说拒答支持换模型重译，切换服务自动隔离旧密钥。\n· 精简设置项命名并统一危险操作样式；Token / Cookie 输入框改用安全密码样式。\n· 修复 Android 登录退场 WebView 崩溃，改进 Windows / Linux WebView 运行时检测与桌面端启动错误提示。\n· 修复搜索结果页滚动崩溃，离开搜索页前自动清除焦点并收起键盘。\n· 修复 Linux AppImage 兼容性与元数据校验，最低系统要求降至 Ubuntu 22.04 / Debian 12。\n✅ Issue 处理情况\n\n| 状态 | Issue | 说明 |\n| --- | --- | --- |\n| ✅ 已实现 | #183 | 桌面端支持 75%–200% 界面缩放与快捷键调节 |\n🔧 依赖与构建\n· 升级 Gradle 9.9.4、Coil 3.7.0、Nucleus 3.0.6（迁移至 Nucleus WebView）、Firebase BOM 35.3.0 等依赖，接入精简 ONNX Runtime。\n· Android 收敛为 arm64-v8a，启用原生库压缩与 13 语言裁剪；调试版增加 .debug 后缀。\n· Linux 构建基线调整为 Ubuntu 22.04，AppImage 命名为 PiPixiv-v2.9.0-x86_64.AppImage。\n📥 下载…",
-          "downloadURL": "https://github.com/darriousliu/PiPixiv/releases/download/v2.9.0/PiPixiv-v2.9.0-ios.ipa",
-          "size": 24165195,
-          "buildVersion": "2.9.0",
-          "buildNumber": "2.9.0",
-          "minOSVersion": "18.0",
-          "sha256": "3724062a6c04a9a238297c092dc979c9c4c76f8d93445af733c46cb011a95850"
         }
       ]
     }

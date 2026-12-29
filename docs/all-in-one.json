@@ -454,13 +454,24 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "0.9.94",
-      "buildVersion": "0.9.94",
-      "versionDate": "2026-12-27T15:44:10Z",
-      "versionDescription": "> Requires: iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> hotd0g needs: no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install WQFiles-trollstore.tipa, not WQFiles.ipa. On iOS 18 and later it needs a FileProvider carrier, which WQ Files now sets up by itself. See Signing: hotd0g.\nWorse Query Files 0.9.94\n\nYour photo, music and ringtone folders are better protected. You can delete photos and videos through the Photos library, so no thumbnail stays behind. Videos open without controls over them, and hotd0g Local Setup is now a simple check.\nNew\n· Delete from Photos (#149): when you delete photos or videos in DCIM, you can now choose Delete from Photos. It deletes them through the Photos library, so no thumbnail stays behind.\n· iOS asks for access to your photos the first time and confirms each delete.\n· The item moves to Recently Deleted in the Photos app, and iOS removes its file about 30 days later.…",
-      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.94/WQFiles.ipa",
-      "size": 4429123,
+      "version": "0.9.95",
+      "buildVersion": "0.9.95",
+      "versionDate": "2026-12-28T20:18:21Z",
+      "versionDescription": "> Requires: iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> hotd0g needs: no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install WQFiles-trollstore.tipa, not WQFiles.ipa. On iOS 18 and later it needs a FileProvider carrier, which WQ Files now sets up by itself. See Signing: hotd0g.\nWorse Query Files 0.9.95\n\nFavorites keep working when an app gets a new folder, the Cache Cleaner can leave out small apps, and WQ Files can open items that their own permissions lock.\nNew\n· Minimum Size in the Cache Cleaner (#155): Select → Minimum Size hides apps with less than 1, 10, 50, 100 or 500 MB to clean. Hidden apps are never cleaned from this screen. Crash Logs and folders you added yourself stay in the list. It is off by default, and shortcuts don't use it.\nImproved…",
+      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.95/WQFiles.ipa",
+      "size": 4448155,
       "versions": [
+        {
+          "version": "0.9.95",
+          "date": "2026-12-28T20:18:21Z",
+          "localizedDescription": "> Requires: iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> hotd0g needs: no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install WQFiles-trollstore.tipa, not WQFiles.ipa. On iOS 18 and later it needs a FileProvider carrier, which WQ Files now sets up by itself. See Signing: hotd0g.\nWorse Query Files 0.9.95\n\nFavorites keep working when an app gets a new folder, the Cache Cleaner can leave out small apps, and WQ Files can open items that their own permissions lock.\nNew\n· Minimum Size in the Cache Cleaner (#155): Select → Minimum Size hides apps with less than 1, 10, 50, 100 or 500 MB to clean. Hidden apps are never cleaned from this screen. Crash Logs and folders you added yourself stay in the list. It is off by default, and shortcuts don't use it.\nImproved…",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.95/WQFiles.ipa",
+          "size": 4448155,
+          "buildVersion": "0.9.95",
+          "buildNumber": "0.9.95",
+          "minOSVersion": "15.0",
+          "sha256": "c177e098789f6c333f48a929fab64077e063db19c89006408602aeeef2a2d509"
+        },
         {
           "version": "0.9.94",
           "date": "2026-12-27T15:44:10Z",
@@ -482,17 +493,6 @@
           "buildNumber": "0.9.93",
           "minOSVersion": "15.0",
           "sha256": "7df95e65ebc7ce622a78abff561f760453ddf7dfc3d18d497c3dba3a1f329e32"
-        },
-        {
-          "version": "0.9.92",
-          "date": "2026-12-24T13:22:11Z",
-          "localizedDescription": "> Requires: iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> hotd0g needs: no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install WQFiles-trollstore.tipa, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See Signing: hotd0g.\nWorse Query Files 0.9.92\n\nPictures and videos open in full screen, and you can zoom into pictures. Files and whole folders can go to the Files app without a ZIP. When you move a file with a very long name, Cancel stays within reach. The Apps list no longer flickers during a scan.\nNew\n· Zoom for pictures (#140): pinch or double-tap to zoom in, and drag to move around.\n· Save to Files… (#143): hands files and folders to the Files app as they are, without a ZIP. Choose a folder on the device, in iCloud Drive or on a connected drive.\n· It's in the touch and hold menu, also in search results. To save several items at once, tap Select and then the Share button.…",
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.92/WQFiles.ipa",
-          "size": 4390961,
-          "buildVersion": "0.9.92",
-          "buildNumber": "0.9.92",
-          "minOSVersion": "15.0",
-          "sha256": "f56f04d6a9b323842715ba13f2ce81736861d8ec843c017c04d4117d8aed59ca"
         }
       ]
     },
@@ -569,20 +569,20 @@
       "version": "2.0.7",
       "buildVersion": "119",
       "versionDate": "2026-12-02T17:48:08Z",
-      "versionDescription": "相对正式版 app-v2.0.6-118 的近期提交：\n· 9160519 feat(android): 在外观设置中支持调整界面缩放（#375）\n· dd63e40 fix(android): 改善车机列表拖动和平板播放手势，增加持续刷新选项（#376）\n· e84329d feat(hls): 支持站源模块声明 PNG 包装的清单与分片处理规则（#366、#378）\n· 750ca62 fix(i18n): 统一各平台界面与弹幕字体并补全英文翻译（#358）\n· 626fad5 fix(network): 及时同步 Android 系统代理并在备用地址连接失败后重试原始域名（#363）\n· 5d449b2 fix(modules): 为内置站源云更新增加失败重试、重装复查和手动检查（#369）\n· 4b204cd fix(desktop): 设置窗口响应纯黑开关并突出主题色选中态（#384）\n· e6a8d2c fix(playback): 丢弃失效的预开结果并在切集未起播时刷新地址（#368）\n· f064493 fix(webdav): 保护同步中断时的云端文件并在桌面退出时等待同步（#372）\n· e7b3c48 perf: 优化 Android 起播与切集、剧库缓存和本地数据读写\n· 96041b0 fix(search): 保留详情标签，区分标点并补查同站源分类缓存（#362）\n· ddadf1c fix(desktop): 恢复浏览页键盘滚动并避免鼠标误触追剧（#373）\n· 046a98b docs(changelog): 合并 2.0.7 已验证的 UI 更新说明\n· 84d86e0 fix(explore): 隔离分类预加载请求并保留推荐页加载\n· 9840142 fix(ui): 分类顶栏高亮与居中滚动同步跟随页面滑动\n· c5d8c15 feat(ui): 补齐手机和平板模式下二级页面的打开与返回动画\n· 219c320 fix(pad): 统一下载页头与模块页样式，下载和合并任务宽窗双列显示\n· 2a016f5 feat(pad): 设置页宽窗双列、窄窗单列\n· 8d30b6e feat(pad): 设置页采用单栏并保留导航，模块卡片自适应分列\n· 84e6a80 feat(ui): 补齐页面动效，优化列表增删补位与 TV 焦点接续\n· de5e7f9 feat(ui): 统一各端导航与播放器动效，适配 Windows 系统动画设置\n· 1bce068 fix(ui): 统一各端控件、播放器和焦点框的超椭圆圆角\n· 92a10e4 fix(ui): 切换界面模式时重载应用界面并返回首页\n· 28bfd57 fix(pad): 统一详情页分季与选集样式，剧集资料布局与桌面版对齐…",
-      "downloadURL": "https://github.com/Xanerix/guoapp/releases/download/app-pre-release/guoapp-2.0.7%2B119-pre.20261228.9160519-ios-unsigned.ipa",
-      "size": 56021949,
+      "versionDescription": "相对正式版 app-v2.0.6-118 的近期提交：\n· 24b052b fix(playback): 优化 ExoPlayer 连播预加载复用和队列切集起播恢复（#379）\n· 524ada3 feat(desktop): 支持在外观设置中调整视频卡片大小（#383）\n· 4bdff28 feat(catalog): 支持站源二级分类，保留分页和滚动位置并更新开发文档与示例（#385）\n· 6ed6c99 fix(player): 支持 Windows 竖屏比例调窗，优化桌面小窗控件布局与自动隐藏（#388、#389）\n· f60b1b6 fix(network): 改善多端切网恢复和双栈 DNS 回退，避免请求重复提交（#386）\n· f52e43e feat(diagnostics): 统一多端应用日志，支持异常退出诊断与诊断包导出（#387）\n· 9160519 feat(android): 在外观设置中支持调整界面缩放（#375）\n· dd63e40 fix(android): 改善车机列表拖动和平板播放手势，增加持续刷新选项（#376）\n· e84329d feat(hls): 支持站源模块声明 PNG 包装的清单与分片处理规则（#366、#378）\n· 750ca62 fix(i18n): 统一各平台界面与弹幕字体并补全英文翻译（#358）\n· 626fad5 fix(network): 及时同步 Android 系统代理并在备用地址连接失败后重试原始域名（#363）\n· 5d449b2 fix(modules): 为内置站源云更新增加失败重试、重装复查和手动检查（#369）\n· 4b204cd fix(desktop): 设置窗口响应纯黑开关并突出主题色选中态（#384）\n· e6a8d2c fix(playback): 丢弃失效的预开结果并在切集未起播时刷新地址（#368）\n· f064493 fix(webdav): 保护同步中断时的云端文件并在桌面退出时等待同步（#372）\n· e7b3c48 perf: 优化 Android 起播与切集、剧库缓存和本地数据读写\n· 96041b0 fix(search): 保留详情标签，区分标点并补查同站源分类缓存（#362）\n· ddadf1c fix(desktop): 恢复浏览页键盘滚动并避免鼠标误触追剧（#373）\n· 046a98b docs(changelog): 合并 2.0.7 已验证的 UI 更新说明\n· 84d86e0 fix(explore): 隔离分类预加载请求并保留推荐页加载\n· 9840142 fix(ui): 分类顶栏高亮与居中滚动同步跟随页面滑动\n· c5d8c15 feat(ui): 补齐手机和平板模式下二级页面的打开与返回动画…",
+      "downloadURL": "https://github.com/Xanerix/guoapp/releases/download/app-pre-release/guoapp-2.0.7%2B119-pre.20261229.24b052b-ios-unsigned.ipa",
+      "size": 56138025,
       "versions": [
         {
           "version": "2.0.7",
           "date": "2026-12-02T17:48:08Z",
-          "localizedDescription": "相对正式版 app-v2.0.6-118 的近期提交：\n· 9160519 feat(android): 在外观设置中支持调整界面缩放（#375）\n· dd63e40 fix(android): 改善车机列表拖动和平板播放手势，增加持续刷新选项（#376）\n· e84329d feat(hls): 支持站源模块声明 PNG 包装的清单与分片处理规则（#366、#378）\n· 750ca62 fix(i18n): 统一各平台界面与弹幕字体并补全英文翻译（#358）\n· 626fad5 fix(network): 及时同步 Android 系统代理并在备用地址连接失败后重试原始域名（#363）\n· 5d449b2 fix(modules): 为内置站源云更新增加失败重试、重装复查和手动检查（#369）\n· 4b204cd fix(desktop): 设置窗口响应纯黑开关并突出主题色选中态（#384）\n· e6a8d2c fix(playback): 丢弃失效的预开结果并在切集未起播时刷新地址（#368）\n· f064493 fix(webdav): 保护同步中断时的云端文件并在桌面退出时等待同步（#372）\n· e7b3c48 perf: 优化 Android 起播与切集、剧库缓存和本地数据读写\n· 96041b0 fix(search): 保留详情标签，区分标点并补查同站源分类缓存（#362）\n· ddadf1c fix(desktop): 恢复浏览页键盘滚动并避免鼠标误触追剧（#373）\n· 046a98b docs(changelog): 合并 2.0.7 已验证的 UI 更新说明\n· 84d86e0 fix(explore): 隔离分类预加载请求并保留推荐页加载\n· 9840142 fix(ui): 分类顶栏高亮与居中滚动同步跟随页面滑动\n· c5d8c15 feat(ui): 补齐手机和平板模式下二级页面的打开与返回动画\n· 219c320 fix(pad): 统一下载页头与模块页样式，下载和合并任务宽窗双列显示\n· 2a016f5 feat(pad): 设置页宽窗双列、窄窗单列\n· 8d30b6e feat(pad): 设置页采用单栏并保留导航，模块卡片自适应分列\n· 84e6a80 feat(ui): 补齐页面动效，优化列表增删补位与 TV 焦点接续\n· de5e7f9 feat(ui): 统一各端导航与播放器动效，适配 Windows 系统动画设置\n· 1bce068 fix(ui): 统一各端控件、播放器和焦点框的超椭圆圆角\n· 92a10e4 fix(ui): 切换界面模式时重载应用界面并返回首页\n· 28bfd57 fix(pad): 统一详情页分季与选集样式，剧集资料布局与桌面版对齐…",
-          "downloadURL": "https://github.com/Xanerix/guoapp/releases/download/app-pre-release/guoapp-2.0.7%2B119-pre.20261228.9160519-ios-unsigned.ipa",
-          "size": 56021949,
+          "localizedDescription": "相对正式版 app-v2.0.6-118 的近期提交：\n· 24b052b fix(playback): 优化 ExoPlayer 连播预加载复用和队列切集起播恢复（#379）\n· 524ada3 feat(desktop): 支持在外观设置中调整视频卡片大小（#383）\n· 4bdff28 feat(catalog): 支持站源二级分类，保留分页和滚动位置并更新开发文档与示例（#385）\n· 6ed6c99 fix(player): 支持 Windows 竖屏比例调窗，优化桌面小窗控件布局与自动隐藏（#388、#389）\n· f60b1b6 fix(network): 改善多端切网恢复和双栈 DNS 回退，避免请求重复提交（#386）\n· f52e43e feat(diagnostics): 统一多端应用日志，支持异常退出诊断与诊断包导出（#387）\n· 9160519 feat(android): 在外观设置中支持调整界面缩放（#375）\n· dd63e40 fix(android): 改善车机列表拖动和平板播放手势，增加持续刷新选项（#376）\n· e84329d feat(hls): 支持站源模块声明 PNG 包装的清单与分片处理规则（#366、#378）\n· 750ca62 fix(i18n): 统一各平台界面与弹幕字体并补全英文翻译（#358）\n· 626fad5 fix(network): 及时同步 Android 系统代理并在备用地址连接失败后重试原始域名（#363）\n· 5d449b2 fix(modules): 为内置站源云更新增加失败重试、重装复查和手动检查（#369）\n· 4b204cd fix(desktop): 设置窗口响应纯黑开关并突出主题色选中态（#384）\n· e6a8d2c fix(playback): 丢弃失效的预开结果并在切集未起播时刷新地址（#368）\n· f064493 fix(webdav): 保护同步中断时的云端文件并在桌面退出时等待同步（#372）\n· e7b3c48 perf: 优化 Android 起播与切集、剧库缓存和本地数据读写\n· 96041b0 fix(search): 保留详情标签，区分标点并补查同站源分类缓存（#362）\n· ddadf1c fix(desktop): 恢复浏览页键盘滚动并避免鼠标误触追剧（#373）\n· 046a98b docs(changelog): 合并 2.0.7 已验证的 UI 更新说明\n· 84d86e0 fix(explore): 隔离分类预加载请求并保留推荐页加载\n· 9840142 fix(ui): 分类顶栏高亮与居中滚动同步跟随页面滑动\n· c5d8c15 feat(ui): 补齐手机和平板模式下二级页面的打开与返回动画…",
+          "downloadURL": "https://github.com/Xanerix/guoapp/releases/download/app-pre-release/guoapp-2.0.7%2B119-pre.20261229.24b052b-ios-unsigned.ipa",
+          "size": 56138025,
           "buildVersion": "119",
           "buildNumber": "119",
           "minOSVersion": "15.5",
-          "sha256": "f4e4248f60fa5e0bcb53ec0312b1238b936e176a4afa613de33a2a6434653761"
+          "sha256": "6fdb8b4f06303c161c75537eec6faaca533ef28a77e8cd929fc114acc64be8e9"
         },
         {
           "version": "2.0.6",
@@ -824,13 +824,24 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "2.9.2",
-      "buildVersion": "2.9.2",
-      "versionDate": "2026-12-20T07:38:24Z",
-      "versionDescription": "✨ 新功能\n· 📊 个人浏览统计。 在「我的」页新增浏览统计，按近 7 天、当月、全部展示浏览概览、趋势曲线及常看画师和标签。\n· 🖼️ 漫画详情页原图翻译开关。 新增「详情页使用原图翻译」选项，关闭时跟随浏览画质设置。\n· 🖥️ 宽屏与多栏布局适配。 优化平板和桌面端各主要页面的宽屏布局、双栏选中高亮与表单滚动条。\n🐛 问题修复与体验优化\n· 修复 Android 端 Toast 退出时触摸或滚动页面可能崩溃的问题。\n· 修复深层页面导航后后台切回或重建时可能触发 TransactionTooLargeException 崩溃的问题。\n· 修复 Linux 桌面端打开文件选择器时可能崩溃的问题。\n· 统一补齐 Material 3 Expressive 组件按压形变与加载指示器样式，优化桌面端缺少系统 WebView 时的登录提示。\n🔧 依赖与构建\n· 升级 MMKV 2.5.0、mmkv-kotlin 1.6.0、Ktor 3.6.3、Nucleus 3.0.9 等多项依赖。\n📥 下载\n\n| 平台 | 下载 |\n| --- | --- |\n| Android Default | PiPixiv-v2.9.2-android-default.apk |\n| Android FOSS | PiPixiv-v2.9.2-android-foss.apk |\n| iOS | PiPixiv-v2.9.2-ios.ipa |\n| Windows x86_64 | PiPixiv-v2.9.2-windows-x86_64.msi |\n| macOS Apple Silicon | PiPixiv-v2.9.2-macos-arm64.dmg |\n| Linux x86_64 AppImage | PiPixiv-v2.9.2-x86_64.AppImage |\n| Linux x86_64 deb | PiPixiv-v2.9.2-linux-x86_64.deb |\n\n> iOS IPA 安装前需自行签名，可使用 SideStore、LiveContainer、AltStore 或 Sideloadly；推荐添加软件源实现自动更新：官网动态源 / GitHub 静态源。\n> 桌面端最低系统：Windows 10、macOS 12、Ubuntu 22.04 / Debian 12 或同期发行版。…",
-      "downloadURL": "https://github.com/darriousliu/PiPixiv/releases/download/v2.9.2/PiPixiv-v2.9.2-ios.ipa",
-      "size": 24707986,
+      "version": "2.9.3",
+      "buildVersion": "2.9.3",
+      "versionDate": "2026-12-28T17:53:19Z",
+      "versionDescription": "✨ 新功能\n· ⬇️ 作品多选批量下载。 列表页支持多选批量下载，下载管理按作品分组展示，并新增并行下载数设置。 #197\n· 🖼️ 全屏预览翻页与画质切换。 新增多种翻页方式与桌面缩放交互，支持设置默认全屏画质及顶栏临时切换。\n· 🖥️ 宽屏作品详情三栏布局。 宽屏下支持可拖拽三栏布局，可在浏览设置中切换双栏或三栏。\n🐛 问题修复与体验优化\n· 修复 Cookie 登录粘贴多行或含空白 JSON 解析失败的问题，并支持多行输入。 #206\n· 修复桌面端启动时窗口未居中的问题。 #201\n· 修复 Linux 正式包打开文件选择器可能异常或崩溃的问题。\n· 修复单页下载项与小说追更卡片被大图缩略图撑高的问题。\n· 修复全屏预览画质切换占位、状态恢复降质及 macOS Shift + 滚轮误翻页，并优化漫画自动预译与顶栏排版。\n· 统一桌面端快捷键修饰键判断，精简浏览设置页布局。\n✅ Issue 处理情况\n\n| 状态 | Issue | 说明 |\n| --- | --- | --- |\n| ✅ 已修复 | #206 | 修复 Cookie 登录 JSON 空白解析失败并支持多行输入 |\n| ✅ 已修复 | #201 | 修复桌面端启动窗口未居中的问题 |\n| ✅ 已实现 | #197 | 作品列表支持多选批量下载，下载管理按作品分组 |\n🔧 依赖与构建\n· 升级 kotlinx-datetime 0.9.1、Nucleus 3.0.10、Okio 3.19.0、Ktorfit 2.7.6、BuildKonfig 0.25.0 等多项依赖，并更新官网依赖修复安全告警。\n📥 下载\n\n| 平台 | 下载 |\n| --- | --- |\n| Android Default | PiPixiv-v2.9.3-android-default.apk |\n| Android FOSS | PiPixiv-v2.9.3-android-foss.apk |\n| iOS | PiPixiv-v2.9.3-ios.ipa |\n| Windows x86_64 | PiPixiv-v2.9.3-windows-x86_64.msi |\n| macOS Apple Silicon | PiPixiv-v2.9.3-macos-arm64.dmg |\n| Linux x86_64 AppImage | PiPixiv-v2.9.3-x86_64.AppImage |\n| Linux x86_64 deb | PiPixiv-v2.9.3-linux-x86_64.deb |…",
+      "downloadURL": "https://github.com/darriousliu/PiPixiv/releases/download/v2.9.3/PiPixiv-v2.9.3-ios.ipa",
+      "size": 25208808,
       "versions": [
+        {
+          "version": "2.9.3",
+          "date": "2026-12-28T17:53:19Z",
+          "localizedDescription": "✨ 新功能\n· ⬇️ 作品多选批量下载。 列表页支持多选批量下载，下载管理按作品分组展示，并新增并行下载数设置。 #197\n· 🖼️ 全屏预览翻页与画质切换。 新增多种翻页方式与桌面缩放交互，支持设置默认全屏画质及顶栏临时切换。\n· 🖥️ 宽屏作品详情三栏布局。 宽屏下支持可拖拽三栏布局，可在浏览设置中切换双栏或三栏。\n🐛 问题修复与体验优化\n· 修复 Cookie 登录粘贴多行或含空白 JSON 解析失败的问题，并支持多行输入。 #206\n· 修复桌面端启动时窗口未居中的问题。 #201\n· 修复 Linux 正式包打开文件选择器可能异常或崩溃的问题。\n· 修复单页下载项与小说追更卡片被大图缩略图撑高的问题。\n· 修复全屏预览画质切换占位、状态恢复降质及 macOS Shift + 滚轮误翻页，并优化漫画自动预译与顶栏排版。\n· 统一桌面端快捷键修饰键判断，精简浏览设置页布局。\n✅ Issue 处理情况\n\n| 状态 | Issue | 说明 |\n| --- | --- | --- |\n| ✅ 已修复 | #206 | 修复 Cookie 登录 JSON 空白解析失败并支持多行输入 |\n| ✅ 已修复 | #201 | 修复桌面端启动窗口未居中的问题 |\n| ✅ 已实现 | #197 | 作品列表支持多选批量下载，下载管理按作品分组 |\n🔧 依赖与构建\n· 升级 kotlinx-datetime 0.9.1、Nucleus 3.0.10、Okio 3.19.0、Ktorfit 2.7.6、BuildKonfig 0.25.0 等多项依赖，并更新官网依赖修复安全告警。\n📥 下载\n\n| 平台 | 下载 |\n| --- | --- |\n| Android Default | PiPixiv-v2.9.3-android-default.apk |\n| Android FOSS | PiPixiv-v2.9.3-android-foss.apk |\n| iOS | PiPixiv-v2.9.3-ios.ipa |\n| Windows x86_64 | PiPixiv-v2.9.3-windows-x86_64.msi |\n| macOS Apple Silicon | PiPixiv-v2.9.3-macos-arm64.dmg |\n| Linux x86_64 AppImage | PiPixiv-v2.9.3-x86_64.AppImage |\n| Linux x86_64 deb | PiPixiv-v2.9.3-linux-x86_64.deb |…",
+          "downloadURL": "https://github.com/darriousliu/PiPixiv/releases/download/v2.9.3/PiPixiv-v2.9.3-ios.ipa",
+          "size": 25208808,
+          "buildVersion": "2.9.3",
+          "buildNumber": "2.9.3",
+          "minOSVersion": "18.0",
+          "sha256": "0b4c643c52e85ccfabed450527c35841ff0daf4eafe6a79cc020bc7b15f74b56"
+        },
         {
           "version": "2.9.2",
           "date": "2026-12-20T07:38:24Z",
@@ -852,17 +863,6 @@
           "buildNumber": "2.9.1",
           "minOSVersion": "18.0",
           "sha256": "e90bf42c844372c33b3e3e5a01dd465eef771cf7220ca3bb3662961edf35e625"
-        },
-        {
-          "version": "2.9.0",
-          "date": "2026-12-14T07:27:07Z",
-          "localizedDescription": "✨ 新功能\n· 💬 AI 漫画翻译。 支持本地 OCR + 在线翻译与在线识图两种模式，提供气泡叠加层、译文列表、长条漫切片、整部批量翻译与译图导出，并支持在设置中管理本地识别模型。\n· 📖 轻小说阅读器重构。 宽屏改为独占全屏，新增 5 套护眼主题、浮动工具栏、更多排版选项、双视图目录、下一话预载、翻译术语表及独立阅读设置页。\n· 🔌 AI 服务预设与局域网发现。 重构服务预设弹层，支持扫描局域网模型网关与本地服务空 API Key 选项。\n· 📊 翻译数据与 AI 用量统计。 新增本地译文缓存管理与本机 Token / 模型用量统计。\n· 🌐 ECH 优化与中国大陆默认启用。 中国大陆全新安装默认启用 ECH，账号登录与默认图片源纳入 ECH 连接。\n· 🔍 桌面端整体界面缩放。 支持 75%–200% 缩放调节与 Ctrl / Cmd + + / - / 0 快捷键。 #183\n· 📲 iOS 侧载软件源。 新增 SideStore / LiveContainer / AltStore 自动更新软件源及官网一键添加入口。\n🐛 问题修复与体验优化\n· 优化宽屏自适应双栏架构，修复双栏返回停顿与拖拽分隔条重绘问题。\n· 改进 AI 翻译拒答识别与错误态清理，小说拒答支持换模型重译，切换服务自动隔离旧密钥。\n· 精简设置项命名并统一危险操作样式；Token / Cookie 输入框改用安全密码样式。\n· 修复 Android 登录退场 WebView 崩溃，改进 Windows / Linux WebView 运行时检测与桌面端启动错误提示。\n· 修复搜索结果页滚动崩溃，离开搜索页前自动清除焦点并收起键盘。\n· 修复 Linux AppImage 兼容性与元数据校验，最低系统要求降至 Ubuntu 22.04 / Debian 12。\n✅ Issue 处理情况\n\n| 状态 | Issue | 说明 |\n| --- | --- | --- |\n| ✅ 已实现 | #183 | 桌面端支持 75%–200% 界面缩放与快捷键调节 |\n🔧 依赖与构建\n· 升级 Gradle 9.9.4、Coil 3.7.0、Nucleus 3.0.6（迁移至 Nucleus WebView）、Firebase BOM 35.3.0 等依赖，接入精简 ONNX Runtime。\n· Android 收敛为 arm64-v8a，启用原生库压缩与 13 语言裁剪；调试版增加 .debug 后缀。\n· Linux 构建基线调整为 Ubuntu 22.04，AppImage 命名为 PiPixiv-v2.9.0-x86_64.AppImage。\n📥 下载…",
-          "downloadURL": "https://github.com/darriousliu/PiPixiv/releases/download/v2.9.0/PiPixiv-v2.9.0-ios.ipa",
-          "size": 24165195,
-          "buildVersion": "2.9.0",
-          "buildNumber": "2.9.0",
-          "minOSVersion": "18.0",
-          "sha256": "3724062a6c04a9a238297c092dc979c9c4c76f8d93445af733c46cb011a95850"
         }
       ]
     }
