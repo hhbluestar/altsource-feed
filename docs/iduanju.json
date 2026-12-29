@@ -24,13 +24,24 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "1.0.38",
-      "buildVersion": "39",
-      "versionDate": "2026-12-23T06:35:37Z",
-      "versionDescription": "更新内容\n· iOS 播放与弹幕稳定性修复：\n· 修复播放及自动连播过程中弹幕偶尔消失的问题：引入弹幕加载版本号防止预加载命中时漏触发重排，统一正片排版与渲染偏移基准，防护切集加载期旧帧时间轴污染与首帧回绕，并合并保留截断提示与上屏条数统计（#157）。\n· 修复从后台切回前台或画中画小窗回归时偶尔出现「页面显示暂停态，但视频/TV 仍在播放」的状态分裂问题：保留自动后台暂停恢复标记交由前台激活消费，移除 didBecomeActive 非后台早退与 400ms 过早清理 restoringPiP，修复音频中断与 MPV 后台恢复竞态，并补充前后台与轮询状态对账。\n· Android 播放预缓冲稳定性修复：\n· 修复长视频预缓冲在 IO 子线程读取 ExoPlayer 播放位置导致的错线程闪退（#153）。\n· 加固长视频预缓冲启停与并发防护：补齐首次位置读取异常捕获与 stop() 竞态锁，将缓存初始化、磁盘空间检查与可中断写入全部移至 IO 线程，并跳过非 HTTP 地址的无效预取。\n· 桌面端验证与体验优化：\n· 开放非登录态 / Cloudflare 插件的 Cookie 导入入口并优化验证引导（#156）。\n\n· iOS：包内版本 1.0.38 build 39（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n· Android：包内版本 1.0.38-android（versionCode 138）。使用统一分发证书签名，可直接覆盖同签名旧版。\n· macOS (Apple Silicon)：下载文件名含 arm64 的 .dmg，将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 xattr -cr /Applications/i短剧.app。\n· macOS (Intel)：下载文件名含 x86_64 的 .dmg，安装方式同上。请根据芯片选择对应安装包，两者不可混用。\n· Windows (x64 安装版，推荐)：下载 *-windows-x64-setup.exe 双击安装，支持应用内自动更新与历史版本一键回退。- Windows (x64 便携版)：下载 .zip 解压后直接双击 iduanju_desktop.exe 运行（绿色便携包，内置 Rust 核心 idj_core.dll 与 libmpv）。\n\n请选择 Assets 中的对应平台安装包（IPA / APK / DMG / EXE / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：769037e411f09bbd00229f9a297fd39a60b58408\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/51259456862",
-      "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.38-release/STV-1.0.38b39-unsigned.ipa",
-      "size": 55813536,
+      "version": "1.0.39",
+      "buildVersion": "40",
+      "versionDate": "2026-12-29T06:40:08Z",
+      "versionDescription": "桌面端\n· 观看历史超过 12 条时，可点击「展开全部」滚动查看所有记录，也可以收起。封面随滚动加载，长集名不再挤出卡片。\n· 文件选择、拖放和粘贴均可导入插件订阅。使用本地 JSON 或 TXT 时，完整链接可一次性导入。需要解析相对路径或自动刷新时，请使用在线订阅地址。导入结果会分别提示失败、跳过和已停止支持的 CMS 条目（#158）。\niOS 与桌面端同步\n· iOS 新增「我的 → 数据备份与迁移 → WebDAV 多端同步 → 本机未安装的插件」，可按来源查看并清理收藏和观看历史。记录默认保留。确认清理并双向同步后，其他设备上的对应记录也会删除，仍在使用该来源时请保留（#158）。\n· 修复桌面端重启后，旧备份可能让已清理的插件记录重新出现的问题。后续重新收藏或观看的记录仍会保留。\nAndroid\n· 修复本地 HLS 播放列表和预取缓存复用过期地址的问题，改进广告过滤、弹幕显示和插件异常响应处理（#166）。\n· 支持插件返回外挂字幕和可选字幕页，保留 HLS 多轨字幕。跨集播放优先匹配所选语言和简繁偏好，旋转屏幕后重新调整字幕位置（#167）。\n\n感谢 @xinghe-814 提供 Android 播放与字幕改进。\niOS\n· 修复部分 AVC、HEVC 视频误选播放器的问题，以及横屏选集时集号被截断、分组切换后未居中的问题（#168、#165）。\n· 改进自动画中画衔接、音乐起播与换源速度，优化小说搜索和章末预加载，修复从书架继续播放听书及视频时的跳转（#163、#162、#159）。\n\n· iOS：包内版本 1.0.39 build 40（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n· Android：包内版本 1.0.39-android（versionCode 139）。使用统一分发证书签名，可直接覆盖同签名旧版。\n· macOS (Apple Silicon)：下载文件名含 arm64 的 .dmg，将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 xattr -cr /Applications/i短剧.app。\n· macOS (Intel)：下载文件名含 x86_64 的 .dmg，安装方式同上。请根据芯片选择对应安装包，两者不可混用。\n· Windows (x64 安装版，推荐)：下载 *-windows-x64-setup.exe 双击安装，支持应用内自动更新与历史版本一键回退。- Windows (x64 便携版)：下载 .zip 解压后直接双击 iduanju_desktop.exe 运行（绿色便携包，内置 Rust 核心 idj_core.dll 与 libmpv）。…",
+      "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.39-release/STV-1.0.39b40-unsigned.ipa",
+      "size": 55899346,
       "versions": [
+        {
+          "version": "1.0.39",
+          "date": "2026-12-29T06:40:08Z",
+          "localizedDescription": "桌面端\n· 观看历史超过 12 条时，可点击「展开全部」滚动查看所有记录，也可以收起。封面随滚动加载，长集名不再挤出卡片。\n· 文件选择、拖放和粘贴均可导入插件订阅。使用本地 JSON 或 TXT 时，完整链接可一次性导入。需要解析相对路径或自动刷新时，请使用在线订阅地址。导入结果会分别提示失败、跳过和已停止支持的 CMS 条目（#158）。\niOS 与桌面端同步\n· iOS 新增「我的 → 数据备份与迁移 → WebDAV 多端同步 → 本机未安装的插件」，可按来源查看并清理收藏和观看历史。记录默认保留。确认清理并双向同步后，其他设备上的对应记录也会删除，仍在使用该来源时请保留（#158）。\n· 修复桌面端重启后，旧备份可能让已清理的插件记录重新出现的问题。后续重新收藏或观看的记录仍会保留。\nAndroid\n· 修复本地 HLS 播放列表和预取缓存复用过期地址的问题，改进广告过滤、弹幕显示和插件异常响应处理（#166）。\n· 支持插件返回外挂字幕和可选字幕页，保留 HLS 多轨字幕。跨集播放优先匹配所选语言和简繁偏好，旋转屏幕后重新调整字幕位置（#167）。\n\n感谢 @xinghe-814 提供 Android 播放与字幕改进。\niOS\n· 修复部分 AVC、HEVC 视频误选播放器的问题，以及横屏选集时集号被截断、分组切换后未居中的问题（#168、#165）。\n· 改进自动画中画衔接、音乐起播与换源速度，优化小说搜索和章末预加载，修复从书架继续播放听书及视频时的跳转（#163、#162、#159）。\n\n· iOS：包内版本 1.0.39 build 40（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n· Android：包内版本 1.0.39-android（versionCode 139）。使用统一分发证书签名，可直接覆盖同签名旧版。\n· macOS (Apple Silicon)：下载文件名含 arm64 的 .dmg，将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 xattr -cr /Applications/i短剧.app。\n· macOS (Intel)：下载文件名含 x86_64 的 .dmg，安装方式同上。请根据芯片选择对应安装包，两者不可混用。\n· Windows (x64 安装版，推荐)：下载 *-windows-x64-setup.exe 双击安装，支持应用内自动更新与历史版本一键回退。- Windows (x64 便携版)：下载 .zip 解压后直接双击 iduanju_desktop.exe 运行（绿色便携包，内置 Rust 核心 idj_core.dll 与 libmpv）。…",
+          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.39-release/STV-1.0.39b40-unsigned.ipa",
+          "size": 55899346,
+          "buildVersion": "40",
+          "buildNumber": "40",
+          "minOSVersion": "16.0",
+          "sha256": "17487a5e7afa7222701f7288f1839454edec18d54da3a37011546bfadc76a217"
+        },
         {
           "version": "1.0.38",
           "date": "2026-12-23T06:35:37Z",
@@ -52,17 +63,6 @@
           "buildNumber": "38",
           "minOSVersion": "16.0",
           "sha256": "81548833ff840128ddef6304b6f858861acd4a33a81f4e7a22abf0b09492ef47"
-        },
-        {
-          "version": "1.0.36",
-          "date": "2026-12-16T11:47:10Z",
-          "localizedDescription": "更新内容\n· 全三端插件 Cloudflare 显式人机验证修复（iOS / Android 含 TV / Desktop）：\n· iOS：补齐插件请求遇到 Cloudflare 挑战后的显式验证协调与可视化验证弹窗，并在首页、详情、播放页及通用错误态接入「立即验证」入口；验证完成后同步更新 User-Agent 与 Cookie 自动重试，取消时返回结构化验证目标以便手动再试。\n· Android（含 TV）：新增共享 Cloudflare 挑战识别逻辑，支持插件授权域名自动唤起系统 WebView 验证页（并为 Android TV 挂载独立验证浮层），修复重试计数重置与 15 秒冷却防重复弹窗，补齐错误态手动触发验证入口。\n· Desktop（Rust）：在插件运行时 http.fetch 中补齐 Cloudflare 挑战页检测与 E_CF_REQUIRED 结构化错误透传，统一三端验证触发行为。\n· 修复 PC 与 Android 自动连播重复播放同一集的问题：\n· PC 端恢复 mpv keep-open=yes 确保 stream.completed 播完回调稳定触发，移除易导致曲目错位重复的播放列表原地增删与并发重复预缓冲，改用本地预缓冲缓存 + 确定性单集切换，同时保留自动连播时的连续虚拟弹幕舞台。\n· Android 端移除 PlayerSession 中不稳定的 ExoPlayer 播放列表原地追加/移除逻辑，改为播完回调中结合 EpisodeCache 预加载缓存确定性切换至下一集，彻底修复“集数往下走但画面重复播上一集”的问题，并保持流畅无黑屏衔接与连续虚拟弹幕。\n· 修复 iOS 切集时进度条与屏幕「第 X 集」闪烁：\n· 移除 iOS 18+ 自动连播时多余的「第 X 集」居中提示及随带触发的 flashChrome() 控件显隐闪烁，限制被动提示不再自动拉起底栏控件，并移除进度条 PlayerTimelineV3 的 .id(i) 强制重建，改为按集数变化平滑重置拖动态，切集画面干净无闪动。\n· 修复 iOS 键盘弹出误判小屏导致整页缩小的问题：\n· 在 RootTabView 引入忽略键盘安全区的稳定视口高度测量，当软件键盘弹出导致可用高度跌破 740pt 但屏幕宽度未变时锁定原有高度，不再误触紧凑小屏模式引起标题、卡片与间距整页缩小；横竖屏旋转、分屏及台前调度等宽度变化仍即时适配。…",
-          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.36-release/STV-1.0.36b37-unsigned.ipa",
-          "size": 55789135,
-          "buildVersion": "37",
-          "buildNumber": "37",
-          "minOSVersion": "16.0",
-          "sha256": "2bdcc829f0577cc16ffdbb128891f8a24fbe0a36f5c5858f8d91fdf09bd762b4"
         }
       ]
     }

@@ -24,13 +24,24 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "1.0.37",
-      "buildVersion": "1.0.37",
-      "versionDate": "2026-12-28T08:01:49Z",
-      "versionDescription": "更新亮点\n· 修复 iOS 自签版 DLNA 投屏无法自动发现设备：当系统限制局域网组播（如未申请苹果特批组播权限的自签 iOS 包）时，自动无缝回退为标准 UPnP 1.1 局域网单播扫描，直接发现同 Wi-Fi 下的电视与投影仪。\n· 大幅提升手动输入 IP 投屏成功率：输入投影仪或电视 IP 时优先直接向 :1900 发送单播 UPnP 问询获取真实随机端口与描述路径，并补全常见国内投屏端口兜底。\n· 优化投屏弹窗提示：清晰展示连接状态，并明确提示电视/投影仅需开启自带投屏或乐播/当贝等 DLNA 服务即可接收，无需安装 CupO-X。\n\n完整变更对比：https://github.com/kbykb/CupO-X/compare/v1.0.36...v1.0.37",
-      "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.37/CupO-X-v1.0.37-ios-unsigned.ipa",
-      "size": 17045685,
+      "version": "1.0.38",
+      "buildVersion": "1.0.38",
+      "versionDate": "2026-12-29T14:38:01Z",
+      "versionDescription": "更新亮点\n· iOS 新增原生 Apple AirPlay 投屏：投屏弹窗顶部直接提供原生 AirPlay 入口，调用系统投屏选择器直连酒店电视、投影仪与兼容 AirPlay 的接收端，自动优选 MP4/HLS 清晰度流并支持播控与切回本机续播。\n· iOS 新增原生 Bonjour/mDNS 自动发现反哺 DLNA：声明标准 NSBonjourServices 并通过原生 NetServiceBrowser 秒扫全网段电视/投影真实 IP 反哺定点 DLNA 探测，突破酒店大子网与自签无组播权限限制。\n· 修复酒店 Wi-Fi 局域网发现盲区：放行国内酒店常用的 100.64.0.0/10 物理 Wi-Fi 网卡，组播 1.2s 静默无响应自动触发单播兜底并在 3.5s 补扫规避首次权限弹窗竞态。\n\n完整变更对比：https://github.com/kbykb/CupO-X/compare/v1.0.37...v1.0.38",
+      "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.38/CupO-X-v1.0.38-ios-unsigned.ipa",
+      "size": 17062134,
       "versions": [
+        {
+          "version": "1.0.38",
+          "date": "2026-12-29T14:38:01Z",
+          "localizedDescription": "更新亮点\n· iOS 新增原生 Apple AirPlay 投屏：投屏弹窗顶部直接提供原生 AirPlay 入口，调用系统投屏选择器直连酒店电视、投影仪与兼容 AirPlay 的接收端，自动优选 MP4/HLS 清晰度流并支持播控与切回本机续播。\n· iOS 新增原生 Bonjour/mDNS 自动发现反哺 DLNA：声明标准 NSBonjourServices 并通过原生 NetServiceBrowser 秒扫全网段电视/投影真实 IP 反哺定点 DLNA 探测，突破酒店大子网与自签无组播权限限制。\n· 修复酒店 Wi-Fi 局域网发现盲区：放行国内酒店常用的 100.64.0.0/10 物理 Wi-Fi 网卡，组播 1.2s 静默无响应自动触发单播兜底并在 3.5s 补扫规避首次权限弹窗竞态。\n\n完整变更对比：https://github.com/kbykb/CupO-X/compare/v1.0.37...v1.0.38",
+          "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.38/CupO-X-v1.0.38-ios-unsigned.ipa",
+          "size": 17062134,
+          "buildVersion": "1.0.38",
+          "buildNumber": "1.0.38",
+          "minOSVersion": "15.0",
+          "sha256": "fdb05c6860627f22ceafc056570e4286a7879875ef3f8b096b7e2c9d6bf8a546"
+        },
         {
           "version": "1.0.37",
           "date": "2026-12-28T08:01:49Z",
@@ -52,17 +63,6 @@
           "buildNumber": "1.0.36",
           "minOSVersion": "15.0",
           "sha256": "8d13675d120b98190b661ad58cd8b82be0d2bb2e8c6332dbc1082109ce6d8085"
-        },
-        {
-          "version": "1.0.35",
-          "date": "2026-12-26T16:57:53Z",
-          "localizedDescription": "更新亮点\n· 彻底修复 Android TV 与 Android 平板播放 4K 原画卡顿掉帧：Android 端硬解切换为零拷贝直出（hwdec=mediacodec,mediacodec-copy）并启用轻量化渲染参数（bilinear + framedrop=vo），告别每帧拷贝回内存的瓶颈，保留画面比例与字幕显示，遇到不支持编码自动无感回退。\n· 修复 Android 端多路下载加速偶发退化为 1 路的问题：优化本地代理在 Android 起播二次定位时的旧会话缓冲回收机制，避免旧会话占满缓冲饿死新播放流；高内存 Android 平板与手机放宽至 64 MB 代理缓冲（低内存电视维持 32 MB 防 OOM 护栏），右上角徽章清晰区分「已缓冲」与实时多路下载状态。\n\n完整变更对比：https://github.com/kbykb/CupO-X/compare/v1.0.34...v1.0.35",
-          "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.35/CupO-X-v1.0.35-ios-unsigned.ipa",
-          "size": 17035161,
-          "buildVersion": "1.0.35",
-          "buildNumber": "1.0.35",
-          "minOSVersion": "15.0",
-          "sha256": "0545c84bbeadedb93936f0ddd3ebccb41ded431961aa4227a2348eeaaa389c47"
         }
       ]
     }

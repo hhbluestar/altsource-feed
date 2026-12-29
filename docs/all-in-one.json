@@ -39,13 +39,24 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "1.0.38",
-      "buildVersion": "39",
-      "versionDate": "2026-12-23T06:35:37Z",
-      "versionDescription": "更新内容\n· iOS 播放与弹幕稳定性修复：\n· 修复播放及自动连播过程中弹幕偶尔消失的问题：引入弹幕加载版本号防止预加载命中时漏触发重排，统一正片排版与渲染偏移基准，防护切集加载期旧帧时间轴污染与首帧回绕，并合并保留截断提示与上屏条数统计（#157）。\n· 修复从后台切回前台或画中画小窗回归时偶尔出现「页面显示暂停态，但视频/TV 仍在播放」的状态分裂问题：保留自动后台暂停恢复标记交由前台激活消费，移除 didBecomeActive 非后台早退与 400ms 过早清理 restoringPiP，修复音频中断与 MPV 后台恢复竞态，并补充前后台与轮询状态对账。\n· Android 播放预缓冲稳定性修复：\n· 修复长视频预缓冲在 IO 子线程读取 ExoPlayer 播放位置导致的错线程闪退（#153）。\n· 加固长视频预缓冲启停与并发防护：补齐首次位置读取异常捕获与 stop() 竞态锁，将缓存初始化、磁盘空间检查与可中断写入全部移至 IO 线程，并跳过非 HTTP 地址的无效预取。\n· 桌面端验证与体验优化：\n· 开放非登录态 / Cloudflare 插件的 Cookie 导入入口并优化验证引导（#156）。\n\n· iOS：包内版本 1.0.38 build 39（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n· Android：包内版本 1.0.38-android（versionCode 138）。使用统一分发证书签名，可直接覆盖同签名旧版。\n· macOS (Apple Silicon)：下载文件名含 arm64 的 .dmg，将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 xattr -cr /Applications/i短剧.app。\n· macOS (Intel)：下载文件名含 x86_64 的 .dmg，安装方式同上。请根据芯片选择对应安装包，两者不可混用。\n· Windows (x64 安装版，推荐)：下载 *-windows-x64-setup.exe 双击安装，支持应用内自动更新与历史版本一键回退。- Windows (x64 便携版)：下载 .zip 解压后直接双击 iduanju_desktop.exe 运行（绿色便携包，内置 Rust 核心 idj_core.dll 与 libmpv）。\n\n请选择 Assets 中的对应平台安装包（IPA / APK / DMG / EXE / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：769037e411f09bbd00229f9a297fd39a60b58408\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/51259456862",
-      "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.38-release/STV-1.0.38b39-unsigned.ipa",
-      "size": 55813536,
+      "version": "1.0.39",
+      "buildVersion": "40",
+      "versionDate": "2026-12-29T06:40:08Z",
+      "versionDescription": "桌面端\n· 观看历史超过 12 条时，可点击「展开全部」滚动查看所有记录，也可以收起。封面随滚动加载，长集名不再挤出卡片。\n· 文件选择、拖放和粘贴均可导入插件订阅。使用本地 JSON 或 TXT 时，完整链接可一次性导入。需要解析相对路径或自动刷新时，请使用在线订阅地址。导入结果会分别提示失败、跳过和已停止支持的 CMS 条目（#158）。\niOS 与桌面端同步\n· iOS 新增「我的 → 数据备份与迁移 → WebDAV 多端同步 → 本机未安装的插件」，可按来源查看并清理收藏和观看历史。记录默认保留。确认清理并双向同步后，其他设备上的对应记录也会删除，仍在使用该来源时请保留（#158）。\n· 修复桌面端重启后，旧备份可能让已清理的插件记录重新出现的问题。后续重新收藏或观看的记录仍会保留。\nAndroid\n· 修复本地 HLS 播放列表和预取缓存复用过期地址的问题，改进广告过滤、弹幕显示和插件异常响应处理（#166）。\n· 支持插件返回外挂字幕和可选字幕页，保留 HLS 多轨字幕。跨集播放优先匹配所选语言和简繁偏好，旋转屏幕后重新调整字幕位置（#167）。\n\n感谢 @xinghe-814 提供 Android 播放与字幕改进。\niOS\n· 修复部分 AVC、HEVC 视频误选播放器的问题，以及横屏选集时集号被截断、分组切换后未居中的问题（#168、#165）。\n· 改进自动画中画衔接、音乐起播与换源速度，优化小说搜索和章末预加载，修复从书架继续播放听书及视频时的跳转（#163、#162、#159）。\n\n· iOS：包内版本 1.0.39 build 40（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n· Android：包内版本 1.0.39-android（versionCode 139）。使用统一分发证书签名，可直接覆盖同签名旧版。\n· macOS (Apple Silicon)：下载文件名含 arm64 的 .dmg，将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 xattr -cr /Applications/i短剧.app。\n· macOS (Intel)：下载文件名含 x86_64 的 .dmg，安装方式同上。请根据芯片选择对应安装包，两者不可混用。\n· Windows (x64 安装版，推荐)：下载 *-windows-x64-setup.exe 双击安装，支持应用内自动更新与历史版本一键回退。- Windows (x64 便携版)：下载 .zip 解压后直接双击 iduanju_desktop.exe 运行（绿色便携包，内置 Rust 核心 idj_core.dll 与 libmpv）。…",
+      "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.39-release/STV-1.0.39b40-unsigned.ipa",
+      "size": 55899346,
       "versions": [
+        {
+          "version": "1.0.39",
+          "date": "2026-12-29T06:40:08Z",
+          "localizedDescription": "桌面端\n· 观看历史超过 12 条时，可点击「展开全部」滚动查看所有记录，也可以收起。封面随滚动加载，长集名不再挤出卡片。\n· 文件选择、拖放和粘贴均可导入插件订阅。使用本地 JSON 或 TXT 时，完整链接可一次性导入。需要解析相对路径或自动刷新时，请使用在线订阅地址。导入结果会分别提示失败、跳过和已停止支持的 CMS 条目（#158）。\niOS 与桌面端同步\n· iOS 新增「我的 → 数据备份与迁移 → WebDAV 多端同步 → 本机未安装的插件」，可按来源查看并清理收藏和观看历史。记录默认保留。确认清理并双向同步后，其他设备上的对应记录也会删除，仍在使用该来源时请保留（#158）。\n· 修复桌面端重启后，旧备份可能让已清理的插件记录重新出现的问题。后续重新收藏或观看的记录仍会保留。\nAndroid\n· 修复本地 HLS 播放列表和预取缓存复用过期地址的问题，改进广告过滤、弹幕显示和插件异常响应处理（#166）。\n· 支持插件返回外挂字幕和可选字幕页，保留 HLS 多轨字幕。跨集播放优先匹配所选语言和简繁偏好，旋转屏幕后重新调整字幕位置（#167）。\n\n感谢 @xinghe-814 提供 Android 播放与字幕改进。\niOS\n· 修复部分 AVC、HEVC 视频误选播放器的问题，以及横屏选集时集号被截断、分组切换后未居中的问题（#168、#165）。\n· 改进自动画中画衔接、音乐起播与换源速度，优化小说搜索和章末预加载，修复从书架继续播放听书及视频时的跳转（#163、#162、#159）。\n\n· iOS：包内版本 1.0.39 build 40（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n· Android：包内版本 1.0.39-android（versionCode 139）。使用统一分发证书签名，可直接覆盖同签名旧版。\n· macOS (Apple Silicon)：下载文件名含 arm64 的 .dmg，将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 xattr -cr /Applications/i短剧.app。\n· macOS (Intel)：下载文件名含 x86_64 的 .dmg，安装方式同上。请根据芯片选择对应安装包，两者不可混用。\n· Windows (x64 安装版，推荐)：下载 *-windows-x64-setup.exe 双击安装，支持应用内自动更新与历史版本一键回退。- Windows (x64 便携版)：下载 .zip 解压后直接双击 iduanju_desktop.exe 运行（绿色便携包，内置 Rust 核心 idj_core.dll 与 libmpv）。…",
+          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.39-release/STV-1.0.39b40-unsigned.ipa",
+          "size": 55899346,
+          "buildVersion": "40",
+          "buildNumber": "40",
+          "minOSVersion": "16.0",
+          "sha256": "17487a5e7afa7222701f7288f1839454edec18d54da3a37011546bfadc76a217"
+        },
         {
           "version": "1.0.38",
           "date": "2026-12-23T06:35:37Z",
@@ -67,17 +78,6 @@
           "buildNumber": "38",
           "minOSVersion": "16.0",
           "sha256": "81548833ff840128ddef6304b6f858861acd4a33a81f4e7a22abf0b09492ef47"
-        },
-        {
-          "version": "1.0.36",
-          "date": "2026-12-16T11:47:10Z",
-          "localizedDescription": "更新内容\n· 全三端插件 Cloudflare 显式人机验证修复（iOS / Android 含 TV / Desktop）：\n· iOS：补齐插件请求遇到 Cloudflare 挑战后的显式验证协调与可视化验证弹窗，并在首页、详情、播放页及通用错误态接入「立即验证」入口；验证完成后同步更新 User-Agent 与 Cookie 自动重试，取消时返回结构化验证目标以便手动再试。\n· Android（含 TV）：新增共享 Cloudflare 挑战识别逻辑，支持插件授权域名自动唤起系统 WebView 验证页（并为 Android TV 挂载独立验证浮层），修复重试计数重置与 15 秒冷却防重复弹窗，补齐错误态手动触发验证入口。\n· Desktop（Rust）：在插件运行时 http.fetch 中补齐 Cloudflare 挑战页检测与 E_CF_REQUIRED 结构化错误透传，统一三端验证触发行为。\n· 修复 PC 与 Android 自动连播重复播放同一集的问题：\n· PC 端恢复 mpv keep-open=yes 确保 stream.completed 播完回调稳定触发，移除易导致曲目错位重复的播放列表原地增删与并发重复预缓冲，改用本地预缓冲缓存 + 确定性单集切换，同时保留自动连播时的连续虚拟弹幕舞台。\n· Android 端移除 PlayerSession 中不稳定的 ExoPlayer 播放列表原地追加/移除逻辑，改为播完回调中结合 EpisodeCache 预加载缓存确定性切换至下一集，彻底修复“集数往下走但画面重复播上一集”的问题，并保持流畅无黑屏衔接与连续虚拟弹幕。\n· 修复 iOS 切集时进度条与屏幕「第 X 集」闪烁：\n· 移除 iOS 18+ 自动连播时多余的「第 X 集」居中提示及随带触发的 flashChrome() 控件显隐闪烁，限制被动提示不再自动拉起底栏控件，并移除进度条 PlayerTimelineV3 的 .id(i) 强制重建，改为按集数变化平滑重置拖动态，切集画面干净无闪动。\n· 修复 iOS 键盘弹出误判小屏导致整页缩小的问题：\n· 在 RootTabView 引入忽略键盘安全区的稳定视口高度测量，当软件键盘弹出导致可用高度跌破 740pt 但屏幕宽度未变时锁定原有高度，不再误触紧凑小屏模式引起标题、卡片与间距整页缩小；横竖屏旋转、分屏及台前调度等宽度变化仍即时适配。…",
-          "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.36-release/STV-1.0.36b37-unsigned.ipa",
-          "size": 55789135,
-          "buildVersion": "37",
-          "buildNumber": "37",
-          "minOSVersion": "16.0",
-          "sha256": "2bdcc829f0577cc16ffdbb128891f8a24fbe0a36f5c5858f8d91fdf09bd762b4"
         }
       ]
     },
@@ -95,13 +95,35 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "0.18.6",
-      "buildVersion": "104",
-      "versionDate": "2026-12-27T19:14:19Z",
-      "versionDescription": "中文\n新功能\n· 聚合搜索可按站点语言自动补充译词，同时保留原词。此选项默认关闭，无痕模式下暂停自动翻译。\n· 发现页可开启“优先最新”。有最新列表的站点会优先展示新作品，其他站点保留原来的入口。\n· 支持原站收藏的站点可在书架切换查看本地收藏和原站收藏。部分点播视频可显示原站弹幕。\n· 网络设置新增自定义 DoH。Windows 需重启应用后生效，Web 管理员可通过 WEB_DOH_URL 配置。\n改进\n· 聚合搜索优先显示精确匹配的作品，再显示标题或标签包含关键词的作品。已隐藏的结果不参与排序。\n· Android 首页预览会沿用对应频道保存的筛选条件，支持记住日期范围和部分目录多选项。\n· Apple 端可从直播详情封面直接播放。Android 横屏打开部分旧版网页游戏时，画面会按屏幕大小缩放。\n· Android 和 Apple 端导入 Cookie 后会显示导入状态，格式错误和保存失败分别提示。\n修复\n· 修复了 iPhone 和 iPad 在全屏、画中画与页面内播放之间切换时可能丢失画面的问题。\n· 修复了 Android 小说阅读时段落间距过大和复制时换行异常的问题。翻译失败时会区分限额和保存错误。\n· 视频下载续传时，同一线路仅更新播放列表签名或过期时间后，仍可复用校验通过的分片。\n插件更新\n· 每日大赛 0.0.18 适配新版发布页的轮换线路。MissAV 0.0.19 改进登录状态识别。\n· Hanime1 0.0.16 改进标签、日期和时长筛选。Iwara 0.0.9 更新列表、分级筛选和预览图。\n· 91短剧 0.0.15、黄豆短剧 0.0.15 和黄果短剧 0.0.18 改进了线路切换。\n· CamwhoresBay 亚洲录播 0.0.7、Eporner 0.0.14、Pornhub 0.0.19、Rule34Video 0.0.15、XVideos 0.0.15 和 PornPics 0.0.15 增加了榜单或排序选项。\n· EroASMR 0.0.6 新增百强榜，色文网 0.0.14 和 Gamcore 0.0.5 增加了排序选项，itch.io 0.0.6 新增 HTML5 游戏目录。\nEnglish\nNew\n· Aggregate search can add translated terms for each site's language while keeping your original query. This option is off by default and pauses in incognito mode.…",
-      "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.18.6/HentaiPark-0.18.6-104-ios-arm64-unsigned.ipa",
-      "size": 21905095,
+      "version": "0.19.1",
+      "buildVersion": "106",
+      "versionDate": "2026-12-29T12:39:21Z",
+      "versionDescription": "中文\n改进\n· Web 验证窗口会提示页面是否就绪，并区分需要登录、访问被拒绝和请求过于频繁等情况。连接短暂中断后，窗口会尝试恢复画面。\n· Web 会给加载较慢的验证页面更多时间。完成验证后，可在原页面重试受阻的读取，搜索时保留其他结果和翻页位置。\n· Web 连续浏览同一站点时会减少重复加载。站点要求稍后再试时，应用会在等待期间减少重复请求。\n修复\n· 修复了 Web 同时加载多个页面或翻页时，部分站点的会话可能意外失效的问题。\n· 修复了 Web 加载封面时可能清除同一站点其他页面登录状态的问题。\n· 修复了 Web 可能将含有隐藏验证组件的正常页面误判为需要验证的问题。\nEnglish\nImprovements\n· The Web verification window now tells you when a page is ready and distinguishes sign-in requests, access denials and rate limits. It also tries to restore the view after a brief disconnection.\n· Web gives slow verification pages more time to load. After verification, you can retry the interrupted request without losing other search results or your place in the list.\n· Web reloads fewer pages as you browse a site and reduces repeat requests when the site asks you to wait.\nFixes\n· Fixed an issue that could cause Web to lose a site session when loading several pages at once or moving to the next page.\n· Fixed an issue where loading cover images on Web could sign you out of other pages on the same site.\n· Fixed an issue where Web could prompt for verification on a normal page with a hidden verification widget.",
+      "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.19.1/HentaiPark-0.19.1-106-ios-arm64-unsigned.ipa",
+      "size": 22183600,
       "versions": [
+        {
+          "version": "0.19.1",
+          "date": "2026-12-29T12:39:21Z",
+          "localizedDescription": "中文\n改进\n· Web 验证窗口会提示页面是否就绪，并区分需要登录、访问被拒绝和请求过于频繁等情况。连接短暂中断后，窗口会尝试恢复画面。\n· Web 会给加载较慢的验证页面更多时间。完成验证后，可在原页面重试受阻的读取，搜索时保留其他结果和翻页位置。\n· Web 连续浏览同一站点时会减少重复加载。站点要求稍后再试时，应用会在等待期间减少重复请求。\n修复\n· 修复了 Web 同时加载多个页面或翻页时，部分站点的会话可能意外失效的问题。\n· 修复了 Web 加载封面时可能清除同一站点其他页面登录状态的问题。\n· 修复了 Web 可能将含有隐藏验证组件的正常页面误判为需要验证的问题。\nEnglish\nImprovements\n· The Web verification window now tells you when a page is ready and distinguishes sign-in requests, access denials and rate limits. It also tries to restore the view after a brief disconnection.\n· Web gives slow verification pages more time to load. After verification, you can retry the interrupted request without losing other search results or your place in the list.\n· Web reloads fewer pages as you browse a site and reduces repeat requests when the site asks you to wait.\nFixes\n· Fixed an issue that could cause Web to lose a site session when loading several pages at once or moving to the next page.\n· Fixed an issue where loading cover images on Web could sign you out of other pages on the same site.\n· Fixed an issue where Web could prompt for verification on a normal page with a hidden verification widget.",
+          "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.19.1/HentaiPark-0.19.1-106-ios-arm64-unsigned.ipa",
+          "size": 22183600,
+          "buildVersion": "106",
+          "buildNumber": "106",
+          "minOSVersion": "15.0",
+          "sha256": "5b80410026010a803a06538df15586a94c26252856d3c3b3cb408fe8540d5946"
+        },
+        {
+          "version": "0.19.0",
+          "date": "2026-12-29T10:22:43Z",
+          "localizedDescription": "中文\n新功能\n· Web 启动时可自动更新随镜像提供的内置插件。需要新增权限的更新会留待审阅，手动回滚的版本和自行安装的插件会保留。\n· Apple 端的酒馆会话会自动保存输入中的草稿。无痕模式和临时会话不保存草稿。\n改进\n· 收藏操作更清楚地区分本地书架和原站账号。向原站提交收藏、点赞或评分前，可核对站点、作品和当前账号。\n· Android 改进了窄屏和大字体下的导航、书架与下载页面。Apple 端优化了分栏浏览、图片预览和视频播放控制。\n· Windows 和 Linux 改进了音视频定位、续播和系统媒体控制。长时间播放、暂停和切换曲目时会保存进度。\n· Web 搜索栏在窄屏上更方便操作。列表会等封面接近屏幕时再申请加载，封面授权过期后可重新获取。\n修复\n· 跨站迁移进度时，只匹配两站都能唯一确定的完整章节标题，避免混淆同章的上、下篇。目录不完整或有进度无法匹配时会保留原收藏。\n· 修复了反复导入备份可能导致较新进度回退、第一页阅读状态丢失或部分章节进度遗漏的问题。\n· 修复了下载过程中追加的章节可能被跳过、暂停的任务被误报为存储错误，以及 Web 重新下载章节后无法再次删除的问题。\n· 修复了 Web 部分视频拖动进度后播放异常的问题，粘贴站点 Cookie 时也能识别末尾或连续出现的分号。\n· 修复了 Android 7 阅读器的兼容性问题，以及音声进度保存失败后可能无法重试的问题。\n插件更新\n· 绅士漫画 0.0.12 修复了部分章节图片无法加载的问题。每日大赛 0.0.20 改进了线路切换和页面重试。\n· E-Hentai 0.0.29 和 Gelbooru 0.0.14 更准确地提示临时访问限制和请求过于频繁的情况。\n· Hanime1 0.0.17 修正了月份筛选，JavDB 0.0.7 修复了评分与投票人数混在一起的问题。\n· Gamcore 0.0.6 在搜索受限时可改用标题查找。TubeSafari 0.0.13 改进了站点要求重新加载时的处理。\nEnglish\nNew\n· Web can now update bundled plugins at startup. Updates that need new permissions wait for review. Manually rolled-back versions and independently installed plugins stay in place.\n· Tavern chats on Apple devices save drafts as you type. Incognito and temporary sessions keep drafts out of storage.\nImprovements…",
+          "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.19.0/HentaiPark-0.19.0-105-ios-arm64-unsigned.ipa",
+          "size": 22183602,
+          "buildVersion": "105",
+          "buildNumber": "105",
+          "minOSVersion": "15.0",
+          "sha256": "d51039b255d588c67ea7a7ceaaa742bd4295402cdabff43d11d80e1fa76665e2"
+        },
         {
           "version": "0.18.6",
           "date": "2026-12-27T19:14:19Z",
@@ -112,28 +134,6 @@
           "buildNumber": "104",
           "minOSVersion": "15.0",
           "sha256": "3ee1e81c51d3fad6c36bf99319fbea797e462be6c07250e94167f8e4b276f953"
-        },
-        {
-          "version": "0.18.5",
-          "date": "2026-12-27T10:14:04Z",
-          "localizedDescription": "中文\n新功能\n· Windows 小说阅读器新增双栏分页，左右两页连续排版，调整窗口大小后会重新分页并保留阅读位置。\n· Android 12 及以上版本可在外观设置中选择跟随系统强调色。Android 11 及以上版本可用生物识别或设备凭据解锁应用。\n· Web 端可按 Ctrl+K、⌘K 或斜杠键聚焦搜索框。\n· Android、Apple、Windows 和 Linux 可在网络设置中手动填写 HTTP 代理，留空则跟随系统。Windows 和 Linux 需要重启应用才能生效。\n改进\n· Android 应用内更新支持断点续传，网络中断后会自动重试。下载失败时会提示检查网络、存储空间或安装包。\n· 再次打开书库或发现页时，已缓存的封面更容易复用。浏览发现页时，后续内容会接着已加载的位置显示。\n· iPhone 各标签页分别保留导航路径，iPad 和 macOS 宽屏支持分栏设置。macOS 新增独立设置窗口和搜索、刷新快捷键。\n· Windows 可用标签页切换工作区。Linux 改进了侧栏导航、主题跟随和下载列表。手机和桌面 Web 现在共用一套主题配色。\n· Android 手机上多选收藏或下载后，批量操作会显示在屏幕底部。\n修复\n· 修复了 Web 与原生端互相恢复备份时，音视频播放进度和小说阅读位置可能出错的问题。已导入的错误进度不会自动更正。\n· 迁移收藏时会区分卷号和小数章节号，找不到唯一匹配的章节时保留原收藏。\n· 修复了 Windows 小说双栏自动翻页速度不准确、提前标记已读的问题。\n· Web 酒馆重新生成回答时，连接中断会保留原回答和已收到的片段。保存失败后可以重试。\n· 修复了 Android 平板切换设置时可能丢失草稿、Apple 端历史记录删除确认范围不准确的问题。\n· 删除下载时如果应用意外退出，下次启动会继续处理未完成的删除任务。Windows 和 Linux 可单独重试失败的任务。\n插件更新\n· 绅士漫画 0.0.11 修复了部分漫画只能阅读前三页的问题。\n· 红迪 0.0.18 支持粘贴 /r/社区名/ 订阅社区，与完整链接共用同一条订阅。\n· SpankBang 0.0.17 和 Hentai ASMR 0.0.7 默认展示热门内容。FC2 0.0.15 移除了原站已取消的类型筛选。\n· Gamcore 0.0.4 和每日大赛 0.0.17 改进了站内搜索。RisuRealm 0.0.8 能识别没有匹配结果的搜索页。谷歌智能镜头 0.0.15 会跳过已失效的出处链接。\n· PixiBB 0.0.13 在个别作品加载失败时仍可显示同页其他作品。PornPics 0.0.14 和 Lush Stories 0.0.11 改进了页面加载。…",
-          "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.18.5/HentaiPark-0.18.5-103-ios-arm64-unsigned.ipa",
-          "size": 21642850,
-          "buildVersion": "103",
-          "buildNumber": "103",
-          "minOSVersion": "15.0",
-          "sha256": "12225165e73828e672ff32b27bf5ab323475dd8d4181fe3b6898144a8b373925"
-        },
-        {
-          "version": "0.18.4",
-          "date": "2026-12-26T21:14:34Z",
-          "localizedDescription": "中文\n新功能\n· Android 站点列表和搜索结果会显示当前页码。点按页码即可跳到指定页，加载下一页时仍能看到正在浏览的页码。\n· 站点自动验证时会显示当前步骤，方便区分人机验证、站点确认和重新加载。\n改进\n· 从作品列表打开详情或返回列表时，已加载的封面可以直接复用。清理缓存空间时会优先保留近期看过的封面。\n· 向后跳页时可从已加载的位置继续，减少重复等待。Android 和 Web 还可以直接定位到已加载的页面。\n修复\n· 修复 Android 站点列表、书库和历史记录有时无法完全回到顶部的问题。\n插件更新\n· PixiBB 0.0.12 加快了推荐列表的首次加载和翻页速度。\nEnglish\nNew\n· Android now shows the current page in site listings and search results. Tap the page number to jump to another page. The number stays visible while the next page loads.\n· Automatic site verification now shows which step is in progress, including human verification, site confirmation and reloading content.\nImprovements\n· Lists and detail pages reuse loaded covers when you open a work or return to the list. Recently viewed covers get priority when the cache fills up.\n· Forward jumps can resume from the last loaded page. Android and Web can also jump directly to pages already on screen or in the loaded list.\nFixes\n· Fixed an issue on Android where scrolling back to the top could stop short in site listings, the library and history.\nPlugin updates\n· PixiBB 0.0.12 speeds up the first page of recommendations and subsequent pages.",
-          "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.18.4/HentaiPark-0.18.4-102-ios-arm64-unsigned.ipa",
-          "size": 21482863,
-          "buildVersion": "102",
-          "buildNumber": "102",
-          "minOSVersion": "15.0",
-          "sha256": "3fed10aab9678bf5101fd6c3b6fa8a4a5d0243814d7b98ad27a5c0f453464cb4"
         }
       ]
     },
@@ -398,13 +398,24 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "1.0.37",
-      "buildVersion": "1.0.37",
-      "versionDate": "2026-12-28T08:01:49Z",
-      "versionDescription": "更新亮点\n· 修复 iOS 自签版 DLNA 投屏无法自动发现设备：当系统限制局域网组播（如未申请苹果特批组播权限的自签 iOS 包）时，自动无缝回退为标准 UPnP 1.1 局域网单播扫描，直接发现同 Wi-Fi 下的电视与投影仪。\n· 大幅提升手动输入 IP 投屏成功率：输入投影仪或电视 IP 时优先直接向 :1900 发送单播 UPnP 问询获取真实随机端口与描述路径，并补全常见国内投屏端口兜底。\n· 优化投屏弹窗提示：清晰展示连接状态，并明确提示电视/投影仅需开启自带投屏或乐播/当贝等 DLNA 服务即可接收，无需安装 CupO-X。\n\n完整变更对比：https://github.com/kbykb/CupO-X/compare/v1.0.36...v1.0.37",
-      "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.37/CupO-X-v1.0.37-ios-unsigned.ipa",
-      "size": 17045685,
+      "version": "1.0.38",
+      "buildVersion": "1.0.38",
+      "versionDate": "2026-12-29T14:38:01Z",
+      "versionDescription": "更新亮点\n· iOS 新增原生 Apple AirPlay 投屏：投屏弹窗顶部直接提供原生 AirPlay 入口，调用系统投屏选择器直连酒店电视、投影仪与兼容 AirPlay 的接收端，自动优选 MP4/HLS 清晰度流并支持播控与切回本机续播。\n· iOS 新增原生 Bonjour/mDNS 自动发现反哺 DLNA：声明标准 NSBonjourServices 并通过原生 NetServiceBrowser 秒扫全网段电视/投影真实 IP 反哺定点 DLNA 探测，突破酒店大子网与自签无组播权限限制。\n· 修复酒店 Wi-Fi 局域网发现盲区：放行国内酒店常用的 100.64.0.0/10 物理 Wi-Fi 网卡，组播 1.2s 静默无响应自动触发单播兜底并在 3.5s 补扫规避首次权限弹窗竞态。\n\n完整变更对比：https://github.com/kbykb/CupO-X/compare/v1.0.37...v1.0.38",
+      "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.38/CupO-X-v1.0.38-ios-unsigned.ipa",
+      "size": 17062134,
       "versions": [
+        {
+          "version": "1.0.38",
+          "date": "2026-12-29T14:38:01Z",
+          "localizedDescription": "更新亮点\n· iOS 新增原生 Apple AirPlay 投屏：投屏弹窗顶部直接提供原生 AirPlay 入口，调用系统投屏选择器直连酒店电视、投影仪与兼容 AirPlay 的接收端，自动优选 MP4/HLS 清晰度流并支持播控与切回本机续播。\n· iOS 新增原生 Bonjour/mDNS 自动发现反哺 DLNA：声明标准 NSBonjourServices 并通过原生 NetServiceBrowser 秒扫全网段电视/投影真实 IP 反哺定点 DLNA 探测，突破酒店大子网与自签无组播权限限制。\n· 修复酒店 Wi-Fi 局域网发现盲区：放行国内酒店常用的 100.64.0.0/10 物理 Wi-Fi 网卡，组播 1.2s 静默无响应自动触发单播兜底并在 3.5s 补扫规避首次权限弹窗竞态。\n\n完整变更对比：https://github.com/kbykb/CupO-X/compare/v1.0.37...v1.0.38",
+          "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.38/CupO-X-v1.0.38-ios-unsigned.ipa",
+          "size": 17062134,
+          "buildVersion": "1.0.38",
+          "buildNumber": "1.0.38",
+          "minOSVersion": "15.0",
+          "sha256": "fdb05c6860627f22ceafc056570e4286a7879875ef3f8b096b7e2c9d6bf8a546"
+        },
         {
           "version": "1.0.37",
           "date": "2026-12-28T08:01:49Z",
@@ -426,17 +437,6 @@
           "buildNumber": "1.0.36",
           "minOSVersion": "15.0",
           "sha256": "8d13675d120b98190b661ad58cd8b82be0d2bb2e8c6332dbc1082109ce6d8085"
-        },
-        {
-          "version": "1.0.35",
-          "date": "2026-12-26T16:57:53Z",
-          "localizedDescription": "更新亮点\n· 彻底修复 Android TV 与 Android 平板播放 4K 原画卡顿掉帧：Android 端硬解切换为零拷贝直出（hwdec=mediacodec,mediacodec-copy）并启用轻量化渲染参数（bilinear + framedrop=vo），告别每帧拷贝回内存的瓶颈，保留画面比例与字幕显示，遇到不支持编码自动无感回退。\n· 修复 Android 端多路下载加速偶发退化为 1 路的问题：优化本地代理在 Android 起播二次定位时的旧会话缓冲回收机制，避免旧会话占满缓冲饿死新播放流；高内存 Android 平板与手机放宽至 64 MB 代理缓冲（低内存电视维持 32 MB 防 OOM 护栏），右上角徽章清晰区分「已缓冲」与实时多路下载状态。\n\n完整变更对比：https://github.com/kbykb/CupO-X/compare/v1.0.34...v1.0.35",
-          "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.35/CupO-X-v1.0.35-ios-unsigned.ipa",
-          "size": 17035161,
-          "buildVersion": "1.0.35",
-          "buildNumber": "1.0.35",
-          "minOSVersion": "15.0",
-          "sha256": "0545c84bbeadedb93936f0ddd3ebccb41ded431961aa4227a2348eeaaa389c47"
         }
       ]
     },
@@ -712,45 +712,45 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "0.2.6",
-      "buildVersion": "0.2.6",
-      "versionDate": "2026-12-20T17:15:54Z",
-      "versionDescription": "English | 简体中文\nSwitch Operation & Verification Guide (PDF)\n· English: Facet_Switches_Verification_Guide_EN.pdf\n· 简体中文: Facet_Switches_Verification_Guide_ZH.pdf\nAdded\n· AirDrop Permanent “Everyone” Mode (Tools → AirDrop): removes the 10-minute automatic revert back to “Contacts Only” across all regions (including Mainland China models). Applies immediately without rebooting or respringing, with optional direct “Everyone” switch and one-tap restore.\n· Apple Watch Cross-Version Pairing (Tools → Watch Pairing): unlocks NanoRegistry compatibility bounds and retired chip-ID restrictions so lower-iOS iPhones can pair newer watchOS watches without updating iOS, and newer iOS can pair older Apple Watch models (existing paired Watch data is preserved).\n· Liquid Glass Customization (Tools → Liquid Glass): live preview card; applies on Refresh SpringBoard:\n· Hide iOS 27 black drop shadows under clear Liquid Glass: removes the dark shadows beneath transparent Liquid Glass controls and bars for a cleaner appearance (verify with Home Screen icons set to Clear mode).…",
-      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.6/Facet_0.2.6.ipa",
-      "size": 2621336,
+      "version": "0.4.4",
+      "buildVersion": "0.4.4",
+      "versionDate": "2026-12-29T13:35:18Z",
+      "versionDescription": "English | 简体中文\n\nSupports iOS/iPadOS 27.0–27.2.1.\nFixed\n· Fixed the A18 / M5 (iPhone 16 series) devices being unsupported.\n· Fixed SpringBoard becoming laggy after using the status-bar clock seconds.\nChanged\n· App icon changes now batch — change several apps, then refresh the Home Screen once.",
+      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.4/Facet_0.4.4.ipa",
+      "size": 4107636,
       "versions": [
         {
-          "version": "0.2.6",
-          "date": "2026-12-20T17:15:54Z",
-          "localizedDescription": "English | 简体中文\nSwitch Operation & Verification Guide (PDF)\n· English: Facet_Switches_Verification_Guide_EN.pdf\n· 简体中文: Facet_Switches_Verification_Guide_ZH.pdf\nAdded\n· AirDrop Permanent “Everyone” Mode (Tools → AirDrop): removes the 10-minute automatic revert back to “Contacts Only” across all regions (including Mainland China models). Applies immediately without rebooting or respringing, with optional direct “Everyone” switch and one-tap restore.\n· Apple Watch Cross-Version Pairing (Tools → Watch Pairing): unlocks NanoRegistry compatibility bounds and retired chip-ID restrictions so lower-iOS iPhones can pair newer watchOS watches without updating iOS, and newer iOS can pair older Apple Watch models (existing paired Watch data is preserved).\n· Liquid Glass Customization (Tools → Liquid Glass): live preview card; applies on Refresh SpringBoard:\n· Hide iOS 27 black drop shadows under clear Liquid Glass: removes the dark shadows beneath transparent Liquid Glass controls and bars for a cleaner appearance (verify with Home Screen icons set to Clear mode).…",
-          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.6/Facet_0.2.6.ipa",
-          "size": 2621336,
-          "buildVersion": "0.2.6",
-          "buildNumber": "0.2.6",
+          "version": "0.4.4",
+          "date": "2026-12-29T13:35:18Z",
+          "localizedDescription": "English | 简体中文\n\nSupports iOS/iPadOS 27.0–27.2.1.\nFixed\n· Fixed the A18 / M5 (iPhone 16 series) devices being unsupported.\n· Fixed SpringBoard becoming laggy after using the status-bar clock seconds.\nChanged\n· App icon changes now batch — change several apps, then refresh the Home Screen once.",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.4/Facet_0.4.4.ipa",
+          "size": 4107636,
+          "buildVersion": "0.4.4",
+          "buildNumber": "0.4.4",
           "minOSVersion": "16.0",
-          "sha256": "fb7641b3f4991f6e57b71028038d2dbed7369de3f883cabe1bdca7362c3e0978"
+          "sha256": "bddef0a6785af752c595d9c4646443d2351c7387ed140898be46e4db6f6ff605"
         },
         {
-          "version": "0.2.5",
-          "date": "2026-12-16T08:44:08Z",
-          "localizedDescription": "English | 简体中文\nImproved\n· Auto-activate Sandbox Token: Opening About → Sandbox Token (blobswap) now automatically activates and refreshes the transferable sandbox-extension token in the background once per session (without overwriting your clipboard or showing a popup), so you don't need to tap Activate every time you revisit the page.",
-          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.5/Facet_0.2.5.ipa",
-          "size": 1621341,
-          "buildVersion": "0.2.5",
-          "buildNumber": "0.2.5",
+          "version": "0.4.3",
+          "date": "2026-12-29T10:08:10Z",
+          "localizedDescription": "English | 简体中文\n\nSupports iOS/iPadOS 27.0–27.2.1.\nAdded\n· Status bar clock seconds: when the time format includes seconds, the clock now ticks live every second instead of only updating each minute.\n· Custom path replacement (advanced): in System Font, replace the font at any system path you specify with a font you pick.\n· Auto target on import: importing a Chinese font now auto-selects the Chinese target, so a Chinese font no longer looks \"too large\" on the English slot.\n· Sort apps by icon color: a new Home Organizer option that arranges apps into a color order.\nFixed\n· Fixed initialization, file access, and \"Apply\" failing/crashing on more device models, so applying changes now works on those devices.\n· Fixed importing fonts from files other apps provide.\n· Removed an incorrect signing/Bundle ID warning that could appear even when everything was working.\n· Various stability fixes.",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.3/Facet_0.4.3.ipa",
+          "size": 4102909,
+          "buildVersion": "0.4.3",
+          "buildNumber": "0.4.3",
           "minOSVersion": "16.0",
-          "sha256": "c16697ec012288ae296ffea6f661157a5c0ff274eb9c72f4e66cd51a9eea7b6f"
+          "sha256": "32ff01de8140544fb4cf64225ba0cd6fd04cf27a9bbe8a3406d0a3cd4f03f53c"
         },
         {
-          "version": "0.2.4",
-          "date": "2026-12-16T08:26:25Z",
-          "localizedDescription": "English | 简体中文\nAdded\n· Built-in Activation Helper (Generate & Copy Sandbox Token): Facet can now grant and issue transferable read-write sandbox-extension tokens (Containers/Data/Application, Media, Library) directly from About → Sandbox Token (blobswap) and copy them to the clipboard, so other Bundle IDs (another Facet build or other hotd0g tools) can paste and run without an explicit App ID match.\nImproved\n· Clearer XPC / Bundle ID mismatch error message guiding users to match the Bundle ID to the signing certificate's App ID or sign via SideStore / AltStore / LiveContainer / a wildcard certificate.\n· Fixed isUnsandboxed detection so importing a /private/var/mobile/Media sandbox token can no longer falsely classify a sandboxed build as TrollStore unsandboxed.",
-          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.4/Facet_0.2.4.ipa",
-          "size": 1620319,
-          "buildVersion": "0.2.4",
-          "buildNumber": "0.2.4",
+          "version": "0.4.2",
+          "date": "2026-12-29T09:46:02Z",
+          "localizedDescription": "English | 简体中文\n\nSupports iOS/iPadOS 27.0–27.2.1.\nAdded\n· Status bar clock seconds: when the time format includes seconds, the clock now ticks live every second instead of only updating each minute.\n· Import a font by path: in System Font, import a .ttf / .ttc / .otf directly from a file path, in addition to the file picker.\n· Sort apps by icon color: a new Home Organizer option that arranges apps into a color order.\nFixed\n· Fixed initialization and \"Apply\" failures/crashes on more device models.\n· Fixed importing fonts from files other apps provide.\n· Removed an incorrect signing/Bundle ID warning that could appear even when everything was working.\n· Various stability fixes.",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.2/Facet_0.4.2.ipa",
+          "size": 4098356,
+          "buildVersion": "0.4.2",
+          "buildNumber": "0.4.2",
           "minOSVersion": "16.0",
-          "sha256": "f6abc9b64a8e41369ed8594cc058d26c6ade65da47f6d14949c0b856e48dd16f"
+          "sha256": "dd2945d6644e4bc70eccd5e0e452f91cde2a7e8f128e3179ddfa4c08e2e85d38"
         }
       ]
     },

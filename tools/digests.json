@@ -31,6 +31,9 @@
  "https://github.com/huami1314/Facet/releases/download/v0.2.4/Facet_0.2.4.ipa": "f6abc9b64a8e41369ed8594cc058d26c6ade65da47f6d14949c0b856e48dd16f",
  "https://github.com/huami1314/Facet/releases/download/v0.2.5/Facet_0.2.5.ipa": "c16697ec012288ae296ffea6f661157a5c0ff274eb9c72f4e66cd51a9eea7b6f",
  "https://github.com/huami1314/Facet/releases/download/v0.2.6/Facet_0.2.6.ipa": "fb7641b3f4991f6e57b71028038d2dbed7369de3f883cabe1bdca7362c3e0978",
+ "https://github.com/huami1314/Facet/releases/download/v0.4.2/Facet_0.4.2.ipa": "dd2945d6644e4bc70eccd5e0e452f91cde2a7e8f128e3179ddfa4c08e2e85d38",
+ "https://github.com/huami1314/Facet/releases/download/v0.4.3/Facet_0.4.3.ipa": "32ff01de8140544fb4cf64225ba0cd6fd04cf27a9bbe8a3406d0a3cd4f03f53c",
+ "https://github.com/huami1314/Facet/releases/download/v0.4.4/Facet_0.4.4.ipa": "bddef0a6785af752c595d9c4646443d2351c7387ed140898be46e4db6f6ff605",
  "https://github.com/iiranlin/CatLoc/releases/download/v1.0.0-build.7/CatLoc-1.0-7-unsigned.ipa": "87791cc54e02f605d1fc0eb6328b958da37c84701d2d34ef34b3ba2d017344f6",
  "https://github.com/iiranlin/CatLoc/releases/download/v1.0.0/CatLoc-1.0-1-unsigned.ipa": "1f7efc171717cdd7ef2c03ae3a2723c4720842712ab53a37240ed0a49be99a7d",
  "https://github.com/juzinailao/XMGO/releases/download/v0.1.0/XMGO.ipa": "90bcd74a72e872da6ea5664f6970927c796bf65a9d8ccb7e6e926e0d2eb5fbde",
@@ -43,6 +46,7 @@
  "https://github.com/kbykb/CupO-X/releases/download/v1.0.35/CupO-X-v1.0.35-ios-unsigned.ipa": "0545c84bbeadedb93936f0ddd3ebccb41ded431961aa4227a2348eeaaa389c47",
  "https://github.com/kbykb/CupO-X/releases/download/v1.0.36/CupO-X-v1.0.36-ios-unsigned.ipa": "8d13675d120b98190b661ad58cd8b82be0d2bb2e8c6332dbc1082109ce6d8085",
  "https://github.com/kbykb/CupO-X/releases/download/v1.0.37/CupO-X-v1.0.37-ios-unsigned.ipa": "d8978683021b6b57e2f2851bbd3ac42f6ceef82e4c50ae5c0dbc06bdb1be80ac",
+ "https://github.com/kbykb/CupO-X/releases/download/v1.0.38/CupO-X-v1.0.38-ios-unsigned.ipa": "fdb05c6860627f22ceafc056570e4286a7879875ef3f8b096b7e2c9d6bf8a546",
  "https://github.com/kolbicz/WQFiles/releases/download/v0.9.91/WQFiles.ipa": "10d678ca6abefae0c0b6591a73ea2c2e4e179846b62710c03edd136a5ae90759",
  "https://github.com/kolbicz/WQFiles/releases/download/v0.9.92/WQFiles.ipa": "f56f04d6a9b323842715ba13f2ce81736861d8ec843c017c04d4117d8aed59ca",
  "https://github.com/kolbicz/WQFiles/releases/download/v0.9.93/WQFiles.ipa": "7df95e65ebc7ce622a78abff561f760453ddf7dfc3d18d497c3dba3a1f329e32",
@@ -56,11 +60,14 @@
  "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.36-release/STV-1.0.36b37-unsigned.ipa": "2bdcc829f0577cc16ffdbb128891f8a24fbe0a36f5c5858f8d91fdf09bd762b4",
  "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.37-release/STV-1.0.37b38-unsigned.ipa": "81548833ff840128ddef6304b6f858861acd4a33a81f4e7a22abf0b09492ef47",
  "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.38-release/STV-1.0.38b39-unsigned.ipa": "3a575ecb4fc6d930bf17c12f4056520683f57c7ce15c2d9dc7db7c396487f41d",
+ "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.39-release/STV-1.0.39b40-unsigned.ipa": "17487a5e7afa7222701f7288f1839454edec18d54da3a37011546bfadc76a217",
  "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.18.0/HentaiPark-0.18.0-98-ios-arm64-unsigned.ipa": "15c514a2070736e1b08d4993d26f412e4aee80a4879535982e80082184de276c",
  "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.18.1/HentaiPark-0.18.1-99-ios-arm64-unsigned.ipa": "3f523058d36058c36a3e17c1b565dc99116881f36d7f057a1d3655a1a1e11545",
  "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.18.2/HentaiPark-0.18.2-100-ios-arm64-unsigned.ipa": "caac04fc3da7a7b928bf6a3a898dc2c6a785478c924ac845e3a2f8e742c9ec97",
  "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.18.3/HentaiPark-0.18.3-101-ios-arm64-unsigned.ipa": "a56345a402133fa74f5990197183d518505854aca8af9edd8b9a12097a419379",
  "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.18.4/HentaiPark-0.18.4-102-ios-arm64-unsigned.ipa": "3fed10aab9678bf5101fd6c3b6fa8a4a5d0243814d7b98ad27a5c0f453464cb4",
  "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.18.5/HentaiPark-0.18.5-103-ios-arm64-unsigned.ipa": "12225165e73828e672ff32b27bf5ab323475dd8d4181fe3b6898144a8b373925",
- "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.18.6/HentaiPark-0.18.6-104-ios-arm64-unsigned.ipa": "3ee1e81c51d3fad6c36bf99319fbea797e462be6c07250e94167f8e4b276f953"
+ "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.18.6/HentaiPark-0.18.6-104-ios-arm64-unsigned.ipa": "3ee1e81c51d3fad6c36bf99319fbea797e462be6c07250e94167f8e4b276f953",
+ "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.19.0/HentaiPark-0.19.0-105-ios-arm64-unsigned.ipa": "d51039b255d588c67ea7a7ceaaa742bd4295402cdabff43d11d80e1fa76665e2",
+ "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.19.1/HentaiPark-0.19.1-106-ios-arm64-unsigned.ipa": "5b80410026010a803a06538df15586a94c26252856d3c3b3cb408fe8540d5946"
 }

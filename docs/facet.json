@@ -24,45 +24,45 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "0.2.6",
-      "buildVersion": "0.2.6",
-      "versionDate": "2026-12-20T17:15:54Z",
-      "versionDescription": "English | 简体中文\nSwitch Operation & Verification Guide (PDF)\n· English: Facet_Switches_Verification_Guide_EN.pdf\n· 简体中文: Facet_Switches_Verification_Guide_ZH.pdf\nAdded\n· AirDrop Permanent “Everyone” Mode (Tools → AirDrop): removes the 10-minute automatic revert back to “Contacts Only” across all regions (including Mainland China models). Applies immediately without rebooting or respringing, with optional direct “Everyone” switch and one-tap restore.\n· Apple Watch Cross-Version Pairing (Tools → Watch Pairing): unlocks NanoRegistry compatibility bounds and retired chip-ID restrictions so lower-iOS iPhones can pair newer watchOS watches without updating iOS, and newer iOS can pair older Apple Watch models (existing paired Watch data is preserved).\n· Liquid Glass Customization (Tools → Liquid Glass): live preview card; applies on Refresh SpringBoard:\n· Hide iOS 27 black drop shadows under clear Liquid Glass: removes the dark shadows beneath transparent Liquid Glass controls and bars for a cleaner appearance (verify with Home Screen icons set to Clear mode).…",
-      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.6/Facet_0.2.6.ipa",
-      "size": 2621336,
+      "version": "0.4.4",
+      "buildVersion": "0.4.4",
+      "versionDate": "2026-12-29T13:35:18Z",
+      "versionDescription": "English | 简体中文\n\nSupports iOS/iPadOS 27.0–27.2.1.\nFixed\n· Fixed the A18 / M5 (iPhone 16 series) devices being unsupported.\n· Fixed SpringBoard becoming laggy after using the status-bar clock seconds.\nChanged\n· App icon changes now batch — change several apps, then refresh the Home Screen once.",
+      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.4/Facet_0.4.4.ipa",
+      "size": 4107636,
       "versions": [
         {
-          "version": "0.2.6",
-          "date": "2026-12-20T17:15:54Z",
-          "localizedDescription": "English | 简体中文\nSwitch Operation & Verification Guide (PDF)\n· English: Facet_Switches_Verification_Guide_EN.pdf\n· 简体中文: Facet_Switches_Verification_Guide_ZH.pdf\nAdded\n· AirDrop Permanent “Everyone” Mode (Tools → AirDrop): removes the 10-minute automatic revert back to “Contacts Only” across all regions (including Mainland China models). Applies immediately without rebooting or respringing, with optional direct “Everyone” switch and one-tap restore.\n· Apple Watch Cross-Version Pairing (Tools → Watch Pairing): unlocks NanoRegistry compatibility bounds and retired chip-ID restrictions so lower-iOS iPhones can pair newer watchOS watches without updating iOS, and newer iOS can pair older Apple Watch models (existing paired Watch data is preserved).\n· Liquid Glass Customization (Tools → Liquid Glass): live preview card; applies on Refresh SpringBoard:\n· Hide iOS 27 black drop shadows under clear Liquid Glass: removes the dark shadows beneath transparent Liquid Glass controls and bars for a cleaner appearance (verify with Home Screen icons set to Clear mode).…",
-          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.6/Facet_0.2.6.ipa",
-          "size": 2621336,
-          "buildVersion": "0.2.6",
-          "buildNumber": "0.2.6",
+          "version": "0.4.4",
+          "date": "2026-12-29T13:35:18Z",
+          "localizedDescription": "English | 简体中文\n\nSupports iOS/iPadOS 27.0–27.2.1.\nFixed\n· Fixed the A18 / M5 (iPhone 16 series) devices being unsupported.\n· Fixed SpringBoard becoming laggy after using the status-bar clock seconds.\nChanged\n· App icon changes now batch — change several apps, then refresh the Home Screen once.",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.4/Facet_0.4.4.ipa",
+          "size": 4107636,
+          "buildVersion": "0.4.4",
+          "buildNumber": "0.4.4",
           "minOSVersion": "16.0",
-          "sha256": "fb7641b3f4991f6e57b71028038d2dbed7369de3f883cabe1bdca7362c3e0978"
+          "sha256": "bddef0a6785af752c595d9c4646443d2351c7387ed140898be46e4db6f6ff605"
         },
         {
-          "version": "0.2.5",
-          "date": "2026-12-16T08:44:08Z",
-          "localizedDescription": "English | 简体中文\nImproved\n· Auto-activate Sandbox Token: Opening About → Sandbox Token (blobswap) now automatically activates and refreshes the transferable sandbox-extension token in the background once per session (without overwriting your clipboard or showing a popup), so you don't need to tap Activate every time you revisit the page.",
-          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.5/Facet_0.2.5.ipa",
-          "size": 1621341,
-          "buildVersion": "0.2.5",
-          "buildNumber": "0.2.5",
+          "version": "0.4.3",
+          "date": "2026-12-29T10:08:10Z",
+          "localizedDescription": "English | 简体中文\n\nSupports iOS/iPadOS 27.0–27.2.1.\nAdded\n· Status bar clock seconds: when the time format includes seconds, the clock now ticks live every second instead of only updating each minute.\n· Custom path replacement (advanced): in System Font, replace the font at any system path you specify with a font you pick.\n· Auto target on import: importing a Chinese font now auto-selects the Chinese target, so a Chinese font no longer looks \"too large\" on the English slot.\n· Sort apps by icon color: a new Home Organizer option that arranges apps into a color order.\nFixed\n· Fixed initialization, file access, and \"Apply\" failing/crashing on more device models, so applying changes now works on those devices.\n· Fixed importing fonts from files other apps provide.\n· Removed an incorrect signing/Bundle ID warning that could appear even when everything was working.\n· Various stability fixes.",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.3/Facet_0.4.3.ipa",
+          "size": 4102909,
+          "buildVersion": "0.4.3",
+          "buildNumber": "0.4.3",
           "minOSVersion": "16.0",
-          "sha256": "c16697ec012288ae296ffea6f661157a5c0ff274eb9c72f4e66cd51a9eea7b6f"
+          "sha256": "32ff01de8140544fb4cf64225ba0cd6fd04cf27a9bbe8a3406d0a3cd4f03f53c"
         },
         {
-          "version": "0.2.4",
-          "date": "2026-12-16T08:26:25Z",
-          "localizedDescription": "English | 简体中文\nAdded\n· Built-in Activation Helper (Generate & Copy Sandbox Token): Facet can now grant and issue transferable read-write sandbox-extension tokens (Containers/Data/Application, Media, Library) directly from About → Sandbox Token (blobswap) and copy them to the clipboard, so other Bundle IDs (another Facet build or other hotd0g tools) can paste and run without an explicit App ID match.\nImproved\n· Clearer XPC / Bundle ID mismatch error message guiding users to match the Bundle ID to the signing certificate's App ID or sign via SideStore / AltStore / LiveContainer / a wildcard certificate.\n· Fixed isUnsandboxed detection so importing a /private/var/mobile/Media sandbox token can no longer falsely classify a sandboxed build as TrollStore unsandboxed.",
-          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.4/Facet_0.2.4.ipa",
-          "size": 1620319,
-          "buildVersion": "0.2.4",
-          "buildNumber": "0.2.4",
+          "version": "0.4.2",
+          "date": "2026-12-29T09:46:02Z",
+          "localizedDescription": "English | 简体中文\n\nSupports iOS/iPadOS 27.0–27.2.1.\nAdded\n· Status bar clock seconds: when the time format includes seconds, the clock now ticks live every second instead of only updating each minute.\n· Import a font by path: in System Font, import a .ttf / .ttc / .otf directly from a file path, in addition to the file picker.\n· Sort apps by icon color: a new Home Organizer option that arranges apps into a color order.\nFixed\n· Fixed initialization and \"Apply\" failures/crashes on more device models.\n· Fixed importing fonts from files other apps provide.\n· Removed an incorrect signing/Bundle ID warning that could appear even when everything was working.\n· Various stability fixes.",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.2/Facet_0.4.2.ipa",
+          "size": 4098356,
+          "buildVersion": "0.4.2",
+          "buildNumber": "0.4.2",
           "minOSVersion": "16.0",
-          "sha256": "f6abc9b64a8e41369ed8594cc058d26c6ade65da47f6d14949c0b856e48dd16f"
+          "sha256": "dd2945d6644e4bc70eccd5e0e452f91cde2a7e8f128e3179ddfa4c08e2e85d38"
         }
       ]
     }
