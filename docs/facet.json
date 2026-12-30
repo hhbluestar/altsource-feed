@@ -24,13 +24,35 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "0.4.5",
-      "buildVersion": "0.4.5",
-      "versionDate": "2026-12-29T18:09:42Z",
-      "versionDescription": "English | 简体中文\n\nSupports iOS/iPadOS 27.0–27.2.1.\nAdded\n· Lock Screen clock font: import any font to restyle the Lock Screen clock digits, with adjustable size and spacing and a live preview.",
-      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.5/Facet_0.4.5.ipa",
-      "size": 4176267,
+      "version": "0.4.8",
+      "buildVersion": "0.4.8",
+      "versionDate": "2026-12-30T20:09:16Z",
+      "versionDescription": "Supports iOS/iPadOS 27.0–27.2.1.\nFixed\n· Fixed some symbols showing up blank after applying a font.\n\n修复\n· 修复应用字体后部分符号显示为空白的问题。",
+      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.8/Facet_0.4.8.ipa",
+      "size": 4244344,
       "versions": [
+        {
+          "version": "0.4.8",
+          "date": "2026-12-30T20:09:16Z",
+          "localizedDescription": "Supports iOS/iPadOS 27.0–27.2.1.\nFixed\n· Fixed some symbols showing up blank after applying a font.\n\n修复\n· 修复应用字体后部分符号显示为空白的问题。",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.8/Facet_0.4.8.ipa",
+          "size": 4244344,
+          "buildVersion": "0.4.8",
+          "buildNumber": "0.4.8",
+          "minOSVersion": "16.0",
+          "sha256": "d0df8574ae4ee58021deac3a59711650643b8d69751ec3938ce023f595cc9ae6"
+        },
+        {
+          "version": "0.4.6",
+          "date": "2026-12-30T15:48:10Z",
+          "localizedDescription": "Supports iOS/iPadOS 27.0–27.2.1.\n\nThis update brings full, professional font editing and selection: import one font and have Facet apply it across English, Chinese, Japanese and Korean automatically, plus battery-number font support and Lock Screen clock improvements.\nAdded\n· System font, one tap: import a single font and apply it everywhere it has glyphs for — English, Chinese, Japanese, Korean, the Lock Screen clock and the battery numbers — in one go. Characters the font doesn't include keep the current system font.\n· System font: Japanese, Korean and Battery / Status Bar are now targets, and the right font is chosen automatically per language. You can still pick one target to replace just that file.\n· Built-in font editor: adjust character size (how large the glyphs are within their spacing) and line spacing for the font you apply.\n· Home Screen: set app icon size and adjust horizontal and vertical spacing, with values that don't fit limited automatically.\n· Home Screen: option to remove the Dock background.\n· Home Screen & Dock changes are remembered and re-applied automatically after the Home Screen refreshes or the device restarts.\nChanged…",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.6/Facet_0.4.6.ipa",
+          "size": 4238354,
+          "buildVersion": "0.4.6",
+          "buildNumber": "0.4.6",
+          "minOSVersion": "16.0",
+          "sha256": "bb1f15d12b57d6da326847e17ba10e2d650beeaa438c3cdafaa648110d327afe"
+        },
         {
           "version": "0.4.5",
           "date": "2026-12-29T18:09:42Z",
@@ -41,28 +63,6 @@
           "buildNumber": "0.4.5",
           "minOSVersion": "16.0",
           "sha256": "b52af33f8980b2138bc0c3aee902b8ee2f71934b77ed73f63bcc8fd2e861d2e0"
-        },
-        {
-          "version": "0.4.4",
-          "date": "2026-12-29T13:35:18Z",
-          "localizedDescription": "English | 简体中文\n\nSupports iOS/iPadOS 27.0–27.2.1.\nFixed\n· Fixed the A18 / M5 (iPhone 16 series) devices being unsupported.\n· Fixed SpringBoard becoming laggy after using the status-bar clock seconds.\nChanged\n· App icon changes now batch — change several apps, then refresh the Home Screen once.",
-          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.4/Facet_0.4.4.ipa",
-          "size": 4107636,
-          "buildVersion": "0.4.4",
-          "buildNumber": "0.4.4",
-          "minOSVersion": "16.0",
-          "sha256": "bddef0a6785af752c595d9c4646443d2351c7387ed140898be46e4db6f6ff605"
-        },
-        {
-          "version": "0.4.3",
-          "date": "2026-12-29T10:08:10Z",
-          "localizedDescription": "English | 简体中文\n\nSupports iOS/iPadOS 27.0–27.2.1.\nAdded\n· Status bar clock seconds: when the time format includes seconds, the clock now ticks live every second instead of only updating each minute.\n· Custom path replacement (advanced): in System Font, replace the font at any system path you specify with a font you pick.\n· Auto target on import: importing a Chinese font now auto-selects the Chinese target, so a Chinese font no longer looks \"too large\" on the English slot.\n· Sort apps by icon color: a new Home Organizer option that arranges apps into a color order.\nFixed\n· Fixed initialization, file access, and \"Apply\" failing/crashing on more device models, so applying changes now works on those devices.\n· Fixed importing fonts from files other apps provide.\n· Removed an incorrect signing/Bundle ID warning that could appear even when everything was working.\n· Various stability fixes.",
-          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.3/Facet_0.4.3.ipa",
-          "size": 4102909,
-          "buildVersion": "0.4.3",
-          "buildNumber": "0.4.3",
-          "minOSVersion": "16.0",
-          "sha256": "32ff01de8140544fb4cf64225ba0cd6fd04cf27a9bbe8a3406d0a3cd4f03f53c"
         }
       ]
     }
