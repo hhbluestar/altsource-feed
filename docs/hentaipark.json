@@ -24,13 +24,24 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "0.19.2",
-      "buildVersion": "107",
-      "versionDate": "2026-12-31T02:48:13Z",
-      "versionDescription": "中文\n新功能\n· 最近的收藏和屏蔽操作可以逐项撤销。连续操作多部作品时，也可以一次撤销整组更改。\n· Android 和 Linux 恢复备份前可先预览内容，确认哪些数据会合并、哪些设置和站点登录状态可能被替换。\n· Android 支持从仓库批量安装站点。可以按分类和关键词筛选，安装前统一核对版本和访问范围。\n· Web 服务端可同时开放 HTTPS 代理和可信局域网 HTTP 直连。两个入口共用书库，分别登录和退出。\n改进\n· 内容翻译会保留已完成的译文，重新打开时可以直接阅读。小说按阅读位置逐段翻译，网络中断时仍可阅读原文。无痕模式不会保存新译文。\n· 以图搜图时可以拖动选区或输入四条边界的像素值，上传前能更精确地裁剪图片。\n· 聚合搜索可以单独重试加载失败的站点。添加订阅时会根据站点和订阅类型提示应填写的内容。\n· 调整了作品详情页的阅读、播放和目录入口，窄屏和大字号下更容易找到常用操作。\n· Apple 设备开启隐私遮罩后，弹窗也会随主窗口隐藏内容。返回书库时更容易回到上次浏览的位置。\n· 酒馆回复保存失败时可以重试或复制未保存的内容。生成会话摘要时可以选择纳入最近多少条消息。\n修复\n· 修复了在一个窗口确认删除历史记录时，另一个窗口刚更新的进度也可能被删除的问题。\n· 修复了小说译文与原文字数不同时，切换显示语言后阅读位置可能偏移的问题。\n· 修复了 Apple 设备在短视频列表加载下一页时点击下一条，加载完成后仍停留在原视频的问题。\n· 修复了 Apple 设备完成站点验证后，应用仍可能提示验证未完成的问题。\n插件更新\n· MissAV 0.0.20 改用 missav.live 为主站，保留 missav.ai 作为备用站，兼容两个域名的作品链接。\nEnglish\nNew\n· You can undo recent changes to favorites and blocked items individually or undo a group of changes made in quick succession.\n· On Android and Linux, preview a backup before restoring it to see which data will merge and which settings and site sign-ins may be replaced.\n· Android can install multiple sites from a repository at once. Filter by category or keyword and review versions and permissions before installing.…",
-      "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.19.2/HentaiPark-0.19.2-107-ios-arm64-unsigned.ipa",
-      "size": 22833955,
+      "version": "0.20.0",
+      "buildVersion": "109",
+      "versionDate": "2026-12-31T19:03:11Z",
+      "versionDescription": "中文\n新功能\n· 在设置页搜索功能名称，点击结果即可跳到对应设置。\n· Apple、Windows 和 Linux 可在设置中检查软件更新，下载适用的安装包。Windows 便携版更新会保留数据目录，macOS 新增 PKG 安装包。\n· Web 可提醒软件和插件更新。管理员配置宿主机升级任务后，可从网页发起升级，服务会暂停并备份数据。\n· Android 和 Apple 设备可批量检测所选站点，按结果筛选并手动停用。Apple 设备也可以从仓库批量审阅和安装站点。\n· 点击短视频卡片即可从所选视频开始播放。默认循环当前视频，打开“自动连播”后按列表顺序播放。短剧支持上下滑动切集。\n· Linux 阅读器支持章内搜索、分页翻阅和从当前位置朗读，在线阅读和离线阅读都能从目录切章。\n· Web 服务端可在“隐私与安全”中设置实例账号和密码，在“网络”中调整代理、自定义 DoH 和内网模型访问权限。\n改进\n· Web 端从下载列表打开作品时，可在已下载的章节间切换，查看离线字幕并从上次的位置继续播放。\n· Windows 和 Linux 可调整双击快进或快退的秒数和长按播放倍速。Windows 支持在图文详情中连续浏览图片和视频。\n· 双页阅读漫画时，宽页可以独占一屏。Apple、Windows 和 Linux 的本地漫画阅读也支持双页显示。\n· Windows 发现页和站点页可更早显示首批作品。鼠标停在横向列表上时，滚轮上下滚动页面，按住 Shift 再滚动可横移列表。\n· Windows 支持按标签页记录返回与前进，侧栏将“发现”与“全部域”分开，发现页筛选条和域标签支持按窗口宽度换行与翻页。\n· 优化各端首页和站点列表的分页加载与导航布局，Linux 普通浏览支持滚动自动加载，打开设置时不再自动聚焦搜索框。\n· Windows 漫画阅读器可用工具栏或 Ctrl 加滚轮缩放，点击百分比恢复原始大小。\n· 酒馆可连接可信内网中的模型服务。使用 HTTP 时不能发送 API 密钥，对话内容会以明文传输。\n· 漫画导出会缩短过长的文件名，保留已有的同名文件。导出失败时会提示检查存储空间、写入权限或下载内容。\n修复\n· 修复了从本地文件安装站点插件后，恢复备份时可能误报文件无效的问题。\n· 修复了漫画末页仅预加载或加载失败时，章节可能被提前标为已读的问题。回看前页时会保留章节已读状态。\n· 修复了检查插件更新时，可能把暂不兼容的插件误判为已撤回的问题。\n· 修复了调整字号、重新排版或切换章节后，小说阅读进度可能跳到错误位置的问题。\n· 修复了站点检测结果刷新时，正在进行的插件安装或更新可能中断的问题。\n· 修复了 Windows 设置搜索框使用输入法时，候选词尚未确认就触发搜索的问题。\n插件更新…",
+      "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.20.0/HentaiPark-0.20.0-109-ios-arm64-unsigned.ipa",
+      "size": 23413798,
       "versions": [
+        {
+          "version": "0.20.0",
+          "date": "2026-12-31T19:03:11Z",
+          "localizedDescription": "中文\n新功能\n· 在设置页搜索功能名称，点击结果即可跳到对应设置。\n· Apple、Windows 和 Linux 可在设置中检查软件更新，下载适用的安装包。Windows 便携版更新会保留数据目录，macOS 新增 PKG 安装包。\n· Web 可提醒软件和插件更新。管理员配置宿主机升级任务后，可从网页发起升级，服务会暂停并备份数据。\n· Android 和 Apple 设备可批量检测所选站点，按结果筛选并手动停用。Apple 设备也可以从仓库批量审阅和安装站点。\n· 点击短视频卡片即可从所选视频开始播放。默认循环当前视频，打开“自动连播”后按列表顺序播放。短剧支持上下滑动切集。\n· Linux 阅读器支持章内搜索、分页翻阅和从当前位置朗读，在线阅读和离线阅读都能从目录切章。\n· Web 服务端可在“隐私与安全”中设置实例账号和密码，在“网络”中调整代理、自定义 DoH 和内网模型访问权限。\n改进\n· Web 端从下载列表打开作品时，可在已下载的章节间切换，查看离线字幕并从上次的位置继续播放。\n· Windows 和 Linux 可调整双击快进或快退的秒数和长按播放倍速。Windows 支持在图文详情中连续浏览图片和视频。\n· 双页阅读漫画时，宽页可以独占一屏。Apple、Windows 和 Linux 的本地漫画阅读也支持双页显示。\n· Windows 发现页和站点页可更早显示首批作品。鼠标停在横向列表上时，滚轮上下滚动页面，按住 Shift 再滚动可横移列表。\n· Windows 支持按标签页记录返回与前进，侧栏将“发现”与“全部域”分开，发现页筛选条和域标签支持按窗口宽度换行与翻页。\n· 优化各端首页和站点列表的分页加载与导航布局，Linux 普通浏览支持滚动自动加载，打开设置时不再自动聚焦搜索框。\n· Windows 漫画阅读器可用工具栏或 Ctrl 加滚轮缩放，点击百分比恢复原始大小。\n· 酒馆可连接可信内网中的模型服务。使用 HTTP 时不能发送 API 密钥，对话内容会以明文传输。\n· 漫画导出会缩短过长的文件名，保留已有的同名文件。导出失败时会提示检查存储空间、写入权限或下载内容。\n修复\n· 修复了从本地文件安装站点插件后，恢复备份时可能误报文件无效的问题。\n· 修复了漫画末页仅预加载或加载失败时，章节可能被提前标为已读的问题。回看前页时会保留章节已读状态。\n· 修复了检查插件更新时，可能把暂不兼容的插件误判为已撤回的问题。\n· 修复了调整字号、重新排版或切换章节后，小说阅读进度可能跳到错误位置的问题。\n· 修复了站点检测结果刷新时，正在进行的插件安装或更新可能中断的问题。\n· 修复了 Windows 设置搜索框使用输入法时，候选词尚未确认就触发搜索的问题。\n插件更新…",
+          "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.20.0/HentaiPark-0.20.0-109-ios-arm64-unsigned.ipa",
+          "size": 23413798,
+          "buildVersion": "109",
+          "buildNumber": "109",
+          "minOSVersion": "15.0",
+          "sha256": "5caf7ab2f7119016a7338b8307eb771ea31a8b2678323a029e7ed7bfb40bc0ea"
+        },
         {
           "version": "0.19.2",
           "date": "2026-12-31T02:48:13Z",
@@ -52,17 +63,6 @@
           "buildNumber": "106",
           "minOSVersion": "15.0",
           "sha256": "5b80410026010a803a06538df15586a94c26252856d3c3b3cb408fe8540d5946"
-        },
-        {
-          "version": "0.19.0",
-          "date": "2026-12-29T10:22:43Z",
-          "localizedDescription": "中文\n新功能\n· Web 启动时可自动更新随镜像提供的内置插件。需要新增权限的更新会留待审阅，手动回滚的版本和自行安装的插件会保留。\n· Apple 端的酒馆会话会自动保存输入中的草稿。无痕模式和临时会话不保存草稿。\n改进\n· 收藏操作更清楚地区分本地书架和原站账号。向原站提交收藏、点赞或评分前，可核对站点、作品和当前账号。\n· Android 改进了窄屏和大字体下的导航、书架与下载页面。Apple 端优化了分栏浏览、图片预览和视频播放控制。\n· Windows 和 Linux 改进了音视频定位、续播和系统媒体控制。长时间播放、暂停和切换曲目时会保存进度。\n· Web 搜索栏在窄屏上更方便操作。列表会等封面接近屏幕时再申请加载，封面授权过期后可重新获取。\n修复\n· 跨站迁移进度时，只匹配两站都能唯一确定的完整章节标题，避免混淆同章的上、下篇。目录不完整或有进度无法匹配时会保留原收藏。\n· 修复了反复导入备份可能导致较新进度回退、第一页阅读状态丢失或部分章节进度遗漏的问题。\n· 修复了下载过程中追加的章节可能被跳过、暂停的任务被误报为存储错误，以及 Web 重新下载章节后无法再次删除的问题。\n· 修复了 Web 部分视频拖动进度后播放异常的问题，粘贴站点 Cookie 时也能识别末尾或连续出现的分号。\n· 修复了 Android 7 阅读器的兼容性问题，以及音声进度保存失败后可能无法重试的问题。\n插件更新\n· 绅士漫画 0.0.12 修复了部分章节图片无法加载的问题。每日大赛 0.0.20 改进了线路切换和页面重试。\n· E-Hentai 0.0.29 和 Gelbooru 0.0.14 更准确地提示临时访问限制和请求过于频繁的情况。\n· Hanime1 0.0.17 修正了月份筛选，JavDB 0.0.7 修复了评分与投票人数混在一起的问题。\n· Gamcore 0.0.6 在搜索受限时可改用标题查找。TubeSafari 0.0.13 改进了站点要求重新加载时的处理。\nEnglish\nNew\n· Web can now update bundled plugins at startup. Updates that need new permissions wait for review. Manually rolled-back versions and independently installed plugins stay in place.\n· Tavern chats on Apple devices save drafts as you type. Incognito and temporary sessions keep drafts out of storage.\nImprovements…",
-          "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.19.0/HentaiPark-0.19.0-105-ios-arm64-unsigned.ipa",
-          "size": 22183602,
-          "buildVersion": "105",
-          "buildNumber": "105",
-          "minOSVersion": "15.0",
-          "sha256": "d51039b255d588c67ea7a7ceaaa742bd4295402cdabff43d11d80e1fa76665e2"
         }
       ]
     }
