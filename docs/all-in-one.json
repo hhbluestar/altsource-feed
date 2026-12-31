@@ -95,13 +95,24 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "0.19.1",
-      "buildVersion": "106",
-      "versionDate": "2026-12-29T12:39:21Z",
-      "versionDescription": "中文\n改进\n· Web 验证窗口会提示页面是否就绪，并区分需要登录、访问被拒绝和请求过于频繁等情况。连接短暂中断后，窗口会尝试恢复画面。\n· Web 会给加载较慢的验证页面更多时间。完成验证后，可在原页面重试受阻的读取，搜索时保留其他结果和翻页位置。\n· Web 连续浏览同一站点时会减少重复加载。站点要求稍后再试时，应用会在等待期间减少重复请求。\n修复\n· 修复了 Web 同时加载多个页面或翻页时，部分站点的会话可能意外失效的问题。\n· 修复了 Web 加载封面时可能清除同一站点其他页面登录状态的问题。\n· 修复了 Web 可能将含有隐藏验证组件的正常页面误判为需要验证的问题。\nEnglish\nImprovements\n· The Web verification window now tells you when a page is ready and distinguishes sign-in requests, access denials and rate limits. It also tries to restore the view after a brief disconnection.\n· Web gives slow verification pages more time to load. After verification, you can retry the interrupted request without losing other search results or your place in the list.\n· Web reloads fewer pages as you browse a site and reduces repeat requests when the site asks you to wait.\nFixes\n· Fixed an issue that could cause Web to lose a site session when loading several pages at once or moving to the next page.\n· Fixed an issue where loading cover images on Web could sign you out of other pages on the same site.\n· Fixed an issue where Web could prompt for verification on a normal page with a hidden verification widget.",
-      "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.19.1/HentaiPark-0.19.1-106-ios-arm64-unsigned.ipa",
-      "size": 22183600,
+      "version": "0.19.2",
+      "buildVersion": "107",
+      "versionDate": "2026-12-31T02:48:13Z",
+      "versionDescription": "中文\n新功能\n· 最近的收藏和屏蔽操作可以逐项撤销。连续操作多部作品时，也可以一次撤销整组更改。\n· Android 和 Linux 恢复备份前可先预览内容，确认哪些数据会合并、哪些设置和站点登录状态可能被替换。\n· Android 支持从仓库批量安装站点。可以按分类和关键词筛选，安装前统一核对版本和访问范围。\n· Web 服务端可同时开放 HTTPS 代理和可信局域网 HTTP 直连。两个入口共用书库，分别登录和退出。\n改进\n· 内容翻译会保留已完成的译文，重新打开时可以直接阅读。小说按阅读位置逐段翻译，网络中断时仍可阅读原文。无痕模式不会保存新译文。\n· 以图搜图时可以拖动选区或输入四条边界的像素值，上传前能更精确地裁剪图片。\n· 聚合搜索可以单独重试加载失败的站点。添加订阅时会根据站点和订阅类型提示应填写的内容。\n· 调整了作品详情页的阅读、播放和目录入口，窄屏和大字号下更容易找到常用操作。\n· Apple 设备开启隐私遮罩后，弹窗也会随主窗口隐藏内容。返回书库时更容易回到上次浏览的位置。\n· 酒馆回复保存失败时可以重试或复制未保存的内容。生成会话摘要时可以选择纳入最近多少条消息。\n修复\n· 修复了在一个窗口确认删除历史记录时，另一个窗口刚更新的进度也可能被删除的问题。\n· 修复了小说译文与原文字数不同时，切换显示语言后阅读位置可能偏移的问题。\n· 修复了 Apple 设备在短视频列表加载下一页时点击下一条，加载完成后仍停留在原视频的问题。\n· 修复了 Apple 设备完成站点验证后，应用仍可能提示验证未完成的问题。\n插件更新\n· MissAV 0.0.20 改用 missav.live 为主站，保留 missav.ai 作为备用站，兼容两个域名的作品链接。\nEnglish\nNew\n· You can undo recent changes to favorites and blocked items individually or undo a group of changes made in quick succession.\n· On Android and Linux, preview a backup before restoring it to see which data will merge and which settings and site sign-ins may be replaced.\n· Android can install multiple sites from a repository at once. Filter by category or keyword and review versions and permissions before installing.…",
+      "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.19.2/HentaiPark-0.19.2-107-ios-arm64-unsigned.ipa",
+      "size": 22833955,
       "versions": [
+        {
+          "version": "0.19.2",
+          "date": "2026-12-31T02:48:13Z",
+          "localizedDescription": "中文\n新功能\n· 最近的收藏和屏蔽操作可以逐项撤销。连续操作多部作品时，也可以一次撤销整组更改。\n· Android 和 Linux 恢复备份前可先预览内容，确认哪些数据会合并、哪些设置和站点登录状态可能被替换。\n· Android 支持从仓库批量安装站点。可以按分类和关键词筛选，安装前统一核对版本和访问范围。\n· Web 服务端可同时开放 HTTPS 代理和可信局域网 HTTP 直连。两个入口共用书库，分别登录和退出。\n改进\n· 内容翻译会保留已完成的译文，重新打开时可以直接阅读。小说按阅读位置逐段翻译，网络中断时仍可阅读原文。无痕模式不会保存新译文。\n· 以图搜图时可以拖动选区或输入四条边界的像素值，上传前能更精确地裁剪图片。\n· 聚合搜索可以单独重试加载失败的站点。添加订阅时会根据站点和订阅类型提示应填写的内容。\n· 调整了作品详情页的阅读、播放和目录入口，窄屏和大字号下更容易找到常用操作。\n· Apple 设备开启隐私遮罩后，弹窗也会随主窗口隐藏内容。返回书库时更容易回到上次浏览的位置。\n· 酒馆回复保存失败时可以重试或复制未保存的内容。生成会话摘要时可以选择纳入最近多少条消息。\n修复\n· 修复了在一个窗口确认删除历史记录时，另一个窗口刚更新的进度也可能被删除的问题。\n· 修复了小说译文与原文字数不同时，切换显示语言后阅读位置可能偏移的问题。\n· 修复了 Apple 设备在短视频列表加载下一页时点击下一条，加载完成后仍停留在原视频的问题。\n· 修复了 Apple 设备完成站点验证后，应用仍可能提示验证未完成的问题。\n插件更新\n· MissAV 0.0.20 改用 missav.live 为主站，保留 missav.ai 作为备用站，兼容两个域名的作品链接。\nEnglish\nNew\n· You can undo recent changes to favorites and blocked items individually or undo a group of changes made in quick succession.\n· On Android and Linux, preview a backup before restoring it to see which data will merge and which settings and site sign-ins may be replaced.\n· Android can install multiple sites from a repository at once. Filter by category or keyword and review versions and permissions before installing.…",
+          "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.19.2/HentaiPark-0.19.2-107-ios-arm64-unsigned.ipa",
+          "size": 22833955,
+          "buildVersion": "107",
+          "buildNumber": "107",
+          "minOSVersion": "15.0",
+          "sha256": "05744474aa1f91e972c18ecee0b795bcd05594d26cb5045036d18ceb005c52d7"
+        },
         {
           "version": "0.19.1",
           "date": "2026-12-29T12:39:21Z",
@@ -123,17 +134,6 @@
           "buildNumber": "105",
           "minOSVersion": "15.0",
           "sha256": "d51039b255d588c67ea7a7ceaaa742bd4295402cdabff43d11d80e1fa76665e2"
-        },
-        {
-          "version": "0.18.6",
-          "date": "2026-12-27T19:14:19Z",
-          "localizedDescription": "中文\n新功能\n· 聚合搜索可按站点语言自动补充译词，同时保留原词。此选项默认关闭，无痕模式下暂停自动翻译。\n· 发现页可开启“优先最新”。有最新列表的站点会优先展示新作品，其他站点保留原来的入口。\n· 支持原站收藏的站点可在书架切换查看本地收藏和原站收藏。部分点播视频可显示原站弹幕。\n· 网络设置新增自定义 DoH。Windows 需重启应用后生效，Web 管理员可通过 WEB_DOH_URL 配置。\n改进\n· 聚合搜索优先显示精确匹配的作品，再显示标题或标签包含关键词的作品。已隐藏的结果不参与排序。\n· Android 首页预览会沿用对应频道保存的筛选条件，支持记住日期范围和部分目录多选项。\n· Apple 端可从直播详情封面直接播放。Android 横屏打开部分旧版网页游戏时，画面会按屏幕大小缩放。\n· Android 和 Apple 端导入 Cookie 后会显示导入状态，格式错误和保存失败分别提示。\n修复\n· 修复了 iPhone 和 iPad 在全屏、画中画与页面内播放之间切换时可能丢失画面的问题。\n· 修复了 Android 小说阅读时段落间距过大和复制时换行异常的问题。翻译失败时会区分限额和保存错误。\n· 视频下载续传时，同一线路仅更新播放列表签名或过期时间后，仍可复用校验通过的分片。\n插件更新\n· 每日大赛 0.0.18 适配新版发布页的轮换线路。MissAV 0.0.19 改进登录状态识别。\n· Hanime1 0.0.16 改进标签、日期和时长筛选。Iwara 0.0.9 更新列表、分级筛选和预览图。\n· 91短剧 0.0.15、黄豆短剧 0.0.15 和黄果短剧 0.0.18 改进了线路切换。\n· CamwhoresBay 亚洲录播 0.0.7、Eporner 0.0.14、Pornhub 0.0.19、Rule34Video 0.0.15、XVideos 0.0.15 和 PornPics 0.0.15 增加了榜单或排序选项。\n· EroASMR 0.0.6 新增百强榜，色文网 0.0.14 和 Gamcore 0.0.5 增加了排序选项，itch.io 0.0.6 新增 HTML5 游戏目录。\nEnglish\nNew\n· Aggregate search can add translated terms for each site's language while keeping your original query. This option is off by default and pauses in incognito mode.…",
-          "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.18.6/HentaiPark-0.18.6-104-ios-arm64-unsigned.ipa",
-          "size": 21905095,
-          "buildVersion": "104",
-          "buildNumber": "104",
-          "minOSVersion": "15.0",
-          "sha256": "3ee1e81c51d3fad6c36bf99319fbea797e462be6c07250e94167f8e4b276f953"
         }
       ]
     },
@@ -398,13 +398,24 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "1.0.39",
-      "buildVersion": "1.0.39",
-      "versionDate": "2026-12-30T15:33:41Z",
-      "versionDescription": "更新亮点\n· 新增 115 网盘全链路支持（响应 Issue #12）：支持设置页二维码扫码登录（默认支付宝小程序通道，不互踢主力端）及手动粘贴 Cookie 登录，自动探测账号与 VIP 状态。\n· 完整支持 115 分享链接解析与高画质播放：识别站源/猫源中的 115.com/s/、115cdn.com/s/、anxia.com/s/ 分享链接及提取码，自动递归列举目录并挂载同目录/Subs/ 外挂字幕；支持原画直链 + 云端转码 m3u8 多清晰度播放、自动清理临时转存文件，并对 115 节点自动控制并发防止触发风控。\n\n完整变更对比：https://github.com/kbykb/CupO-X/compare/v1.0.38...v1.0.39",
-      "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.39/CupO-X-v1.0.39-ios-unsigned.ipa",
-      "size": 17139114,
+      "version": "1.0.40",
+      "buildVersion": "1.0.40",
+      "versionDate": "2026-12-31T02:35:57Z",
+      "versionDescription": "本版更新（v1.0.40+41）\n· 网盘合集按季过滤：展开夸克 / UC / 百度 / 115 分享合集后，自动识别详情页标题与目录/文件中的单季标记（如 第五季、S05、Season 5），过滤混入的其他季度并保留无季标兜底。\n· 多清晰度按画质分组：同一集存在多版本时自动拆分为独立画质线路（4K 2160P / 1080P / 720P / 480P / MP4 / MKV / 原画），单版本分享保持原样。\n· 边界与续播加固：\n· 优先按文件名解析集号，跳过父目录区间名（如 S05E01-E08、EP01-24、全24集）并避免 WALL-E.2008 等连字符片名误提集号；\n· 区分综艺上下期/加更/衍生分部，保留同画质档内多音轨（国/粤语等）与 DV/HDR/SDR 多版本，重复来源去重优先保留带外挂字幕版本；\n· 多线路续播定位优先锁定原 routeIndex，仅在原线路不匹配时跨线路回退。\n\n感谢 @pydsl43 贡献社区 PR #13！\n\nFull Changelog: https://github.com/kbykb/CupO-X/compare/v1.0.39...v1.0.40",
+      "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.40/CupO-X-v1.0.40-ios-unsigned.ipa",
+      "size": 17160326,
       "versions": [
+        {
+          "version": "1.0.40",
+          "date": "2026-12-31T02:35:57Z",
+          "localizedDescription": "本版更新（v1.0.40+41）\n· 网盘合集按季过滤：展开夸克 / UC / 百度 / 115 分享合集后，自动识别详情页标题与目录/文件中的单季标记（如 第五季、S05、Season 5），过滤混入的其他季度并保留无季标兜底。\n· 多清晰度按画质分组：同一集存在多版本时自动拆分为独立画质线路（4K 2160P / 1080P / 720P / 480P / MP4 / MKV / 原画），单版本分享保持原样。\n· 边界与续播加固：\n· 优先按文件名解析集号，跳过父目录区间名（如 S05E01-E08、EP01-24、全24集）并避免 WALL-E.2008 等连字符片名误提集号；\n· 区分综艺上下期/加更/衍生分部，保留同画质档内多音轨（国/粤语等）与 DV/HDR/SDR 多版本，重复来源去重优先保留带外挂字幕版本；\n· 多线路续播定位优先锁定原 routeIndex，仅在原线路不匹配时跨线路回退。\n\n感谢 @pydsl43 贡献社区 PR #13！\n\nFull Changelog: https://github.com/kbykb/CupO-X/compare/v1.0.39...v1.0.40",
+          "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.40/CupO-X-v1.0.40-ios-unsigned.ipa",
+          "size": 17160326,
+          "buildVersion": "1.0.40",
+          "buildNumber": "1.0.40",
+          "minOSVersion": "15.0",
+          "sha256": "cb9ee98d24f19cb758e2b345a7eb007da1fe0ceb548552a0ede7707bb8d1aa2f"
+        },
         {
           "version": "1.0.39",
           "date": "2026-12-30T15:33:41Z",
@@ -426,17 +437,6 @@
           "buildNumber": "1.0.38",
           "minOSVersion": "15.0",
           "sha256": "fdb05c6860627f22ceafc056570e4286a7879875ef3f8b096b7e2c9d6bf8a546"
-        },
-        {
-          "version": "1.0.37",
-          "date": "2026-12-28T08:01:49Z",
-          "localizedDescription": "更新亮点\n· 修复 iOS 自签版 DLNA 投屏无法自动发现设备：当系统限制局域网组播（如未申请苹果特批组播权限的自签 iOS 包）时，自动无缝回退为标准 UPnP 1.1 局域网单播扫描，直接发现同 Wi-Fi 下的电视与投影仪。\n· 大幅提升手动输入 IP 投屏成功率：输入投影仪或电视 IP 时优先直接向 :1900 发送单播 UPnP 问询获取真实随机端口与描述路径，并补全常见国内投屏端口兜底。\n· 优化投屏弹窗提示：清晰展示连接状态，并明确提示电视/投影仅需开启自带投屏或乐播/当贝等 DLNA 服务即可接收，无需安装 CupO-X。\n\n完整变更对比：https://github.com/kbykb/CupO-X/compare/v1.0.36...v1.0.37",
-          "downloadURL": "https://github.com/kbykb/CupO-X/releases/download/v1.0.37/CupO-X-v1.0.37-ios-unsigned.ipa",
-          "size": 17045685,
-          "buildVersion": "1.0.37",
-          "buildNumber": "1.0.37",
-          "minOSVersion": "15.0",
-          "sha256": "d8978683021b6b57e2f2851bbd3ac42f6ceef82e4c50ae5c0dbc06bdb1be80ac"
         }
       ]
     },
@@ -566,13 +566,24 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "2.0.6",
-      "buildVersion": "118",
-      "versionDate": "2026-12-02T03:56:28Z",
-      "versionDescription": "更新内容：\n· 修复 Android 使用 ExoPlayer 播放视频时自动息屏的问题。\n· 修复 Android ExoPlayer 在部分设备上将视频误判为纯音频仅显示封面、视频轨无法解码或未渲染画面时未自动回退 mpv，以及软解竖屏视频右侧出现绿边的问题（#292）。\n· Android 与 iOS 英文界面下新增「翻译站源内容」开关，使用 ML Kit 设备端翻译在标题和简介下方显示英文，iOS 最低版本升至 15.5（#291，iOS 为开发快照，需在 iOS 实机验证）。\n· 修复英文界面列表分隔符、站源安装失败信息冒号和备份恢复说明句间缺少空格（#291）。\n\n版本 2.0.6+118。安装包内置红果站源，其余站源在 设置 › 站源 › 模块管理 的模块商店安装。\n\nAndroid：\n· *-arm64-v8a.apk：适用于较新的安卓设备\n· *-armeabi-v7a.apk：适用于较老的安卓设备，电视推荐使用此版本\n· *-x86_64.apk：适用于模拟器\n\niOS：\n· *-ios-unsigned.ipa：未签名 IPA，可用相关工具安装\n\nWindows：\n· *-windows-x64-setup.exe：安装包，默认安装到当前用户，无需管理员权限；安装时可改为所有用户\n· *-windows-x64.zip：便携版，解压后运行 guoapp.exe；设置、记录、海报缓存和默认下载都保存在程序旁的 userdata 目录，升级时把旧版的 userdata 目录复制过来即可\n\nmacOS：\n· *-macos-universal.dmg：适用于 macOS 12 及以上的 Apple 芯片和 Intel 电脑，打开后拖入 Applications；未经公证，首次打开前在终端执行 xattr -dr com.apple.quarantine /Applications/小果影视.app\n\nLinux：\n· *-linux-x86_64.AppImage：适用于 x86_64 Linux 桌面（glibc 2.35 及以上），赋予执行权限（chmod +x）后运行\n\nAndroid 签名证书 SHA-256：39ead05821dda5e60c820919eadac0f396edfd4bbf81f764f1d4a12bca889207",
-      "downloadURL": "https://github.com/Xanerix/guoapp/releases/download/app-v2.0.6-118/guoapp-2.0.6%2B118-ios-unsigned.ipa",
-      "size": 49682434,
+      "version": "2.0.7",
+      "buildVersion": "119",
+      "versionDate": "2026-12-02T17:48:08Z",
+      "versionDescription": "相对正式版 app-v2.0.6-118 的近期提交：\n· 6f05a83 feat(player): Windows 播放器和迷你窗口支持调节窗口不透明度（#357）\n· f37722b feat(modules): 支持订阅第三方模块仓库、镜像回退和按来源更新恢复（#364）\n· 4579cd6 feat(player): 竖屏播放支持两侧滑动调节亮度和音量，中间滑动切集（#377）\n· f5e8b2c fix(playback): 复用红果切集换线路后的已验证缓存，减少无 ETag 时的重复读取（#393）\n· ea8dbbe fix(webdav): 兼容坚果云裸 ETag，处理同步时的 409 和 412 冲突（#394）\n· 4975a50 feat(desktop): 支持用老板键恢复窗口时自动继续播放（#390）\n· 0bb319b feat(windows): 将普通窗口最小尺寸调整为 720 × 480（#391）\n· d387f1e feat(playback): 支持全平台视频磁盘缓存和容量设置，减少回看与拖动时的重复下载（#393）\n· 527978d fix(webdav): 兼容部分网盘同步时返回的 HTTP 409，保留条件写入保护（#394）\n· 92f5b0f fix(android): 改用支持主动取消请求的 OkHttp 播放数据源，规避系统 Cronet 闪退（#387）\n· 24b052b fix(playback): 优化 ExoPlayer 连播预加载复用和队列切集起播恢复（#379）\n· 524ada3 feat(desktop): 支持在外观设置中调整视频卡片大小（#383）\n· 4bdff28 feat(catalog): 支持站源二级分类，保留分页和滚动位置并更新开发文档与示例（#385）\n· 6ed6c99 fix(player): 支持 Windows 竖屏比例调窗，优化桌面小窗控件布局与自动隐藏（#388、#389）\n· f60b1b6 fix(network): 改善多端切网恢复和双栈 DNS 回退，避免请求重复提交（#386）\n· f52e43e feat(diagnostics): 统一多端应用日志，支持异常退出诊断与诊断包导出（#387）\n· 9160519 feat(android): 在外观设置中支持调整界面缩放（#375）\n· dd63e40 fix(android): 改善车机列表拖动和平板播放手势，增加持续刷新选项（#376）\n· e84329d feat(hls): 支持站源模块声明 PNG 包装的清单与分片处理规则（#366、#378）\n· 750ca62 fix(i18n): 统一各平台界面与弹幕字体并补全英文翻译（#358）…",
+      "downloadURL": "https://github.com/Xanerix/guoapp/releases/download/app-pre-release/guoapp-2.0.7%2B119-pre.20261231.6f05a83-ios-unsigned.ipa",
+      "size": 56307160,
       "versions": [
+        {
+          "version": "2.0.7",
+          "date": "2026-12-02T17:48:08Z",
+          "localizedDescription": "相对正式版 app-v2.0.6-118 的近期提交：\n· 6f05a83 feat(player): Windows 播放器和迷你窗口支持调节窗口不透明度（#357）\n· f37722b feat(modules): 支持订阅第三方模块仓库、镜像回退和按来源更新恢复（#364）\n· 4579cd6 feat(player): 竖屏播放支持两侧滑动调节亮度和音量，中间滑动切集（#377）\n· f5e8b2c fix(playback): 复用红果切集换线路后的已验证缓存，减少无 ETag 时的重复读取（#393）\n· ea8dbbe fix(webdav): 兼容坚果云裸 ETag，处理同步时的 409 和 412 冲突（#394）\n· 4975a50 feat(desktop): 支持用老板键恢复窗口时自动继续播放（#390）\n· 0bb319b feat(windows): 将普通窗口最小尺寸调整为 720 × 480（#391）\n· d387f1e feat(playback): 支持全平台视频磁盘缓存和容量设置，减少回看与拖动时的重复下载（#393）\n· 527978d fix(webdav): 兼容部分网盘同步时返回的 HTTP 409，保留条件写入保护（#394）\n· 92f5b0f fix(android): 改用支持主动取消请求的 OkHttp 播放数据源，规避系统 Cronet 闪退（#387）\n· 24b052b fix(playback): 优化 ExoPlayer 连播预加载复用和队列切集起播恢复（#379）\n· 524ada3 feat(desktop): 支持在外观设置中调整视频卡片大小（#383）\n· 4bdff28 feat(catalog): 支持站源二级分类，保留分页和滚动位置并更新开发文档与示例（#385）\n· 6ed6c99 fix(player): 支持 Windows 竖屏比例调窗，优化桌面小窗控件布局与自动隐藏（#388、#389）\n· f60b1b6 fix(network): 改善多端切网恢复和双栈 DNS 回退，避免请求重复提交（#386）\n· f52e43e feat(diagnostics): 统一多端应用日志，支持异常退出诊断与诊断包导出（#387）\n· 9160519 feat(android): 在外观设置中支持调整界面缩放（#375）\n· dd63e40 fix(android): 改善车机列表拖动和平板播放手势，增加持续刷新选项（#376）\n· e84329d feat(hls): 支持站源模块声明 PNG 包装的清单与分片处理规则（#366、#378）\n· 750ca62 fix(i18n): 统一各平台界面与弹幕字体并补全英文翻译（#358）…",
+          "downloadURL": "https://github.com/Xanerix/guoapp/releases/download/app-pre-release/guoapp-2.0.7%2B119-pre.20261231.6f05a83-ios-unsigned.ipa",
+          "size": 56307160,
+          "buildVersion": "119",
+          "buildNumber": "119",
+          "minOSVersion": "15.5",
+          "sha256": "98bccdbd36f32ae0925f6b655fe035c01a48e7fad8fe335b384f4f5db17f84ac"
+        },
         {
           "version": "2.0.6",
           "date": "2026-12-02T03:56:28Z",
@@ -701,13 +712,24 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "0.4.8",
-      "buildVersion": "0.4.8",
-      "versionDate": "2026-12-30T20:09:16Z",
-      "versionDescription": "Supports iOS/iPadOS 27.0–27.2.1.\nFixed\n· Fixed some symbols showing up blank after applying a font.\n\n修复\n· 修复应用字体后部分符号显示为空白的问题。",
-      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.8/Facet_0.4.8.ipa",
-      "size": 4244344,
+      "version": "0.4.9",
+      "buildVersion": "0.4.9",
+      "versionDate": "2026-12-31T03:08:20Z",
+      "versionDescription": "Supports iOS/iPadOS 27.0–27.2.1.\nFixed\n· Fixed some characters overlapping after applying a font.\n· Fixed some characters showing up as boxes after applying a font.\n\n修复\n· 修复应用字体后部分字符重叠的问题。\n· 修复应用字体后部分字符显示为方框的问题。",
+      "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.9/Facet_0.4.9.ipa",
+      "size": 4244297,
       "versions": [
+        {
+          "version": "0.4.9",
+          "date": "2026-12-31T03:08:20Z",
+          "localizedDescription": "Supports iOS/iPadOS 27.0–27.2.1.\nFixed\n· Fixed some characters overlapping after applying a font.\n· Fixed some characters showing up as boxes after applying a font.\n\n修复\n· 修复应用字体后部分字符重叠的问题。\n· 修复应用字体后部分字符显示为方框的问题。",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.9/Facet_0.4.9.ipa",
+          "size": 4244297,
+          "buildVersion": "0.4.9",
+          "buildNumber": "0.4.9",
+          "minOSVersion": "16.0",
+          "sha256": "21efd5f5faff677c9e3d1ba31b1dda2123b5348b7e2d891ce482cde9b1b77dcd"
+        },
         {
           "version": "0.4.8",
           "date": "2026-12-30T20:09:16Z",
@@ -729,17 +751,6 @@
           "buildNumber": "0.4.6",
           "minOSVersion": "16.0",
           "sha256": "bb1f15d12b57d6da326847e17ba10e2d650beeaa438c3cdafaa648110d327afe"
-        },
-        {
-          "version": "0.4.5",
-          "date": "2026-12-29T18:09:42Z",
-          "localizedDescription": "English | 简体中文\n\nSupports iOS/iPadOS 27.0–27.2.1.\nAdded\n· Lock Screen clock font: import any font to restyle the Lock Screen clock digits, with adjustable size and spacing and a live preview.",
-          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.5/Facet_0.4.5.ipa",
-          "size": 4176267,
-          "buildVersion": "0.4.5",
-          "buildNumber": "0.4.5",
-          "minOSVersion": "16.0",
-          "sha256": "b52af33f8980b2138bc0c3aee902b8ee2f71934b77ed73f63bcc8fd2e861d2e0"
         }
       ]
     },
